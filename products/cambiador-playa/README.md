@@ -18,12 +18,12 @@
   the top edge up, and the coils stretch up around the child like a slinky to chest/shoulder height; it has no roof, no door
   and no zip; it is soft and light, it sways a little, it never stands rigid like a box; released, it drops back down into
   the flat ring."
-- Proveedor: pendiente.
+- Proveedor: candidatos en `proveedores-2026-12-08.md` (mejor según reglas: Wenzhou Sansu, MOQ 300, ~US$10,26/u; muestras: Yiwu Mingchan, MOQ 2). Nada contactado.
 
 ## Assets aprobados (con IDs de Higgsfield)
 | Asset | Job/media ID | Fecha OK | Notas |
 |---|---|---|---|
-| Imagen maestra del producto | | | |
+| Imagen maestra del producto (v1, pendiente de OK) | job 0efdf585-a890-490d-aa31-c16de16c124d | — | Refs: media 0fbc156c (tubo parado, cuadro 5,5 s del reel 68,5 M) + 8977e48c (plegado, 2,0 s). Sin logo. |
 | Avatar 1 (mamá) + Avatar 2 (nena) | | | |
 | Set: playa pública de la Costa Atlántica + auto argentino | | | |
 
