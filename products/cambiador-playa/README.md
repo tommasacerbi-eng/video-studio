@@ -21,14 +21,14 @@
 | Avatar 1 (mamá) + Avatar 2 (nena) | | | |
 | Set: playa pública de la Costa Atlántica + auto argentino | | | |
 
-## Competidores (3, PENDIENTES de aprobación)
-| Cuenta | Por qué | Mejores reels (link, métrica) |
+## Competidores (3, aprobación pendiente del usuario; métricas de sus capturas del 8/12/2026)
+| Cuenta | Producto | Mejores reels (vistas, captura del usuario 8/12) |
 |---|---|---|
-| IG @myalkova (ALKOVA) | Producto exacto, formato store shock + demo. En español, no EE.UU. | https://www.instagram.com/p/DgnJqAsMnpV/ — 11.397 likes, 842 comentarios (8/12); vistas no visibles |
-| IG @theportablechangingroom | Marca en inglés de cambiadores portátiles | Reels no verificados |
-| TikTok @carcabana22 | Variante que se engancha al baúl del auto | https://www.tiktok.com/@carcabana22/video/7608297788434140429 — 26,4k vistas |
-- No se encontró cuenta de EE.UU. con 100k+ en este producto exacto (IG pide login, TikTok bloqueó). Referencias de "cómo se
-  dobla" en YouTube: 757k, 364k y 204k vistas (links en el research).
+| IG @theportablechangingroom (EE.UU.) | **Otro formato:** tubo en espiral (azul/camuflado) que se pliega en un disco en el piso; el chico se para adentro y la mamá lo sube alrededor. Sin cierre. | **68,5 M**, 10,1 M, 2,5 M, 1,9 M, 1,3 M, 390k, 387k, 174k. Hooks: "Tired of your kids having to change in the car?", "Need a clean & easy way for your kids to change?". Sets: playa, estacionamiento junto a camioneta, cancha de fútbol, pileta. |
+| IG @myalkova (España, en español) | El producto exacto (carpa negra con cierre, interior plateado, disco con funda) | "Toda mamá de princesas…" **486k**; "NO dejes que una mamá futbolera vea esto…" 263k; 138k; "Papás rider, tenéis que ver esto…" 111k. Formato: "Toda/NO dejes que una mamá <tribu>…" |
+| TikTok @carcabana22 (EE.UU.) | Variante que se engancha al portón del baúl | 453k, 192,4k, 140,1k, 119,3k. Textos POV: "POV: You're a beach mom who is over public changing rooms…", "If you've ever changed your kids in the backseat of your car, you need to see this". |
+- Patrón común: **mamá + hijos + auto/baúl abierto** en playa o cancha; el texto nombra a la "mamá de <tribu>" (princesas,
+  futbolera, rider, playa). Los videos de "cómo se dobla" en YouTube: 757k, 364k, 204k.
 
 ## Investigación del nicho
 Completa en `research-2026-12-08.md`. Lo clave:
