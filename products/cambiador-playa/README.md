@@ -49,3 +49,14 @@ Completa en `research-2026-12-08.md`. Lo clave:
 
 ## Reglas propias del producto
 - Mostrar estacas/viento cuando la escena sea en la Costa Atlántica (va a ser la pregunta en comentarios).
+
+## Reel 1 — idea del usuario (8/12/2026), base: reel de 68,5 M de @theportablechangingroom
+- Referencia: https://www.instagram.com/reel/DAUbiIhygk1/ (1.012.614 likes, 6.182 comentarios, 25/09/2024; solo música).
+  Estructura: 0-6,3 s la mamá aplasta el tubo, el nene se mete y ella lo sube · 6,3-10 s el tubo queda parado solo, le pasa
+  la ropa por arriba · 10-13,8 s lo baja y el nene sale cambiado · 13,8-16,5 s placa con logo. Textos: "Tired of your kids
+  having to change in the car?" / "Say hello to a stress-free solution!" / "Quick changes made easy!" / "Be ready in seconds!".
+- **Idea del usuario (sus palabras):** "los chicos vienen en pantalones y se hace mucha calor y se quieren tirar al mar. Y la
+  mamá les dice que se cambien afuera, entonces les pone… el tubo en espiral, y se cambian ahí, se ponen una malla y cuando
+  baja el tubo ya tienen puesta la malla y se pueden meter al agua."
+- Regla de seguridad: **nunca se muestra a un chico desvistiéndose.** Solo "antes" (vestido, con pantalón largo) y "después"
+  (malla + remera de agua/UV). El cambio pasa adentro del tubo, fuera de cámara.
