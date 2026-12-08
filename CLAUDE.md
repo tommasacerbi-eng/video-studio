@@ -36,6 +36,9 @@ del curso sobre modelos, herramientas, precios o settings, verificar lo actual. 
 
 ## Cómo trabajar con el usuario
 - Respuestas **cortas y simples, en español argentino** (voseo). Paso a paso, nivel principiante.
+- **Regla del usuario (8/12/2026): antes de crear cualquier video, avisarle y mostrarle los borradores** (frames de inicio y de
+  ayuda, prompt del clip y costo) **y esperar su visto final.** Ningún clip se manda sin ese OK, aunque haya tope de créditos.
+  Los permisos fijos de `.claude/settings.json` cubren solo lo que no gasta créditos; generar imágenes o videos siempre pide permiso.
 - **Plan + costo + prompts primero**, y esperar su OK antes de generar o lanzar trabajo. **Un OK por plan completo**: aprobado el
   plan con su costo, Claude sigue sin preguntar dentro de ese plan y ese tope, y para si algo falla o sale del plan.
 - **Autonomía solo cuando él la da**, con un tope de créditos (ej. "podés gastar hasta 100 cr sin preguntar"). Pasado el tope: mostrar y pedir OK.
