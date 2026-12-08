@@ -52,3 +52,9 @@ Argentine Rioplatense Spanish. Natural handheld shake, waves and wind. No text, 
 
 ## Edición (después)
 Textos: "Cuando llegás a la costa y los chicos vienen en jogging 🥵" → "Mamá de playa, NECESITÁS esto 😍" → "Se para solo 😮‍💨" → "¡Listo en segundos! 🙌" → 'Comentá "PLAYA" y te paso el link 🔗'. Música de verano argentina, baja, debajo de las voces.
+
+## Envíos (8/12/2026, OK del usuario: "ok, toco generar video ?")
+- C2: job 2441471a-15be-4b68-9b44-60114f451dd5 (5 s, 15 cr)
+- C3: job 6221f86a-e825-4bb8-b7dd-5c861675de9e (5 s, 15 cr)
+- C4: job dd84eb78-8fa4-45a0-bcb7-63c00a559922 (4 s, 12 cr)
+- F1 arreglado (señala al mar): job a2ff9c2a-c61f-45e0-ae23-cb02131b1197 (2 cr). C1 se manda cuando el usuario lo vea.
