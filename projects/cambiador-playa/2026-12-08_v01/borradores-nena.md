@@ -30,3 +30,7 @@ C1 4 s (12) · C2 5 s (15, la nena se agacha lento mientras sube el tubo) · C3 
 - **Final:** media d00db87f-b194-46a1-b3fd-4ef9c5ecb011 — 1080×1920, 18 s, 9,3 MB, pista de audio muda (la canción se pone en la app). Mismos textos que el nene.
 - Falla menor: en el plano cercano de C3 (9–11,5 s) el texto "¡Listo en segundos!" toca el pelo de la mamá.
 - Costo del reel: cuadros ~18 cr + clips 54 + Topaz ~12 ≈ 84 cr.
+
+## v02 (corrección del usuario: "en el segundo 14 hay un corte en el cual se mueve la caminoneta hacia la derecha, quitalo y que la cmaioneta este igual en todo momento")
+- Arreglo sin créditos: C4 estabilizado cuadro por cuadro (OpenCV ORB + affine parcial, zona de arriba = camioneta/médanos) contra el último cuadro de C3; recorte igual en los 4 clips (crop 1020×1813 en x=1,y=48 → zoom ~6 %) para que no queden bordes negros.
+- **Final v02:** media c81820c5-7c60-451b-9890-105351c40e25 — 1080×1920, 18 s, 9,3 MB. Reemplaza a v01 (d00db87f).

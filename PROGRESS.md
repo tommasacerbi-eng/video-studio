@@ -17,3 +17,4 @@ Final: media a28ea146-bbd4-4137-98c8-838d793d3e50 (~80 cr). Detalle: `projects/c
 Ángulo frontal (ALKOVA 8 s), sin audio, tubo más alto, nena se agacha lento. Final: media d00db87f-b194-46a1-b3fd-4ef9c5ecb011 (~84 cr).
 - Regla nueva: al pedir "de frente, detrás del vehículo" con una referencia de SUV y un set con pickup, NB 2.1 mezcló los dos (pickup con portón de SUV). Arreglo: una pasada que dice "a pickup has no liftgate", con la pickup del set como referencia.
 - Regla nueva: los gestos (calor exagerado) NB 2.1 los suaviza en la foto; pedirlos en el prompt del clip de Seedance, donde sí salen.
+- Regla nueva (8/12): en cortes entre clips de una misma cámara fija, comparar último cuadro del clip A con el primero del B antes de entregar; si el fondo salta, estabilizar B contra A (OpenCV, sin créditos) y aplicar el mismo recorte a todos los clips.
