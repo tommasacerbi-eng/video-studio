@@ -18,3 +18,8 @@ Final: media a28ea146-bbd4-4137-98c8-838d793d3e50 (~80 cr). Detalle: `projects/c
 - Regla nueva: al pedir "de frente, detrás del vehículo" con una referencia de SUV y un set con pickup, NB 2.1 mezcló los dos (pickup con portón de SUV). Arreglo: una pasada que dice "a pickup has no liftgate", con la pickup del set como referencia.
 - Regla nueva: los gestos (calor exagerado) NB 2.1 los suaviza en la foto; pedirlos en el prompt del clip de Seedance, donde sí salen.
 - Regla nueva (8/12): en cortes entre clips de una misma cámara fija, comparar último cuadro del clip A con el primero del B antes de entregar; si el fondo salta, estabilizar B contra A (OpenCV, sin créditos) y aplicar el mismo recorte a todos los clips.
+
+### 2026-12-08 — cambiador-playa, reel nena v03 (sin créditos)
+- Usuario marcó que la camioneta se achica en el corte 28→29 (C3→C4). Arreglo: fijar la cola de C3 y todo C4 a UN cuadro estable de C3 (no al último cuadro: los clips de Seedance derivan en su último segundo). Final media 7f584402.
+- Regla nueva: en cortes de toma fija, medir escala y posición con ORB/affine a ambos lados del corte (meta: escala 1,000 ± 0,005 y ≤3 px). Y en los textos, que los rangos de tiempo no se pisen (un cuadro con dos textos se nota).
+- Regla nueva del usuario: actuación natural, nadie mira a cámara ni hace demostración (ver CLAUDE.md).

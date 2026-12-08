@@ -51,6 +51,9 @@ del curso sobre modelos, herramientas, precios o settings, verificar lo actual. 
   cuesta en serio). Con los videos, juzgar como un espectador en el celular: marcar solo lo que se nota de verdad.
 - **Darle siempre los archivos** (fotos/videos/links), nunca solo los nombres.
 - **Borradores numerados** (regla del usuario 8/12/2026): al mostrar cuadros, cada imagen lleva su número visible (hoja con "1, 2, 3…") para que marque defectos por número.
+- **Actuación natural (regla del usuario 8/12/2026):** que no se note que están grabando. Nadie mira a cámara ni hace
+  una demostración (ni el chico ni la mamá): dicen su línea natural ("uff, tengo calor"), usan el producto y listo. Ponerlo en
+  cada prompt de frame y de clip ("nobody looks at the camera, candid home video").
 - Vocabulario: "frame de inicio", "frame de ayuda / de referencia" (nunca "frame final"), "clip" = una toma continua.
 - **Cada OK del usuario se anota en el momento** (qué aprobó, job ID) en el README del proyecto; cada elogio/corrección con sus
   palabras exactas en `knowledge/feedback.jsonl` (una línea JSON: fecha, asset, palabras_exactas, tipo, leccion, alcance).
