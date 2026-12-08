@@ -20,3 +20,6 @@ https://d2ol7oe51mr4n9.cloudfront.net/user_3NAguj2xwM7liiLr4k49WOglUNU/1467494a-
 
 ## Clips planeados (sin audio, 480p) — NO mandados, esperan el visto final
 C1 4 s (12) · C2 5 s (15, la nena se agacha lento mientras sube el tubo) · C3 5 s (15, corte duro) · C4 4 s (12) = 54 cr + Topaz ~12.
+
+## Envíos (OK del usuario: "ok" a la hoja numerada y los 4 clips, 8/12/2026)
+- C1 5bfdb730-04c3-4948-8c97-579cb4008ccc (4 s) · C2 917ff4e5-867d-4b9a-8291-39694718690d (5 s) · C3 fb527d25-5df4-4356-99bd-a3bbda8d8b53 (5 s) · C4 4b14d2f6-e683-4681-9792-adf826006a12 (4 s). Sin audio. 54 cr.
