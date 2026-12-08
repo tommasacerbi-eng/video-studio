@@ -25,10 +25,11 @@
 |---|---|---|---|
 | ~~Imagen maestra con logo NOVEXA (v2)~~ descartada | job 2444c240-f485-4737-8ae2-f451d90e5139 | — | Rechazada: "parece… una imagen hecha con paint". Logo NOVEXA: media 92249125 (para la tienda / producto real). |
 | **Imagen maestra del producto (v1, sin logo) — APROBADA** | job 0efdf585-a890-490d-aa31-c16de16c124d | 8/12/2026 | Refs: media 0fbc156c (tubo parado, cuadro 5,5 s del reel 68,5 M) + 8977e48c (plegado, 2,0 s). Sin logo. |
-| Avatar mamá (~33, pelo largo oscuro, remera blanca, short de jean, sandalias) — pendiente de OK | job 36399faa-6d4b-430f-8a8d-ace3a4309dcd | — | Hoja 3 vistas sobre gris. Misma mamá en los 2 reels. |
-| Avatar nene (~7, jogging gris + remera azul → short de baño rojo + remera de agua celeste) — pendiente de OK | job 16b8809a-c2f5-4778-ba73-56e266c9e2db | — | 4 paneles: antes / 3/4 / después / cara. |
-| Avatar nena (~7, jogging rosa + remera blanca → malla enteriza turquesa de manga larga) — pendiente de OK | job c62260c8-8d3c-4725-9746-881dd9f04816 | — | 4 paneles: antes / 3/4 / después / cara. |
+| Avatar mamá (~33, pelo largo oscuro, remera blanca, short de jean, sandalias) — APROBADO | job 36399faa-6d4b-430f-8a8d-ace3a4309dcd | 8/12/2026 | Hoja 3 vistas sobre gris. Misma mamá en los 2 reels. |
+| Avatar nene (~7, jogging gris + remera azul → short de baño rojo + remera de agua celeste) — APROBADO | job 16b8809a-c2f5-4778-ba73-56e266c9e2db | 8/12/2026 | 4 paneles: antes / 3/4 / después / cara. |
+| Avatar nena (~7, jogging rosa + remera blanca → malla enteriza turquesa de manga larga) — APROBADO | job c62260c8-8d3c-4725-9746-881dd9f04816 | 8/12/2026 | 4 paneles: antes / 3/4 / después / cara. |
 | **Set: playa de la Costa Atlántica + pickup blanca — APROBADO** | pasada 1 (escena vacía): job 2fc882c1-cbad-4c09-af9a-6ea962869016 · pasada 2 (playa): job 1ca2c146-e6d5-4b6b-867b-6709e203360f | 8/12/2026 | Base: cuadro 0,3 s del reel 68,5 M (media f9263e89). Falla pasada 1: la cámara se corrió (camioneta más a la derecha). |
+| Cuadros del reel del nene (F1–F6) — esperando OK | F1 143081f0 · F2 24cf07a7 · F3 54528c4e · F4b 96c1a251 · F5 ea00cd9a · F6 5aba6938 | 8/12/2026 | Detalle, fallas y prompts de clips: `projects/cambiador-playa/2026-12-08_v01/borradores-nene.md`. |
 
 ## Competidores (3, aprobación pendiente del usuario; métricas de sus capturas del 8/12/2026)
 | Cuenta | Producto | Mejores reels (vistas, captura del usuario 8/12) |

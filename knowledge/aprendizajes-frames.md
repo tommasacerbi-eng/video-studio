@@ -87,3 +87,10 @@ proyector, caja con discos). Lo lee el agente `prompt-fixer` antes de corregir u
 ## Tus filas
 | Fecha | Producto | Error | Causa | Arreglo | Resultado |
 |---|---|---|---|---|---|
+
+## 2026-12-08 — cambiador-playa: el logo del competidor se "filtra"
+- Error: al pasar el cuadro del competidor como Image 1 (referencia de pose), Nano Banana 2.1 copió su logo blanco al tubo,
+  aunque el producto de referencia (maestra) no tenía logo.
+- Arreglo: una pasada extra "Edit Image 1. The only change: remove the small white printed logo… fill it with the same plain
+  fabric" (funcionó a la primera). Prevención: en todo prompt que use un cuadro del competidor con marca, escribir
+  "Do NOT copy any logo from Image 1" y "plain fabric with no logo".
