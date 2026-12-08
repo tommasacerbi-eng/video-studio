@@ -100,3 +100,7 @@ Handles @cambiafacil en IG/TikTok: sin verificar (IG pide login).
 - **Xinqiu (ficha de Alibaba que pasó el usuario, 8/12):** poliéster, 1 capa, "cuatro temporadas"; **paquete 38×38×5 cm, peso bruto
   2,0 kg**, venta por unidad. → 0,00722 m³/u (50 u = 0,36 m³; 300 u = 2,17 m³); 50 u = 100 kg (se cobra peso real: volumétrico 1,44 kg).
   Avión DDP ≈ US$ 13-38/u; courier comercial: máx. 50 kg/envío → 25 u por envío. Barco: mínimo ~1 m³. Puesto aprox. US$ 30-55/u en avión.
+- **Costo y precio (estimación 8/12, dólar ~$1.600 de oct-2026 SIN VERIFICAR hoy; tarjeta ~$2.000):** puesto por avión/courier DDP
+  US$ 25-50/u (producto 12,4 + envío 2 kg × 6,5-19) → ~$40.000-80.000 (medio ~$59.000). Venta: + envío al cliente ~$10.000 +
+  Mercado Pago ~7,6 %. A $99.999 quedan ~$2.000-42.000 (medio ~$23.000); a $119.999 ~$20.000-60.000 (medio ~$42.000).
+  Referencias: vestidor común en ML $31-40k (otro producto); Sideline Shed US$ 92,95 (~$149.000).
