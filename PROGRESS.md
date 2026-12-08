@@ -36,3 +36,8 @@ Final: media a28ea146-bbd4-4137-98c8-838d793d3e50 (~80 cr). Detalle: `projects/c
 - Misma receta que la nena: frames de la nena como Image 1 + avatar nene; 5 frames (1 rehecho: hombro desnudo en el borde) + 2 clips + Topaz ≈ 42 cr. Final media 354d66ba, 6,7 s.
 - Regla: pedir tiempos más marcados en el prompt NO alcanzó: Seedance igual alargó la 1ª toma (2,1 s en vez de 1,3). Si la última toma importa, conviene que sea un clip aparte.
 - Regla: en tomas de manos adentro del cambiador, pedir la manga de la remera puesta: sin eso NB dibujó hombro desnudo (no se muestra a un chico desvistiéndose).
+
+### 2026-12-08 — CambiaFácil, reel estilo publicidad de TV (v04)
+- Presentador nuevo reutilizable (job 95d26ae3) mira a cámara solo en el hook (excepción aprobada); su voz de Seedance va en off sobre la familia (reuso de v03, 0 cr). ~61 cr. Final media 7e3a244f, 12,8 s.
+- Regla: un solo clip largo del presentador con todo el texto (10 s) y usar su audio en off = más barato y la misma voz en todo el reel.
+- Regla: chequear con whisper el voseo y las palabras clave ("bio"): Seedance puede decir "Encuéntralo" aunque el prompt diga "Encontralo".
