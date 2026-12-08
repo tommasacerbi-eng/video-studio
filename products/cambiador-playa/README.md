@@ -88,3 +88,12 @@ Handles @cambiafacil en IG/TikTok: sin verificar (IG pide login).
 - **Preventa:** "vender en preventa dado que todavía no empecé a hablar con el chinardo". Con 2 casillas obligatorias antes de comprar:
   (1) aviso de que compra en preventa, (2) aviso del tiempo estimado. Plazo: lo confirma el usuario ("yo te puedo decir por acá en cuánto llegaría").
 - Ya hecho en `shopify/tema-ejemplo` (sirve para todos los productos). Falta adaptar textos/fotos a CambiaFácil y crear la tienda.
+
+## Especificaciones (8/12/2026) — Xinqiu SIN CONFIRMAR (Alibaba da captcha); referencias públicas
+- **Sideline Shed (oficial, sidelineshed.com/products.json):** 69 in (~175 cm) de alto, techo, piso, forro plateado, puerta con cierre
+  doble, gancho interior; plegada en bolso redondo de 16,5 in (~42 cm). Trae bolso, correa con gancho y soporte con ventosa. Solo
+  portón que abre hacia arriba (no sedán). Precio hoy **US$ 92,95** (antes visto US$ 59,99). Peso: no figura.
+- **Copias "privacy pod" con ventosa (avisos de terceros):** abierta ~78 cm de diámetro × 190 cm; plegada ~30-35 cm × ~5 cm;
+  peso ~0,95-1 kg (otro aviso 2,2 lb ≈ 1 kg). Fuentes: ypc.co.uk (78×190 cm, bolso 35 cm, 950 g), walmart.com.
+- **Consecuencia para el costo:** con plegada ~35×35×5 cm → peso volumétrico ~1,2 kg y ~0,006 m³/u. Avión DDP ≈ US$ 8-23/u;
+  300 u ≈ 1,8 m³ por barco. La estimación anterior (disco de 65 cm) era demasiado pesimista.
