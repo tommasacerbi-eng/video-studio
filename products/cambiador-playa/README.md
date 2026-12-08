@@ -31,7 +31,7 @@
 | **Set: playa de la Costa Atlántica + pickup blanca — APROBADO** | pasada 1 (escena vacía): job 2fc882c1-cbad-4c09-af9a-6ea962869016 · pasada 2 (playa): job 1ca2c146-e6d5-4b6b-867b-6709e203360f | 8/12/2026 | Base: cuadro 0,3 s del reel 68,5 M (media f9263e89). Falla pasada 1: la cámara se corrió (camioneta más a la derecha). |
 | Cuadros del reel del nene (F1–F6) — esperando OK | F1 143081f0 · F2 24cf07a7 · F3 54528c4e · F4b 96c1a251 · F5 ea00cd9a · F6 5aba6938 | 8/12/2026 | Detalle, fallas y prompts de clips: `projects/cambiador-playa/2026-12-08_v01/borradores-nene.md`. |
 | **Reel del nene v01 — TERMINADO, esperando que el usuario lo mire** | media a28ea146-bbd4-4137-98c8-838d793d3e50 | 8/12/2026 | 18 s, 1080×1920, 9,8 MB. Clips/Topaz/QA: `projects/cambiador-playa/2026-12-08_v01/borradores-nene.md`. |
-| **Reel de la nena v03 (camioneta fija en el corte 28→29) — esperando que el usuario lo mire** | media 7f584402-1008-4c12-974f-764a754fc2c8 (v02 c81820c5 y v01 d00db87f descartadas) | 8/12/2026 | Frontal (ALKOVA 8 s), sin audio, 18 s, 9,3 MB. Detalle: `projects/cambiador-playa/2026-12-08_v01/borradores-nena.md`. |
+| **Reel de la nena v04 (costado izquierdo de la camioneta igual en el corte 28→29) — esperando que el usuario lo mire** | media f9866a44-0049-4ccd-848b-e221d7ec8dad (v03 7f584402, v02 c81820c5 y v01 d00db87f descartadas) | 8/12/2026 | Frontal (ALKOVA 8 s), sin audio, 18 s, 9,3 MB. Detalle: `projects/cambiador-playa/2026-12-08_v01/borradores-nena.md`. |
 
 ## Competidores (3, aprobación pendiente del usuario; métricas de sus capturas del 8/12/2026)
 | Cuenta | Producto | Mejores reels (vistas, captura del usuario 8/12) |
