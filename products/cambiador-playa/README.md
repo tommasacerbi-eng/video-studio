@@ -1,18 +1,24 @@
-# Cambiador de playa (carpa pop-up que se pliega como disco) — `products/cambiador-playa/README.md`
+# Cambiador de playa — tubo en espiral pop-up — `products/cambiador-playa/README.md`
+
+> **Decisión del usuario (8/12/2026):** el producto es el **tubo en espiral** (como @theportablechangingroom), **no** la carpa
+> con cierre ni una cortina de tela. Sus palabras: "yo no quiero que sea una carpa, yo no quiero que sea una tela, yo aspiro…
+> al tubo". La carpa negra (ALKOVA) queda solo como referencia de formato.
 
 ## Estado
-- Fecha de arranque: 8/12/2026 · Fecha límite de la kill rule (2 semanas): ~22/12/2026 (desde el primer reel publicado) ·
-  Reels publicados: 0 · Mejor reel (vistas): —
-- Paso actual: investigación del nicho hecha; **faltan aprobar los 3 competidores** (ver abajo).
+- Fecha de arranque: 8/12/2026 · Kill rule: 2 semanas desde el primer reel publicado · Reels publicados: 0 · Mejor reel: —
+- Competidores: los 3 de abajo (el principal es @theportablechangingroom).
+- Falta: proveedor (Alibaba), analizar el reel de 68,5 M, imagen maestra + línea de física, avatares, set.
 
 ## Producto
-- Qué es: carpa negra con interior plateado para cambiarse en la playa/estacionamiento. Se abre sola en ~1 s y se pliega en un
-  disco plano. Medidas observadas en publicaciones (sin confirmar): disco ~51-70 cm, 1,4-2,6 kg; carpa ~190×110×110 cm.
-- **Línea de física** (borrador, confirmar con el producto real): "The tent is a light pop-up shelter on a flexible spring-steel
-  frame: folded, it is a flat round black disc carried in one hand; it springs open into a tall black cabin with a silver
-  inside and a zip door; it stands on the ground (staked in wind), it is light and never rigid like a box; it does not fold
-  itself back — folding takes a twist with both hands."
-- Proveedor: pendiente (Alibaba: pedir cotización real; observado US$7,80-35 FOB por unidad).
+- Qué es: tubo de tela sobre un resorte en espiral (azul o camuflado en la referencia), abierto y sin techo. Plegado es un
+  disco plano en el piso; el chico se para adentro y la mamá lo levanta alrededor de él hasta la altura del pecho/hombros.
+  Medidas reales: pendientes (pedir al proveedor).
+- **Línea de física** (borrador, confirmar con el producto real): "The changing room is an open-top fabric tube on a
+  spiral spring wire: collapsed, it is a flat ring lying on the ground; the child stands inside the ring and the adult pulls
+  the top edge up, and the coils stretch up around the child like a slinky to chest/shoulder height; it has no roof, no door
+  and no zip; it is soft and light, it sways a little, it never stands rigid like a box; released, it drops back down into
+  the flat ring."
+- Proveedor: pendiente.
 
 ## Assets aprobados (con IDs de Higgsfield)
 | Asset | Job/media ID | Fecha OK | Notas |
