@@ -23,10 +23,10 @@
 ## Assets aprobados (con IDs de Higgsfield)
 | Asset | Job/media ID | Fecha OK | Notas |
 |---|---|---|---|
-| Imagen maestra con logo NOVEXA (v2, pendiente de OK) | job 2444c240-f485-4737-8ae2-f451d90e5139 | — | v1 + logo (media 92249125, subido por el usuario) estampado al frente, tercio inferior. |
-| Imagen maestra del producto (v1, base sin logo) | job 0efdf585-a890-490d-aa31-c16de16c124d | — | Refs: media 0fbc156c (tubo parado, cuadro 5,5 s del reel 68,5 M) + 8977e48c (plegado, 2,0 s). Sin logo. |
+| ~~Imagen maestra con logo NOVEXA (v2)~~ descartada | job 2444c240-f485-4737-8ae2-f451d90e5139 | — | Rechazada: "parece… una imagen hecha con paint". Logo NOVEXA: media 92249125 (para la tienda / producto real). |
+| **Imagen maestra del producto (v1, sin logo) — APROBADA** | job 0efdf585-a890-490d-aa31-c16de16c124d | 8/12/2026 | Refs: media 0fbc156c (tubo parado, cuadro 5,5 s del reel 68,5 M) + 8977e48c (plegado, 2,0 s). Sin logo. |
 | Avatar 1 (mamá) + Avatar 2 (nena) | | | |
-| Set: playa pública de la Costa Atlántica + auto argentino | | | |
+| Set: playa pública de la Costa Atlántica + pickup blanca (pendiente de OK) | pasada 1 (escena vacía): job 2fc882c1-cbad-4c09-af9a-6ea962869016 · pasada 2 (playa): job 1ca2c146-e6d5-4b6b-867b-6709e203360f | — | Base: cuadro 0,3 s del reel 68,5 M (media f9263e89). Falla pasada 1: la cámara se corrió (camioneta más a la derecha). |
 
 ## Competidores (3, aprobación pendiente del usuario; métricas de sus capturas del 8/12/2026)
 | Cuenta | Producto | Mejores reels (vistas, captura del usuario 8/12) |
