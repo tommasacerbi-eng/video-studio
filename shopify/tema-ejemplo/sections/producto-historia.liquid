@@ -1,0 +1,134 @@
+{%- comment -%}
+  Tu Marca: descripción centrada. Párrafos cortos con título y una imagen/video entre cada uno.
+  El PRIMER medio es el loop de 3 s del producto en uso (video MP4 subido a Shopify, o GIF como imagen).
+  Si falta un medio, el bloque no se muestra al cliente (en el editor se ve un aviso).
+{%- endcomment -%}
+{%- style -%}
+  #shopify-section-{{ section.id }} .cop-story {
+    --cop-bg: {{ section.settings.bg }};
+    --cop-text: {{ section.settings.text_color }};
+    --cop-accent: {{ section.settings.accent }};
+    padding-top: {{ section.settings.padding_top }}px;
+    padding-bottom: {{ section.settings.padding_bottom }}px;
+  }
+{%- endstyle -%}
+
+<style>
+  .cop-story { background: var(--cop-bg); color: var(--cop-text); text-align: center; }
+  .cop-story__inner { max-width: 60rem; margin: 0 auto; padding: 0 1.6rem; }
+  .cop-story__heading { margin: 0 0 2.4rem; color: var(--cop-text); }
+  .cop-story__p { margin: 0 0 2.8rem; }
+  .cop-story__p h3 { margin: 0 0 .8rem; color: var(--cop-accent); font-size: 2rem; }
+  .cop-story__p .rte { font-size: 1.6rem; line-height: 1.55; }
+  .cop-story__p .rte p { margin: 0 0 .8rem; }
+  .cop-story__media { margin: 0 auto 2.8rem; border-radius: 1.6rem; overflow: hidden; aspect-ratio: {{ section.settings.ratio }}; background: rgba(0,0,0,.05); }
+  .cop-story__media img, .cop-story__media video, .cop-story__media svg { width: 100%; height: 100%; object-fit: cover; display: block; }
+  .cop-story__cap { font-size: 1.3rem; opacity: .75; margin: -2rem 0 2.8rem; }
+  .cop-story__missing { position: relative; }
+  .cop-story__missing span { position: absolute; inset: auto 0 0 0; background: #fff3cd; color: #664d03; font-size: 1.2rem; padding: .6rem; }
+</style>
+
+<div class="cop-story">
+  <div class="cop-story__inner">
+    {%- if section.settings.heading != blank -%}
+      <h2 class="cop-story__heading h1">{{ section.settings.heading }}</h2>
+    {%- endif -%}
+
+    {%- assign cop_media_i = 0 -%}
+    {%- assign cop_defs = 'cop-01-abraza-loop.jpg,cop-02-sentada.jpg,cop-04-dormida-cinturon.jpg' | split: ',' -%}
+    {%- for block in section.blocks -%}
+      {%- case block.type -%}
+        {%- when 'parrafo' -%}
+          <div class="cop-story__p" {{ block.shopify_attributes }}>
+            {%- if block.settings.title != blank -%}<h3>{{ block.settings.title }}</h3>{%- endif -%}
+            <div class="rte">{{ block.settings.text }}</div>
+          </div>
+        {%- when 'medio' -%}
+          {%- assign cop_file = block.settings.asset | default: cop_defs[cop_media_i] -%}
+          {%- assign cop_media_i = cop_media_i | plus: 1 -%}
+          {%- assign has_media = false -%}
+          {%- if block.settings.video != blank or block.settings.image != blank or cop_file != blank -%}{%- assign has_media = true -%}{%- endif -%}
+          {%- if has_media -%}
+            <div class="cop-story__media" {{ block.shopify_attributes }}>
+              {%- if block.settings.video != blank -%}
+                {{ block.settings.video | video_tag: autoplay: true, loop: true, muted: true, playsinline: true, controls: false, preload: 'metadata', image_size: '900x' }}
+              {%- elsif block.settings.image != blank -%}
+                {%- liquid
+                  if forloop.first
+                    assign load = 'eager'
+                  else
+                    assign load = 'lazy'
+                  endif
+                -%}
+                {{ block.settings.image | image_url: width: 1200 | image_tag: loading: load, widths: '375, 550, 750, 900, 1200', sizes: '(min-width: 750px) 600px, 100vw', alt: block.settings.alt }}
+              {%- else -%}
+                {%- if forloop.first -%}
+                  {%- render 'cop-asset-img', file: cop_file, alt: block.settings.alt, loading: 'eager' -%}
+                {%- else -%}
+                  {%- render 'cop-asset-img', file: cop_file, alt: block.settings.alt -%}
+                {%- endif -%}
+              {%- endif -%}
+            </div>
+            {%- if block.settings.caption != blank -%}<p class="cop-story__cap">{{ block.settings.caption }}</p>{%- endif -%}
+          {%- elsif request.design_mode -%}
+            <div class="cop-story__media cop-story__missing" {{ block.shopify_attributes }}>
+              {{ 'lifestyle-1' | placeholder_svg_tag }}
+              <span>Falta: {{ block.settings.missing_note }}</span>
+            </div>
+          {%- endif -%}
+      {%- endcase -%}
+    {%- endfor -%}
+  </div>
+</div>
+
+{% schema %}
+{
+  "name": "Tienda: historia",
+  "tag": "section",
+  "class": "section cop-story-section",
+  "settings": [
+    { "type": "text", "id": "heading", "label": "Título", "default": "Ella duerme. Vos manejás tranquilo 😴🚗" },
+    { "type": "select", "id": "ratio", "label": "Formato de imágenes", "options": [ { "value": "1 / 1", "label": "Cuadrado" }, { "value": "4 / 5", "label": "4:5" }, { "value": "9 / 16", "label": "Vertical 9:16" } ], "default": "4 / 5", "info": "Todas las imágenes del mismo tamaño." },
+    { "type": "color", "id": "bg", "label": "Fondo", "default": "#FFF8EC" },
+    { "type": "color", "id": "text_color", "label": "Texto", "default": "#1F2A44" },
+    { "type": "color", "id": "accent", "label": "Títulos", "default": "#0E7C7B" },
+    { "type": "range", "id": "padding_top", "label": "Espacio arriba", "min": 0, "max": 100, "step": 4, "unit": "px", "default": 48 },
+    { "type": "range", "id": "padding_bottom", "label": "Espacio abajo", "min": 0, "max": 100, "step": 4, "unit": "px", "default": 24 }
+  ],
+  "blocks": [
+    {
+      "type": "medio",
+      "name": "Imagen / video",
+      "settings": [
+        { "type": "video", "id": "video", "label": "Video (MP4, loop de 3 s)", "info": "Se reproduce solo, sin sonido y en loop. Si hay video, se ignora la imagen." },
+        { "type": "image_picker", "id": "image", "label": "Imagen o GIF" },
+        { "type": "text", "id": "asset", "label": "Foto que viene con el tema (si no elegís una)", "info": "Archivo que ya viene dentro del tema (assets/). Se usa solo si la foto de arriba está vacía. Para cambiarla, elegí una foto arriba." },
+        { "type": "text", "id": "alt", "label": "Texto alternativo", "default": "Tu Marca en el asiento del acompañante" },
+        { "type": "text", "id": "caption", "label": "Epígrafe (opcional)" },
+        { "type": "text", "id": "missing_note", "label": "Nota interna: qué imagen va acá", "default": "imagen" }
+      ]
+    },
+    {
+      "type": "parrafo",
+      "name": "Párrafo",
+      "settings": [
+        { "type": "text", "id": "title", "label": "Título", "default": "Título" },
+        { "type": "richtext", "id": "text", "label": "Texto", "default": "<p>Frases cortas. Nivel 6.º grado.</p>" }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "Tienda: historia",
+      "blocks": [
+        { "type": "medio", "settings": { "asset": "cop-01-abraza-loop.jpg", "missing_note": "LOOP de 3 s (MP4 imagenes/01-loop-abraza-3s.mp4; en la imagen, el WebP animado)", "alt": "Chica abrazada a Tu Marca, sonriendo con los ojos cerrados en el asiento del acompañante" } },
+        { "type": "parrafo", "settings": { "title": "Se acabó la cabeza contra la ventana 😩", "text": "<p>Ella se duerme en la ruta y la cabeza se le cae para todos lados. Se despierta con el cuello duro y de mal humor.</p><p>Tu Marca la sostiene entera: la cabeza, el brazo y el costado. Se apoya, abraza y se duerme. Así de simple.</p>" } },
+        { "type": "medio", "settings": { "asset": "cop-02-sentada.jpg", "missing_note": "imagenes/02-sentada-con-almohadon.jpg", "alt": "Chica sentada en el asiento del acompañante con Tu Marca puesta y sentada entre los dos lados de la G" } },
+        { "type": "parrafo", "settings": { "title": "Se pone en segundos 🚗", "text": "<p>La apoyás en el asiento del acompañante con la parte ancha de la G arriba del respaldo. Listo.</p><p>Ella se sienta, pasa sentada entre los dos lados de la G y se pone el cinturón como siempre, directo sobre el cuerpo.</p>" } },
+        { "type": "medio", "settings": { "asset": "cop-04-dormida-cinturon.jpg", "missing_note": "imagenes/04-dormida-cinturon.jpg", "alt": "Chica dormida apoyada en Tu Marca con el cinturón puesto directo sobre el cuerpo" } },
+        { "type": "parrafo", "settings": { "title": "Suave, lisa y para todo el año ☁️", "text": "<p>Es una almohada en forma de G, gorda y mullida, con funda gris lisa, suave al tacto. Queda bien en cualquier auto.</p><p>En la ruta es su lugar para dormir. En casa, es la almohada para el sillón o la cama.</p>" } }
+      ]
+    }
+  ]
+}
+{% endschema %}

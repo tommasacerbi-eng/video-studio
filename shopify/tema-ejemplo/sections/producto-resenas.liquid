@@ -1,0 +1,42 @@
+{%- comment -%}
+  Tu Marca: lugar para la app de reseñas (Judge.me u otra). SOLO reseñas reales de compradores.
+  Prohibido escribir reseñas, importar reseñas de otros productos o poner números inventados.
+  Sin bloque de app: el cliente no ve nada (en el editor aparece un aviso).
+{%- endcomment -%}
+<style>
+  .cop-rev { padding: 4rem 1.6rem; text-align: center; background: {{ section.settings.bg }}; color: {{ section.settings.text_color }}; }
+  .cop-rev__inner { max-width: 90rem; margin: 0 auto; }
+  .cop-rev h2 { margin: 0 0 1.6rem; color: inherit; }
+  .cop-rev__hint { background: #fff3cd; color: #664d03; padding: 1.2rem; border-radius: 1rem; font-size: 1.3rem; }
+</style>
+
+{%- if section.blocks.size > 0 or request.design_mode -%}
+  <div class="cop-rev">
+    <div class="cop-rev__inner">
+      {%- if section.blocks.size > 0 and section.settings.heading != blank -%}
+        <h2 class="h1">{{ section.settings.heading }}</h2>
+      {%- endif -%}
+      {%- for block in section.blocks -%}
+        {%- if block.type == '@app' -%}{% render block %}{%- endif -%}
+      {%- endfor -%}
+      {%- if section.blocks.size == 0 -%}
+        <p class="cop-rev__hint">Acá va el bloque de la app de reseñas (Agregar bloque → Apps). Solo reseñas reales: pedirlas ~10-14 días después de la entrega.</p>
+      {%- endif -%}
+    </div>
+  </div>
+{%- endif -%}
+
+{% schema %}
+{
+  "name": "Tienda: reseñas",
+  "tag": "section",
+  "class": "section cop-rev-section",
+  "settings": [
+    { "type": "text", "id": "heading", "label": "Título", "default": "Lo que dicen las copilotos 💬" },
+    { "type": "color", "id": "bg", "label": "Fondo", "default": "#FFFFFF" },
+    { "type": "color", "id": "text_color", "label": "Texto", "default": "#1F2A44" }
+  ],
+  "blocks": [ { "type": "@app" } ],
+  "presets": [ { "name": "Tienda: reseñas" } ]
+}
+{% endschema %}

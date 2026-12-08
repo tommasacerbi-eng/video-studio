@@ -1,0 +1,91 @@
+{%- comment -%}
+  Tu Marca: garantía honesta + envío + botón de arrepentimiento (Ley 24.240, art. 34, y Res. 424/2020).
+  Solo prometer lo que se cumple. El botón de arrepentimiento también tiene que estar en el footer de toda la tienda.
+{%- endcomment -%}
+{%- style -%}
+  #shopify-section-{{ section.id }} .cop-gar {
+    --cop-bg: {{ section.settings.bg }};
+    --cop-text: {{ section.settings.text_color }};
+    --cop-accent: {{ section.settings.accent }};
+  }
+{%- endstyle -%}
+
+<style>
+  .cop-gar { background: var(--cop-bg); color: var(--cop-text); text-align: center; padding: 4rem 1.6rem; }
+  .cop-gar__inner { max-width: 90rem; margin: 0 auto; }
+  .cop-gar h2 { margin: 0 0 2rem; color: var(--cop-text); }
+  .cop-gar__grid { display: grid; gap: 1.2rem; grid-template-columns: 1fr; }
+  @media (min-width: 750px) { .cop-gar__grid { grid-template-columns: repeat(3, 1fr); } }
+  .cop-gar__item { background: #fff; border-radius: 1.4rem; padding: 2rem 1.6rem; }
+  .cop-gar__emoji { font-size: 3.2rem; line-height: 1; display: block; margin-bottom: .8rem; }
+  .cop-gar__item h3 { margin: 0 0 .6rem; font-size: 1.8rem; color: var(--cop-text); }
+  .cop-gar__item .rte { font-size: 1.45rem; line-height: 1.5; }
+  .cop-gar__item .rte p { margin: 0; }
+  .cop-gar__btn { display: inline-block; margin-top: 2.4rem; padding: 1.2rem 2.4rem; border-radius: 99px; border: 2px solid var(--cop-accent); color: var(--cop-accent); background: #fff; font-weight: 700; font-size: 1.5rem; text-decoration: none; }
+  .cop-gar__small { font-size: 1.25rem; opacity: .75; margin-top: 1rem; }
+</style>
+
+<div class="cop-gar">
+  <div class="cop-gar__inner">
+    {%- if section.settings.heading != blank -%}<h2 class="h1">{{ section.settings.heading }}</h2>{%- endif -%}
+    <div class="cop-gar__grid">
+      {%- for block in section.blocks -%}
+        <div class="cop-gar__item" {{ block.shopify_attributes }}>
+          <span class="cop-gar__emoji" aria-hidden="true">{{ block.settings.emoji }}</span>
+          <h3>{{ block.settings.title }}</h3>
+          <div class="rte">{{ block.settings.text }}</div>
+        </div>
+      {%- endfor -%}
+    </div>
+    {%- if section.settings.show_button -%}
+      {%- liquid
+        assign regret_url = section.settings.regret_url
+        if regret_url == blank
+          assign regret_url = '/pages/arrepentimiento'
+        endif
+      -%}
+      <a class="cop-gar__btn" href="{{ regret_url }}">{{ section.settings.regret_label }}</a>
+      {%- if section.settings.small != blank -%}<p class="cop-gar__small">{{ section.settings.small }}</p>{%- endif -%}
+    {%- endif -%}
+  </div>
+</div>
+
+{% schema %}
+{
+  "name": "Tienda: garantía",
+  "tag": "section",
+  "class": "section cop-gar-section",
+  "settings": [
+    { "type": "text", "id": "heading", "label": "Título", "default": "Comprá tranquilo 🤝" },
+    { "type": "checkbox", "id": "show_button", "label": "Mostrar botón de arrepentimiento", "default": true },
+    { "type": "text", "id": "regret_label", "label": "Texto del botón", "default": "Botón de arrepentimiento" },
+    { "type": "url", "id": "regret_url", "label": "Link del botón", "info": "Página con el formulario de arrepentimiento. Si queda vacío: /pages/arrepentimiento" },
+    { "type": "text", "id": "small", "label": "Aclaración", "default": "Ley 24.240: tenés 10 días corridos desde que recibís el producto para arrepentirte de la compra." },
+    { "type": "color", "id": "bg", "label": "Fondo", "default": "#E8F7F6" },
+    { "type": "color", "id": "text_color", "label": "Texto", "default": "#1F2A44" },
+    { "type": "color", "id": "accent", "label": "Acento", "default": "#0E7C7B" }
+  ],
+  "blocks": [
+    {
+      "type": "item",
+      "name": "Garantía / envío",
+      "limit": 6,
+      "settings": [
+        { "type": "text", "id": "emoji", "label": "Emoji", "default": "✅" },
+        { "type": "text", "id": "title", "label": "Título", "default": "Título" },
+        { "type": "richtext", "id": "text", "label": "Texto", "default": "<p>Texto corto y verdadero.</p>" }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "Tienda: garantía",
+      "blocks": [
+        { "type": "item", "settings": { "emoji": "📦", "title": "Preventa con envío gratis", "text": "<p>Tu pedido se procesa en 5 a 10 días hábiles y el envío tarda 25 a 35 días hábiles. Te mandamos el seguimiento por mail.</p>" } },
+        { "type": "item", "settings": { "emoji": "🔁", "title": "10 días para arrepentirte", "text": "<p>Si no la querés, nos avisás dentro de los 10 días de recibirla y te devolvemos la plata. La devolución corre por nuestra cuenta.</p>" } },
+        { "type": "item", "settings": { "emoji": "🛡️", "title": "Si llega fallada, te la cambiamos", "text": "<p>Garantía legal de 6 meses por fallas de fabricación. Escribinos con una foto y lo resolvemos.</p>" } }
+      ]
+    }
+  ]
+}
+{% endschema %}

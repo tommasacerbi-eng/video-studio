@@ -1,0 +1,340 @@
+{%- comment -%}
+  Tu Marca: oferta "Llevá 2" + 2 add-ons SIN tildar (envío prioritario / envío protegido) + plazo de preventa + confianza y medios de pago.
+  Va justo DEBAJO de la sección "Información del producto" (main-product). Con "Mover al bloque de compra" activado,
+  la parte de arriba se mueve encima del botón de compra y la de abajo debajo del botón (JS, sin librerías).
+  Reglas: el % del "Llevá 2" tiene que ser IGUAL al descuento automático real cargado en Shopify; los add-ons nunca
+  vienen tildados y se buscan por handle (si el producto no existe en la tienda, la casilla no aparece);
+  el plazo es el real de la preventa y NO se calculan fechas "aprox.".
+{%- endcomment -%}
+{%- liquid
+  assign v = product.selected_or_first_available_variant
+  assign pct = section.settings.bundle_pct
+  assign keep = 100 | minus: pct
+  assign price_1 = v.price
+  assign full_2 = v.price | times: 2
+  assign price_2 = full_2 | times: keep | divided_by: 100
+  assign pct_s = pct | append: ''
+-%}
+
+{%- style -%}
+  #shopify-section-{{ section.id }} .cop-of,
+  [data-cop-moved="{{ section.id }}"] {
+    --cop-accent: {{ section.settings.accent }};
+    --cop-soft: {{ section.settings.soft_bg }};
+    --cop-text: {{ section.settings.text_color }};
+  }
+{%- endstyle -%}
+
+<style>
+  .cop-of__part { color: var(--cop-text); font-size: 1.5rem; line-height: 1.4; margin: 0 0 1.2rem; }
+  .cop-of__title { font-weight: 700; font-size: 1.5rem; text-align: center; margin: 0 0 .8rem; letter-spacing: .02em; }
+  .cop-of__opts { display: grid; gap: .8rem; }
+  .cop-of__opt { position: relative; display: flex; align-items: center; gap: 1rem; padding: 1.2rem 1.4rem; border: 2px solid rgba(0,0,0,.15); border-radius: 1.2rem; background: #fff; cursor: pointer; }
+  .cop-of__opt:has(input:checked) { border-color: var(--cop-accent); background: var(--cop-soft); }
+  .cop-of__opt input { accent-color: var(--cop-accent); width: 2rem; height: 2rem; margin: 0; flex: none; }
+  .cop-of__opt-main { flex: 1; min-width: 0; }
+  .cop-of__opt-name { font-weight: 700; display: block; }
+  .cop-of__opt-sub { font-size: 1.3rem; opacity: .8; display: block; }
+  .cop-of__opt-price { text-align: right; font-weight: 700; white-space: nowrap; }
+  .cop-of__opt-price s { display: block; font-weight: 400; font-size: 1.25rem; opacity: .6; }
+  .cop-of__tag { position: absolute; top: -1rem; right: 1.2rem; background: var(--cop-accent); color: #fff; font-size: 1.1rem; font-weight: 700; padding: .2rem .8rem; border-radius: 99px; letter-spacing: .04em; }
+  .cop-of__note { font-size: 1.2rem; opacity: .75; text-align: center; margin: .6rem 0 0; }
+  .cop-of__addon { display: flex; align-items: center; gap: 1rem; margin-top: .8rem; padding: .9rem 1.2rem; border: 2px dashed rgba(0,0,0,.2); border-radius: 1.2rem; cursor: pointer; }
+  .cop-of__addon:has(input:checked) { border-style: solid; border-color: var(--cop-accent); background: var(--cop-soft); }
+  .cop-of__addon input { accent-color: var(--cop-accent); width: 2rem; height: 2rem; margin: 0; flex: none; }
+  .cop-of__addon-icon { font-size: 2.2rem; line-height: 1; flex: none; }
+  .cop-of__addon-price { font-weight: 700; white-space: nowrap; color: var(--cop-accent); }
+  .cop-of__addons-title { font-weight: 700; font-size: 1.4rem; margin: 1.4rem 0 0; }
+  .cop-of__pay { display: flex; justify-content: center; flex-wrap: wrap; gap: .6rem; list-style: none; padding: 0; margin: 1rem 0 0; }
+  .cop-of__addon-text { flex: 1; font-size: 1.3rem; line-height: 1.35; }
+  .cop-of__addon-text strong { display: block; font-size: 1.45rem; }
+  .cop-of__ship { text-align: center; font-weight: 600; margin: 1.2rem 0 .8rem; }
+  .cop-of__trust { display: flex; justify-content: center; flex-wrap: wrap; gap: .6rem 1.6rem; list-style: none; padding: 0; margin: 0; font-size: 1.3rem; }
+  .cop-of__trust li { display: flex; align-items: center; gap: .4rem; }
+</style>
+
+<div class="cop-of" data-cop-offer data-section-id="{{ section.id }}" data-move="{{ section.settings.move_into_buybox }}" data-pct="{{ pct }}">
+  {%- if product == blank -%}
+    {%- if request.design_mode -%}
+      <p class="cop-of__note">Esta sección funciona solo en la plantilla de producto.</p>
+    {%- endif -%}
+  {%- else -%}
+    <div class="cop-of__part" data-cop-part="before" data-cop-moved="{{ section.id }}">
+      {%- if section.settings.show_bundle -%}
+        <p class="cop-of__title">{{ section.settings.bundle_heading }}</p>
+        <div class="cop-of__opts" role="radiogroup" aria-label="{{ section.settings.bundle_heading | escape }}">
+          <label class="cop-of__opt">
+            <input type="radio" name="cop-qty-{{ section.id }}" value="1" checked>
+            <span class="cop-of__opt-main">
+              <span class="cop-of__opt-name">{{ section.settings.opt1_name }}</span>
+              <span class="cop-of__opt-sub">{{ section.settings.opt1_sub }}</span>
+            </span>
+            <span class="cop-of__opt-price">
+              {{ price_1 | money }}
+              {%- if v.compare_at_price > v.price -%}<s>{{ v.compare_at_price | money }}</s>{%- endif -%}
+            </span>
+          </label>
+          <label class="cop-of__opt">
+            {%- if section.settings.opt2_tag != blank -%}<span class="cop-of__tag">{{ section.settings.opt2_tag }}</span>{%- endif -%}
+            <input type="radio" name="cop-qty-{{ section.id }}" value="2">
+            <span class="cop-of__opt-main">
+              <span class="cop-of__opt-name">{{ section.settings.opt2_name | replace: '[PCT]', pct_s }}</span>
+              <span class="cop-of__opt-sub">{{ section.settings.opt2_sub }}</span>
+            </span>
+            <span class="cop-of__opt-price">
+              {{ price_2 | money }}
+              <s>{{ full_2 | money }}</s>
+            </span>
+          </label>
+        </div>
+        {%- if section.settings.bundle_note != blank -%}
+          <p class="cop-of__note">{{ section.settings.bundle_note }}</p>
+        {%- endif -%}
+      {%- endif -%}
+
+      {%- for n in (1..2) -%}
+        {%- liquid
+          assign k = 'addon' | append: n
+          assign k_h = k | append: '_handle'
+          assign k_l = k | append: '_label'
+          assign k_s = k | append: '_sub'
+          assign k_e = k | append: '_emoji'
+          assign a_handle = section.settings[k_h]
+          assign a_prod = nil
+          if a_handle != blank
+            assign a_prod = all_products[a_handle]
+          endif
+        -%}
+        {%- if a_prod != blank and a_prod.available -%}
+          {%- assign a_v = a_prod.selected_or_first_available_variant -%}
+          <label class="cop-of__addon">
+            {%- comment -%} SIN tildar por defecto (Ley 24.240: consentimiento expreso por cada cargo). No agregar "checked". {%- endcomment -%}
+            <input type="checkbox" data-cop-addon value="{{ a_v.id }}">
+            <span class="cop-of__addon-icon" aria-hidden="true">{{ section.settings[k_e] }}</span>
+            <span class="cop-of__addon-text">
+              <strong>{{ section.settings[k_l] | default: a_prod.title }} <span class="cop-of__addon-price">+{{ a_v.price | money }}</span></strong>
+              {{ section.settings[k_s] }}
+            </span>
+          </label>
+        {%- elsif request.design_mode and a_handle != blank -%}
+          <p class="cop-of__note">Add-on {{ n }}: no existe el producto con handle "{{ a_handle }}" (crealo en Productos o borrá el handle). Mientras tanto la casilla no se ve.</p>
+        {%- endif -%}
+      {%- endfor -%}
+    </div>
+
+    <div class="cop-of__part" data-cop-part="after" data-cop-moved="{{ section.id }}">
+      <p class="cop-of__ship">
+        {%- if section.settings.ship_mode == 'preventa' -%}
+          {{ section.settings.preorder_text }}
+        {%- else -%}
+          {{ section.settings.ship_text }}
+        {%- endif -%}
+      </p>
+      {%- if section.blocks.size > 0 -%}
+        <ul class="cop-of__trust">
+          {%- for block in section.blocks -%}
+            <li {{ block.shopify_attributes }}><span aria-hidden="true">{{ block.settings.emoji }}</span>{{ block.settings.text }}</li>
+          {%- endfor -%}
+        </ul>
+      {%- endif -%}
+      {%- if section.settings.show_payment_icons and shop.enabled_payment_types.size > 0 -%}
+        <ul class="cop-of__pay list-payment" role="list" aria-label="Medios de pago">
+          {%- for type in shop.enabled_payment_types -%}
+            <li class="list-payment__item">{{ type | payment_type_svg_tag: class: 'icon icon--full-color' }}</li>
+          {%- endfor -%}
+        </ul>
+      {%- endif -%}
+    </div>
+  {%- endif -%}
+</div>
+
+<script>
+  (function () {
+    var SID = {{ section.id | json }};
+    var ADD = (window.routes && window.routes.cart_add_url) || '/cart/add';
+    var CART = (window.routes && window.routes.cart_url) || '/cart';
+
+    function ready(fn) {
+      if (document.readyState !== 'loading') fn();
+      else document.addEventListener('DOMContentLoaded', fn);
+    }
+
+    function mainForm() {
+      return document.querySelector('product-form form[action$="/cart/add"]') ||
+        document.querySelector('form[id^="product-form-template"]');
+    }
+
+    function qtyInput(form) {
+      var q = form.querySelector('input[name="quantity"]') ||
+        (form.id && document.querySelector('input[name="quantity"][form="' + form.id + '"]'));
+      if (!q) {
+        q = document.createElement('input');
+        q.type = 'hidden';
+        q.name = 'quantity';
+        q.value = '1';
+        form.appendChild(q);
+      }
+      return q;
+    }
+
+    function init() {
+      var root = document.querySelector('#shopify-section-' + SID + ' [data-cop-offer]');
+      if (!root) return;
+      var form = mainForm();
+
+      // Limpia copias movidas en una recarga del editor de temas.
+      document.querySelectorAll('[data-cop-moved="' + SID + '"]').forEach(function (n) {
+        if (!root.contains(n)) n.remove();
+      });
+
+      var before = root.querySelector('[data-cop-part="before"]');
+      var after = root.querySelector('[data-cop-part="after"]');
+      if (form && root.dataset.move === 'true') {
+        var pf = form.closest('product-form') || form;
+        if (before) pf.parentNode.insertBefore(before, pf);
+        if (after) pf.parentNode.insertBefore(after, pf.nextSibling);
+      }
+
+      if (!form) return;
+
+      // "Llevá 2": cambia la cantidad del formulario de compra de Dawn.
+      var q = qtyInput(form);
+      document.querySelectorAll('input[name="cop-qty-' + SID + '"]').forEach(function (r) {
+        r.addEventListener('change', function () { if (r.checked) { q.value = r.value; q.dispatchEvent(new Event('change', { bubbles: true })); } });
+      });
+
+      bindAddon(form);
+    }
+
+    // Add-ons: solo los que el cliente tilda (cantidad 1 cada uno, aunque lleve 2 almohadones).
+    // Los listeners se atan una sola vez y buscan las casillas actuales.
+    function checkedAddons() {
+      var out = [];
+      document.querySelectorAll('[data-cop-moved="' + SID + '"] [data-cop-addon]').forEach(function (cb) {
+        if (cb.checked) out.push({ id: Number(cb.value), quantity: 1 });
+      });
+      return out;
+    }
+
+    function bindAddon(form) {
+      var flag = '__copAddon_' + SID;
+      if (window[flag]) return;
+      window[flag] = true;
+      var pending = false;
+      var hasPubSub = typeof subscribe === 'function' && typeof PUB_SUB_EVENTS !== 'undefined';
+      var hasCartUi = !!document.querySelector('cart-drawer, cart-notification');
+
+      function post(body) {
+        return fetch(ADD + '.js', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+          body: JSON.stringify(body)
+        });
+      }
+
+      document.addEventListener('submit', function (e) {
+        var extra = checkedAddons();
+        if (!extra.length || e.target !== mainForm()) return;
+        if (hasPubSub && hasCartUi) { pending = true; return; }
+        // Carrito tipo "página" (o tema sin pubsub): agregamos los dos y vamos al carrito.
+        e.preventDefault();
+        e.stopImmediatePropagation();
+        var fd = new FormData(e.target);
+        post({ items: [{ id: Number(fd.get('id')), quantity: parseInt(fd.get('quantity'), 10) || 1 }].concat(extra) })
+          .then(function () { window.location = CART; });
+      }, true);
+
+      if (!(hasPubSub && hasCartUi)) return;
+      subscribe(PUB_SUB_EVENTS.cartError, function () { pending = false; });
+      subscribe(PUB_SUB_EVENTS.cartUpdate, function (ev) {
+        var extra = checkedAddons();
+        if (!pending || !extra.length || !ev || ev.source !== 'product-form') return;
+        pending = false;
+        return post({
+          items: extra,
+          sections: 'cart-drawer,cart-icon-bubble',
+          sections_url: window.location.pathname
+        }).then(function (r) { return r.json(); }).then(function (res) {
+          if (!res || !res.sections) return;
+          var drawer = document.querySelector('cart-drawer');
+          if (drawer && drawer.renderContents) {
+            drawer.renderContents({ id: extra[0].id, sections: res.sections });
+            if (typeof publish === 'function') publish(PUB_SUB_EVENTS.cartUpdate, { source: 'cop-addons' });
+          } else if (res.sections['cart-icon-bubble']) {
+            var bubble = document.getElementById('cart-icon-bubble');
+            var html = new DOMParser().parseFromString(res.sections['cart-icon-bubble'], 'text/html').querySelector('.shopify-section');
+            if (bubble && html) bubble.innerHTML = html.innerHTML;
+          }
+        }).catch(function () {});
+      });
+    }
+
+    ready(init);
+    document.addEventListener('shopify:section:load', function (e) { if (e.detail && e.detail.sectionId === SID) init(); });
+    document.addEventListener('shopify:section:unload', function (e) {
+      if (e.detail && e.detail.sectionId === SID) document.querySelectorAll('[data-cop-moved="' + SID + '"]').forEach(function (n) { n.remove(); });
+    });
+  })();
+</script>
+
+{% schema %}
+{
+  "name": "Tienda: oferta",
+  "tag": "section",
+  "class": "section cop-of-section",
+  "enabled_on": { "templates": ["product"] },
+  "settings": [
+    { "type": "checkbox", "id": "move_into_buybox", "label": "Mover al bloque de compra (arriba y abajo del botón)", "default": true },
+    { "type": "header", "content": "Llevá 2 (oferta real)" },
+    { "type": "checkbox", "id": "show_bundle", "label": "Mostrar \"Llevá 2\"", "default": true },
+    { "type": "range", "id": "bundle_pct", "label": "% de descuento al llevar 2", "min": 5, "max": 30, "step": 1, "unit": "%", "default": 15, "info": "Tiene que ser IGUAL al descuento automático cargado en Shopify (Descuentos > Automático > cantidad mínima 2). Si no coinciden, el precio que se muestra es engañoso." },
+    { "type": "text", "id": "bundle_heading", "label": "Título", "default": "Elegí tu pack 👇" },
+    { "type": "text", "id": "opt1_name", "label": "Opción 1: nombre", "default": "1 Tu Marca" },
+    { "type": "text", "id": "opt1_sub", "label": "Opción 1: bajada", "default": "Para tu copiloto 👸" },
+    { "type": "text", "id": "opt2_name", "label": "Opción 2: nombre ([PCT] = %)", "default": "Llevá 2 y ahorrá [PCT]%" },
+    { "type": "text", "id": "opt2_sub", "label": "Opción 2: bajada", "default": "Una para ella y una para regalar 🎁" },
+    { "type": "text", "id": "opt2_tag", "label": "Opción 2: etiqueta", "default": "PARA REGALAR" },
+    { "type": "text", "id": "bundle_note", "label": "Aclaración", "default": "El descuento se aplica solo en el carrito." },
+    { "type": "header", "content": "Add-ons (casillas SIN tildar)" },
+    { "type": "paragraph", "content": "Cada casilla busca un producto por su handle (el final de la URL: /products/envio-prioritario). Si el producto no existe o no está disponible, la casilla no aparece. El precio sale del producto." },
+    { "type": "text", "id": "addon1_handle", "label": "Add-on 1: handle", "default": "envio-prioritario" },
+    { "type": "text", "id": "addon1_emoji", "label": "Add-on 1: emoji", "default": "⚡" },
+    { "type": "text", "id": "addon1_label", "label": "Add-on 1: nombre", "default": "Envío prioritario" },
+    { "type": "text", "id": "addon1_sub", "label": "Add-on 1: aclaración", "default": "Tu pedido se procesa y despacha primero.", "info": "Tiene que ser verdad: esos pedidos se preparan y despachan antes que el resto. No prometer días menos de viaje." },
+    { "type": "text", "id": "addon2_handle", "label": "Add-on 2: handle", "default": "envio-protegido" },
+    { "type": "text", "id": "addon2_emoji", "label": "Add-on 2: emoji", "default": "🛡️" },
+    { "type": "text", "id": "addon2_label", "label": "Add-on 2: nombre", "default": "Envío protegido" },
+    { "type": "text", "id": "addon2_sub", "label": "Add-on 2: aclaración", "default": "Atención prioritaria: si llega roto o se pierde, nos mandás una foto o video y te reenviamos uno nuevo, sin vueltas.", "info": "Tiene que ser verdad: con evidencia (foto/video o seguimiento perdido) se reenvía uno nuevo sin esperar el reclamo al correo. La garantía legal la tienen todos igual." },
+    { "type": "header", "content": "Envío" },
+    { "type": "select", "id": "ship_mode", "label": "Modo", "options": [ { "value": "stock", "label": "Con stock" }, { "value": "preventa", "label": "Preventa" } ], "default": "preventa", "info": "Sin stock en Argentina: Preventa (con los plazos reales del proveedor)." },
+    { "type": "text", "id": "ship_text", "label": "Texto con stock", "default": "🚚 Envío gratis a todo el país con seguimiento." },
+    { "type": "text", "id": "preorder_text", "label": "Texto de preventa", "default": "📦 Tu pedido se procesa en 5 a 10 días hábiles y el envío tarda 25 a 35 días hábiles." },
+    { "type": "checkbox", "id": "show_payment_icons", "label": "Mostrar los medios de pago activos", "default": true, "info": "Salen solos de los pagos que tengas activados en Shopify." },
+    { "type": "header", "content": "Colores" },
+    { "type": "color", "id": "accent", "label": "Acento", "default": "#0E7C7B" },
+    { "type": "color", "id": "soft_bg", "label": "Fondo de la opción elegida", "default": "#E8F7F6" },
+    { "type": "color", "id": "text_color", "label": "Texto", "default": "#1F2A44" }
+  ],
+  "blocks": [
+    {
+      "type": "confianza",
+      "name": "Ícono de confianza",
+      "limit": 4,
+      "settings": [
+        { "type": "text", "id": "emoji", "label": "Emoji", "default": "🔒" },
+        { "type": "text", "id": "text", "label": "Texto", "default": "Pago seguro" }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "Tienda: oferta",
+      "blocks": [
+        { "type": "confianza", "settings": { "emoji": "🔒", "text": "Pago seguro" } },
+        { "type": "confianza", "settings": { "emoji": "🚚", "text": "Envío con seguimiento" } },
+        { "type": "confianza", "settings": { "emoji": "🔁", "text": "10 días para arrepentirte" } }
+      ]
+    }
+  ]
+}
+{% endschema %}

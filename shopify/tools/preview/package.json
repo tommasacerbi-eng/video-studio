@@ -1,0 +1,12 @@
+{
+  "name": "shopify-preview",
+  "private": true,
+  "description": "Vista previa local de las páginas de producto (tema Dawn + nuestras secciones) con liquidjs + Playwright",
+  "scripts": {
+    "render": "node render.js",
+    "shoot": "node shoot.js"
+  },
+  "dependencies": {
+    "liquidjs": "^10.21.0"
+  }
+}

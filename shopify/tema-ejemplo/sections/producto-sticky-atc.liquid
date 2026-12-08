@@ -1,0 +1,97 @@
+{%- comment -%}
+  Tu Marca: barra fija de compra en el celular. Aparece cuando el botón de compra de Dawn sale de la pantalla.
+  El botón hace "submit" del mismo formulario de Dawn (respeta variante, "Llevá 2" y add-on).
+{%- endcomment -%}
+{%- style -%}
+  #shopify-section-{{ section.id }} .cop-sticky {
+    --cop-accent: {{ section.settings.accent }};
+    --cop-bg: {{ section.settings.bg }};
+    --cop-text: {{ section.settings.text_color }};
+  }
+{%- endstyle -%}
+
+<style>
+  .cop-sticky { position: fixed; left: 0; right: 0; bottom: 0; z-index: 3; display: flex; align-items: center; gap: 1rem; padding: 1rem 1.6rem calc(1rem + env(safe-area-inset-bottom)); background: var(--cop-bg); color: var(--cop-text); box-shadow: 0 -4px 16px rgba(0,0,0,.12); transform: translateY(110%); transition: transform .25s ease; }
+  .cop-sticky.is-visible { transform: translateY(0); }
+  .cop-sticky img { width: 4.8rem; height: 4.8rem; object-fit: cover; border-radius: .8rem; flex: none; }
+  .cop-sticky__info { flex: 1; min-width: 0; line-height: 1.25; }
+  .cop-sticky__title { display: block; font-weight: 700; font-size: 1.35rem; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .cop-sticky__price { font-size: 1.85rem; font-weight: 700; white-space: nowrap; }
+  .cop-sticky__price { display: block; line-height: 1.15; }
+  .cop-sticky__was { display: block; font-size: 1.25rem; color: #4A4F5C; white-space: nowrap; }
+  .cop-sticky__was s { text-decoration-color: #C2412D; text-decoration-thickness: 2px; }
+  .cop-sticky__off { color: #C2412D; font-size: 1.3rem; }
+  .cop-sticky__note { display: block; font-size: 1.15rem; opacity: .85; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .cop-sticky__btn { flex: none; border: 0; border-radius: 99px; padding: 1.3rem 2rem; font-size: 1.6rem; font-weight: 700; background: var(--cop-accent); color: #fff; cursor: pointer; }
+  @media (min-width: 990px) { .cop-sticky.cop-sticky--mobile-only { display: none; } }
+</style>
+
+{%- if product != blank -%}
+  {%- assign v = product.selected_or_first_available_variant -%}
+  <div class="cop-sticky{% if section.settings.mobile_only %} cop-sticky--mobile-only{% endif %}" data-cop-sticky aria-hidden="true">
+    {%- if product.featured_image -%}
+      {{ product.featured_image | image_url: width: 120 | image_tag: loading: 'lazy', width: 48, height: 48, alt: product.title }}
+    {%- endif -%}
+    <div class="cop-sticky__info">
+      {%- comment -%} Precio grande + "Antes $X" tachado arriba (pedido 7/12). Con precio de comparación, esa línea reemplaza al nombre (la foto ya muestra el producto). {%- endcomment -%}
+      {%- if v.compare_at_price > v.price -%}
+        {%- assign off = v.compare_at_price | minus: v.price | times: 100 | divided_by: v.compare_at_price | floor -%}
+        <span class="cop-sticky__was">Antes <s>{{ v.compare_at_price | money }}</s> <b class="cop-sticky__off">-{{ off }}%</b></span>
+      {%- else -%}
+        <span class="cop-sticky__title">{{ section.settings.label | default: product.title }}</span>
+      {%- endif -%}
+      <span class="cop-sticky__price">{{ v.price | money }}</span>
+      {%- if section.settings.note != blank -%}<span class="cop-sticky__note">{{ section.settings.note }}</span>{%- endif -%}
+    </div>
+    <button type="button" class="cop-sticky__btn" data-cop-sticky-btn tabindex="-1">{{ section.settings.button }}</button>
+  </div>
+
+  <script>
+    (function () {
+      var SID = {{ section.id | json }};
+      function init() {
+        var bar = document.querySelector('#shopify-section-' + SID + ' [data-cop-sticky]');
+        var form = document.querySelector('product-form form[action$="/cart/add"]');
+        if (!bar || !form) return;
+        var btn = form.querySelector('[type="submit"]');
+        if (!btn || !('IntersectionObserver' in window)) return;
+        var shown = false;
+        new IntersectionObserver(function (entries) {
+          var e = entries[0];
+          // Se muestra solo si el botón quedó ARRIBA (ya lo pasó), no antes de llegar.
+          shown = !e.isIntersecting && e.boundingClientRect.top < 0;
+          bar.classList.toggle('is-visible', shown);
+          bar.setAttribute('aria-hidden', shown ? 'false' : 'true');
+          bar.querySelector('[data-cop-sticky-btn]').tabIndex = shown ? 0 : -1;
+        }).observe(btn);
+        bar.querySelector('[data-cop-sticky-btn]').addEventListener('click', function () {
+          if (btn.disabled || btn.getAttribute('aria-disabled') === 'true') {
+            btn.scrollIntoView({ behavior: 'smooth', block: 'center' });
+            return;
+          }
+          if (form.requestSubmit) form.requestSubmit(); else btn.click();
+        });
+      }
+      if (document.readyState !== 'loading') init(); else document.addEventListener('DOMContentLoaded', init);
+    })();
+  </script>
+{%- endif -%}
+
+{% schema %}
+{
+  "name": "Tienda: compra fija",
+  "tag": "section",
+  "class": "cop-sticky-section",
+  "enabled_on": { "templates": ["product"] },
+  "settings": [
+    { "type": "checkbox", "id": "mobile_only", "label": "Solo en celular", "default": true },
+    { "type": "text", "id": "label", "label": "Nombre corto", "default": "Tu Marca 😴" },
+    { "type": "text", "id": "button", "label": "Texto del botón", "default": "Agregar al carrito" },
+    { "type": "text", "id": "note", "label": "Aclaración (preventa)", "default": "📦 Preventa · 🚚 envío gratis", "info": "Se ve debajo del precio. Borrala cuando haya stock." },
+    { "type": "color", "id": "accent", "label": "Color del botón", "default": "#0E7C7B" },
+    { "type": "color", "id": "bg", "label": "Fondo", "default": "#FFFFFF" },
+    { "type": "color", "id": "text_color", "label": "Texto", "default": "#1F2A44" }
+  ],
+  "presets": [ { "name": "Tienda: compra fija" } ]
+}
+{% endschema %}

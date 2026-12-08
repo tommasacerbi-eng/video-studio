@@ -1,0 +1,86 @@
+{%- comment -%}
+  Tu Marca: bloque "el regalo para tu copiloto" (nicho: él se lo regala a la novia para el viaje a la costa).
+  Foto + texto + botón que sube al bloque de compra. Sin urgencia falsa: solo fechas reales si se completan.
+{%- endcomment -%}
+{%- style -%}
+  #shopify-section-{{ section.id }} .cop-gift {
+    --cop-bg: {{ section.settings.bg }};
+    --cop-text: {{ section.settings.text_color }};
+    --cop-btn: {{ section.settings.button_bg }};
+  }
+{%- endstyle -%}
+
+<style>
+  .cop-gift { background: var(--cop-bg); color: var(--cop-text); text-align: center; padding: 4.4rem 1.6rem; }
+  .cop-gift__inner { max-width: 60rem; margin: 0 auto; }
+  .cop-gift__kicker { text-transform: uppercase; letter-spacing: .12em; font-size: 1.2rem; font-weight: 700; margin: 0 0 .8rem; opacity: .9; }
+  .cop-gift h2 { margin: 0 0 1.4rem; color: var(--cop-text); }
+  .cop-gift__text { font-size: 1.6rem; line-height: 1.55; margin: 0 0 1.4rem; }
+  .cop-gift__text p { margin: 0 0 .8rem; }
+  .cop-gift__note { font-size: 1.4rem; font-weight: 600; margin: 0 0 2rem; }
+  .cop-gift__img { position: relative; aspect-ratio: 4 / 5; border-radius: 1.6rem; overflow: hidden; background: rgba(255,255,255,.15); margin: 0 auto 2rem; max-width: 42rem; }
+  .cop-gift__img img, .cop-gift__img svg { width: 100%; height: 100%; object-fit: cover; display: block; }
+  .cop-gift__btn { display: inline-block; padding: 1.4rem 3.2rem; border-radius: 99px; background: var(--cop-btn); color: var(--cop-bg); font-weight: 700; font-size: 1.6rem; text-decoration: none; }
+  .cop-gift__missing { position: absolute; inset: auto 0 0 0; background: #fff3cd; color: #664d03; font-size: 1.2rem; padding: .6rem; }
+</style>
+
+<div class="cop-gift">
+  <div class="cop-gift__inner">
+    {%- if section.settings.kicker != blank -%}<p class="cop-gift__kicker">{{ section.settings.kicker }}</p>{%- endif -%}
+    {%- if section.settings.heading != blank -%}<h2 class="h1">{{ section.settings.heading }}</h2>{%- endif -%}
+    {%- if section.settings.image != blank -%}
+      <div class="cop-gift__img">
+        {{ section.settings.image | image_url: width: 900 | image_tag: loading: 'lazy', widths: '375, 550, 900', sizes: '(min-width: 750px) 420px, 100vw', alt: section.settings.heading }}
+      </div>
+    {%- else -%}
+      <div class="cop-gift__img">
+        {%- assign cop_file = section.settings.asset | default: 'cop-05-regalo.jpg' -%}
+        {%- render 'cop-asset-img', file: cop_file, alt: section.settings.heading -%}
+      </div>
+    {%- endif -%}
+    {%- if section.settings.text != blank -%}<div class="cop-gift__text">{{ section.settings.text }}</div>{%- endif -%}
+    {%- if section.settings.note != blank -%}<p class="cop-gift__note">{{ section.settings.note }}</p>{%- endif -%}
+    {%- if section.settings.button != blank -%}
+      <a class="cop-gift__btn" href="#MainContent" data-cop-to-buy>{{ section.settings.button }}</a>
+    {%- endif -%}
+  </div>
+</div>
+
+<script>
+  (function () {
+    var SID = {{ section.id | json }};
+    function go(e) {
+      var f = document.querySelector('product-form');
+      if (!f) return;
+      e.preventDefault();
+      f.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    }
+    function init() {
+      var a = document.querySelector('#shopify-section-' + SID + ' [data-cop-to-buy]');
+      if (a) a.addEventListener('click', go);
+    }
+    if (document.readyState !== 'loading') init(); else document.addEventListener('DOMContentLoaded', init);
+  })();
+</script>
+
+{% schema %}
+{
+  "name": "Tienda: regalo",
+  "tag": "section",
+  "class": "section cop-gift-section",
+  "settings": [
+    { "type": "text", "id": "kicker", "label": "Arriba del título", "default": "El regalo 🎁" },
+    { "type": "text", "id": "heading", "label": "Título", "default": "El regalo que tu copiloto no sabía que necesitaba 👸" },
+    { "type": "image_picker", "id": "image", "label": "Foto" },
+    { "type": "text", "id": "asset", "label": "Foto que viene con el tema (si no elegís una)", "default": "cop-05-regalo.jpg", "info": "Archivo que ya viene dentro del tema (assets/). Se usa solo si la foto de arriba está vacía. Para cambiarla, elegí una foto arriba." },
+    { "type": "text", "id": "missing_note", "label": "Nota interna", "default": "imagenes/05-recien-destapado-regalo.jpg (frame revelado c93b6bbe)" },
+    { "type": "richtext", "id": "text", "label": "Texto", "default": "<p>Para la que se duerme antes de Dolores y se despierta en Mardel 😴🌊</p><p>Vos manejás, ella descansa. Y en casa lo sigue usando en el sillón.</p>" },
+    { "type": "text", "id": "note", "label": "Nota (envío para fechas)", "default": "Es preventa: tu pedido se procesa en 5 a 10 días hábiles y el envío tarda 25 a 35 días hábiles. Si es para una fecha, comprala con tiempo 🚚", "info": "Solo fechas reales. Nada de \"quedan pocas\" ni timers." },
+    { "type": "text", "id": "button", "label": "Botón", "default": "Quiero regalarla 🎁" },
+    { "type": "color", "id": "bg", "label": "Fondo", "default": "#0E7C7B" },
+    { "type": "color", "id": "text_color", "label": "Texto", "default": "#FFFFFF" },
+    { "type": "color", "id": "button_bg", "label": "Fondo del botón", "default": "#FFFFFF" }
+  ],
+  "presets": [ { "name": "Tienda: regalo" } ]
+}
+{% endschema %}

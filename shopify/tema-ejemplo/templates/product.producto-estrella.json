@@ -1,0 +1,611 @@
+{
+  "sections": {
+    "main": {
+      "type": "main-product",
+      "blocks": {
+        "marca": {
+          "type": "text",
+          "settings": {
+            "text": "Tu Marca 🌊",
+            "text_style": "uppercase"
+          }
+        },
+        "title": {
+          "type": "title",
+          "settings": {}
+        },
+        "rating": {
+          "type": "rating",
+          "settings": {}
+        },
+        "bajada": {
+          "type": "text",
+          "settings": {
+            "text": "El almohadón para que tu copiloto duerma en la ruta 😴🚗",
+            "text_style": "subtitle"
+          }
+        },
+        "price": {
+          "type": "price",
+          "settings": {}
+        },
+        "variant_picker": {
+          "type": "variant_picker",
+          "settings": {
+            "picker_type": "button",
+            "swatch_shape": "none"
+          }
+        },
+        "buy_buttons": {
+          "type": "buy_buttons",
+          "settings": {
+            "show_dynamic_checkout": false,
+            "show_gift_card_recipient": false,
+            "show_physical_stores": false,
+            "cop_label": "Agregar al carrito",
+            "cop_note": "Preventa: se procesa en 5 a 10 días hábiles"
+          }
+        },
+        "tab_envio": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "Preventa y envío gratis",
+            "icon": "truck",
+            "content": "<p><strong>Es preventa.</strong> Tu pedido se procesa en 5 a 10 días hábiles y el envío tarda 25 a 35 días hábiles.</p><p>🚚 Envío gratis a todo el país, con número de seguimiento por mail cuando sale.</p>"
+          }
+        },
+        "tab_cambios": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "Cambios y arrepentimiento",
+            "icon": "return",
+            "content": "<p>Tenés 10 días desde que la recibís para arrepentirte (Ley 24.240). Si llega fallada, te la cambiamos (garantía legal de 6 meses). Antes de que salga, podés cancelar y te devolvemos la plata.</p>"
+          }
+        },
+        "lanzamiento": {
+          "type": "text",
+          "settings": {
+            "text": "🏷️ Precio de lanzamiento hasta el [FECHA FIN LANZAMIENTO]",
+            "text_style": "body"
+          }
+        },
+        "preventa": {
+          "type": "text",
+          "settings": {
+            "text": "📦 PREVENTA · 🚚 Envío gratis a todo el país",
+            "text_style": "body"
+          }
+        },
+        "beneficios": {
+          "type": "cop_beneficios",
+          "settings": {
+            "emoji_1": "😴",
+            "text_1": "Sostiene cabeza, brazo y costado: chau cabeza contra la ventana",
+            "emoji_2": "☁️",
+            "text_2": "Gris liso, suave al tacto: combina con cualquier auto",
+            "emoji_3": "🎁",
+            "text_3": "El regalo ideal para el viaje a la costa"
+          }
+        },
+        "linea_datos": {
+          "type": "cop_nota",
+          "settings": {
+            "text": "1,70 m de almohada · 3 kg · terciopelo suave",
+            "link_ficha": true,
+            "more": "Ver medidas"
+          }
+        },
+        "costo_viaje": {
+          "type": "cop_costo_viaje",
+          "settings": {
+            "text": "Si la usan en 10 viajes a la costa (ida y vuelta), sale menos de $10.000 por tramo. Y en casa, todas las noches 😴",
+            "viajes": 10,
+            "tope": 10000
+          }
+        },
+        "ficha": {
+          "type": "cop_ficha",
+          "settings": {
+            "heading": "Lo que recibís 📏",
+            "open": true,
+            "content": "<ul><li><strong>Medidas:</strong> 1,70 m de largo total · forma de G · 125 × 70 cm (±2 cm)</li><li><strong>Peso:</strong> 3 kg</li><li><strong>Funda:</strong> terciopelo suave, gris liso</li><li><strong>Relleno:</strong> fibra</li><li><strong>Cómo llega:</strong> comprimida al vacío en un paquete plano (35 × 28 × 13,5 cm). La sacás de la bolsa y en unas horas recupera su volumen (hasta 72 h para quedar completa).</li><li><strong>Envío:</strong> te la mandamos nosotros, gratis puerta a puerta a todo el país 🚚</li></ul>"
+          }
+        },
+        "llega": {
+          "type": "cop_llega",
+          "settings": {
+            "asset": "cop-llega-comprimida.jpg",
+            "alt": "Tu Marca gris comprimida al vacío en su bolsa transparente, como llega",
+            "text": "<p><strong>Llega comprimida al vacío 📦</strong> (35 × 28 × 13,5 cm).</p><p>La abrís y en unas horas recupera su forma (hasta 72 h para quedar completa) ✨</p>"
+          }
+        }
+      },
+      "block_order": [
+        "marca",
+        "title",
+        "rating",
+        "bajada",
+        "price",
+        "linea_datos",
+        "costo_viaje",
+        "lanzamiento",
+        "preventa",
+        "beneficios",
+        "variant_picker",
+        "buy_buttons",
+        "ficha",
+        "llega",
+        "tab_envio",
+        "tab_cambios"
+      ],
+      "settings": {
+        "enable_sticky_info": true,
+        "media_size": "medium",
+        "constrain_to_viewport": true,
+        "media_fit": "cover",
+        "gallery_layout": "thumbnail_slider",
+        "mobile_thumbnails": "hide",
+        "media_position": "left",
+        "image_zoom": "lightbox",
+        "hide_variants": false,
+        "enable_video_looping": true,
+        "padding_top": 12,
+        "padding_bottom": 12
+      }
+    },
+    "oferta": {
+      "type": "producto-oferta",
+      "settings": {
+        "ship_mode": "preventa"
+      },
+      "blocks": {
+        "confianza_1": {
+          "type": "confianza",
+          "settings": {
+            "emoji": "🔒",
+            "text": "Pago seguro"
+          }
+        },
+        "confianza_2": {
+          "type": "confianza",
+          "settings": {
+            "emoji": "🚚",
+            "text": "Envío gratis con seguimiento"
+          }
+        },
+        "confianza_3": {
+          "type": "confianza",
+          "settings": {
+            "emoji": "🔁",
+            "text": "10 días para arrepentirte"
+          }
+        }
+      },
+      "block_order": [
+        "confianza_1",
+        "confianza_2",
+        "confianza_3"
+      ]
+    },
+    "sticky_atc": {
+      "type": "producto-sticky-atc",
+      "settings": {
+        "button": "Agregar al carrito",
+        "note": "📦 Preventa · 🚚 envío gratis"
+      }
+    },
+    "resenas": {
+      "type": "producto-resenas",
+      "settings": {}
+    },
+    "historia": {
+      "type": "producto-historia",
+      "settings": {},
+      "blocks": {
+        "medio_1": {
+          "type": "medio",
+          "settings": {
+            "missing_note": "video corto en loop (MP4) del producto en uso",
+            "alt": "Chica abrazada a Tu Marca, sonriendo con los ojos cerrados en el asiento del acompañante",
+            "asset": "cop-01-abraza-loop.jpg"
+          }
+        },
+        "parrafo_2": {
+          "type": "parrafo",
+          "settings": {
+            "title": "Se acabó la cabeza contra la ventana 😩",
+            "text": "<p>Se duerme en la ruta y la cabeza se le va contra la ventana. Tu Marca la sostiene entera: se apoya, abraza y se duerme.</p>"
+          }
+        },
+        "medio_3": {
+          "type": "medio",
+          "settings": {
+            "missing_note": "foto: 02-sentada-con-almohadon",
+            "alt": "Chica sentada en el asiento del acompañante con Tu Marca puesta y sentada entre los dos lados de la G",
+            "asset": "cop-02-sentada.jpg"
+          }
+        },
+        "parrafo_4": {
+          "type": "parrafo",
+          "settings": {
+            "title": "Se pone en segundos 🚗",
+            "text": "<p>La apoyás en el asiento con la parte ancha de la G arriba del respaldo. Ella se sienta y se pone el cinturón como siempre, directo sobre el cuerpo.</p>"
+          }
+        },
+        "medio_5": {
+          "type": "medio",
+          "settings": {
+            "missing_note": "foto: 04-dormida-cinturon",
+            "alt": "Chica dormida apoyada en Tu Marca con el cinturón puesto directo sobre el cuerpo",
+            "asset": "cop-04-dormida-cinturon.jpg"
+          }
+        },
+        "parrafo_6": {
+          "type": "parrafo",
+          "settings": {
+            "title": "Suave, lisa y para todo el año ☁️",
+            "text": "<p>Tubo gordo y mullido, funda gris lisa y suave. En la ruta es su lugar para dormir; en casa, la almohada del sillón.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "medio_1",
+        "parrafo_2",
+        "medio_3",
+        "parrafo_4",
+        "medio_5",
+        "parrafo_6"
+      ]
+    },
+    "problema_solucion": {
+      "type": "producto-problema-solucion",
+      "settings": {
+        "heading": "La idea 📦🤢 → Tu Marca 😴✅",
+        "label_bad": "La idea 📦🤢",
+        "missing_bad": "imagenes/07-antes-la-idea-carton.jpg (chiste del reel C2: almohadón de cartón)",
+        "label_good": "Tu Marca 😴💕",
+        "missing_good": "imagenes/06-abraza-y-sonrie.jpg",
+        "text": "<p>Apoyar la cabeza en cualquier cosa dura no sirve: cuello torcido, cabeza contra la ventana y llega cansada. Con Tu Marca: se apoya, abraza y llega descansada a la costa 🌊</p>",
+        "asset_bad": "cop-07-idea-carton.jpg",
+        "asset_good": "cop-06-abraza-sonrie.jpg"
+      }
+    },
+    "partes": {
+      "type": "producto-partes",
+      "settings": {
+        "subheading": "Una sola almohada en forma de G, de 1,70 m, suave y mullida.",
+        "missing_note": "foto: 08-partes-almohadon-entero",
+        "asset": "cop-08-partes.jpg"
+      },
+      "blocks": {
+        "parte_1": {
+          "type": "parte",
+          "settings": {
+            "title": "La parte ancha de arriba 😴",
+            "text": "Va arriba del respaldo, detrás de la cabeza. Ahí apoya la cabeza y deja de cabecear en cada pozo.",
+            "x": 72,
+            "y": 20
+          }
+        },
+        "parte_2": {
+          "type": "parte",
+          "settings": {
+            "title": "El lado largo 🤗",
+            "text": "Baja por delante del cuerpo, del lado de la consola. Lo abraza como un peluche gigante y suelta los hombros.",
+            "x": 62,
+            "y": 60
+          }
+        },
+        "parte_3": {
+          "type": "parte",
+          "settings": {
+            "title": "El lado corto 🚪",
+            "text": "Queda del lado de la puerta. Sostiene el brazo y la separa de la ventana.",
+            "x": 36,
+            "y": 50
+          }
+        },
+        "parte_4": {
+          "type": "parte",
+          "settings": {
+            "title": "La curva de abajo 🦵",
+            "text": "Cierra la G sobre las piernas. Va sostenida y cómoda todo el viaje.",
+            "x": 52,
+            "y": 84
+          }
+        }
+      },
+      "block_order": [
+        "parte_1",
+        "parte_2",
+        "parte_3",
+        "parte_4"
+      ]
+    },
+    "pasos": {
+      "type": "producto-pasos",
+      "settings": {},
+      "blocks": {
+        "paso_1": {
+          "type": "paso",
+          "settings": {
+            "title": "Él la pone 🎁",
+            "text": "Apoyala en el asiento del acompañante, con la parte ancha de la G arriba del respaldo.",
+            "missing_note": "foto: 09-paso1-el-lo-pone",
+            "asset": "cop-09-paso1-el-la-pone.jpg"
+          }
+        },
+        "paso_2": {
+          "type": "paso",
+          "settings": {
+            "title": "Ella se sienta 🚗",
+            "text": "Se sienta entre los dos lados de la G y se pone el cinturón directo sobre el cuerpo.",
+            "missing_note": "foto: 02-sentada-con-almohadon",
+            "asset": "cop-02-sentada.jpg"
+          }
+        },
+        "paso_3": {
+          "type": "paso",
+          "settings": {
+            "title": "Abraza y a dormir 😴",
+            "text": "Apoya la cabeza arriba, abraza el lado largo y se despierta en la costa 🌊",
+            "missing_note": "foto: 03-dormida-ruta-toallon",
+            "asset": "cop-03-dormida-ruta.jpg"
+          }
+        }
+      },
+      "block_order": [
+        "paso_1",
+        "paso_2",
+        "paso_3"
+      ]
+    },
+    "comparacion": {
+      "type": "producto-comparacion",
+      "settings": {},
+      "blocks": {
+        "fila_1": {
+          "type": "fila",
+          "settings": {
+            "feature": "Sostiene la cabeza 😴",
+            "us": true,
+            "them": true
+          }
+        },
+        "fila_2": {
+          "type": "fila",
+          "settings": {
+            "feature": "Algo para abrazar 🤗",
+            "us": true,
+            "them": false
+          }
+        },
+        "fila_3": {
+          "type": "fila",
+          "settings": {
+            "feature": "Apoya el brazo y el costado 💪",
+            "us": true,
+            "them": false
+          }
+        },
+        "fila_4": {
+          "type": "fila",
+          "settings": {
+            "feature": "Separa de la ventana 🚪",
+            "us": true,
+            "them": false
+          }
+        },
+        "fila_5": {
+          "type": "fila",
+          "settings": {
+            "feature": "Sirve en casa (sillón o cama) 🛋️",
+            "us": true,
+            "them": false
+          }
+        },
+        "fila_6": {
+          "type": "fila",
+          "settings": {
+            "feature": "Suave para abrazar todo el viaje ☁️",
+            "us": true,
+            "them": false
+          }
+        },
+        "fila_7": {
+          "type": "fila",
+          "settings": {
+            "feature": "Entra en la mochila 🎒 (la nuestra es grande, va en el auto)",
+            "us": false,
+            "them": true
+          }
+        }
+      },
+      "block_order": [
+        "fila_1",
+        "fila_2",
+        "fila_3",
+        "fila_4",
+        "fila_5",
+        "fila_6",
+        "fila_7"
+      ]
+    },
+    "regalo": {
+      "type": "producto-regalo",
+      "settings": {
+        "missing_note": "foto del producto como regalo",
+        "note": "Es preventa: tu pedido se procesa en 5 a 10 días hábiles y el envío tarda 25 a 35 días hábiles. Si es para una fecha, comprala con tiempo 🚚",
+        "asset": "cop-05-regalo.jpg"
+      }
+    },
+    "faq": {
+      "type": "producto-faq",
+      "settings": {},
+      "blocks": {
+        "pregunta_1": {
+          "type": "pregunta",
+          "settings": {
+            "question": "¿Entra en mi auto? 🚗",
+            "answer": "<p>Está pensada para el asiento del acompañante de la mayoría de los autos y camionetas con apoyacabezas. Es grande a propósito: tapa el respaldo y la parte ancha va arriba.</p>"
+          }
+        },
+        "pregunta_2": {
+          "type": "pregunta",
+          "settings": {
+            "question": "¿Es segura con el cinturón? 🔒",
+            "answer": "<p>El cinturón va siempre directo sobre el cuerpo, nunca por encima del almohadón. Usala con el respaldo en la posición de siempre, no acostada.</p><p>Si el respaldo tiene airbag lateral (dice AIRBAG en el costado), no lo tapes. Es solo para la acompañante: nunca para el que maneja.</p>"
+          }
+        },
+        "pregunta_3": {
+          "type": "pregunta",
+          "settings": {
+            "question": "¿Es muy grande? 📏",
+            "answer": "<p>Sí, es grande, como una almohada de embarazada. Por eso sostiene todo el cuerpo. Cuando no la usan, va en el asiento de atrás o en el baúl.</p>"
+          }
+        },
+        "pregunta_4": {
+          "type": "pregunta",
+          "settings": {
+            "question": "¿Cómo se lava? 🧼",
+            "answer": "<p>Seguí las indicaciones de cuidado de la etiqueta. Para el día a día, alcanza con sacudirla y airearla.</p>"
+          }
+        },
+        "pregunta_5": {
+          "type": "pregunta",
+          "settings": {
+            "question": "¿Sirve en casa? 🛋️",
+            "answer": "<p>Sí. Es la almohada ideal para el sillón, para leer o para dormir abrazada.</p>"
+          }
+        },
+        "pregunta_6": {
+          "type": "pregunta",
+          "settings": {
+            "question": "¿Cuánto tarda en llegar? 🚚",
+            "answer": "<p><strong>Es preventa.</strong> Tu pedido se procesa en 5 a 10 días hábiles y el envío tarda 25 a 35 días hábiles. Te mandamos el seguimiento por mail cuando sale. El envío es gratis.</p>"
+          }
+        },
+        "pregunta_7": {
+          "type": "pregunta",
+          "settings": {
+            "question": "¿Y si no me gusta? 🔁",
+            "answer": "<p>Tenés 10 días desde que la recibís para arrepentirte, con el botón de arrepentimiento. Te devolvemos la plata. Mirá la garantía más abajo.</p>"
+          }
+        },
+        "pregunta_8": {
+          "type": "pregunta",
+          "settings": {
+            "question": "¿Qué es la preventa? 📦",
+            "answer": "<p>Comprás ahora y te la mandamos cuando entra el lote. Tu pedido se procesa en 5 a 10 días hábiles y el envío tarda 25 a 35 días hábiles. Si cambiás de idea antes de que salga, cancelás y te devolvemos la plata.</p>"
+          }
+        },
+        "pregunta_precio": {
+          "type": "pregunta",
+          "settings": {
+            "question": "¿Por qué sale $199.999? 🤔",
+            "answer": "<p>Porque no es una almohada de cuello: es una almohada de cuerpo entero de 1,70 m y 3 kg, con envío gratis puerta a puerta a todo el país incluido. Sostiene cabeza, brazo y costado, y en casa la seguís usando en el sillón o la cama.</p><p>Si llega fallada, te la cambiamos, y tenés 10 días desde que la recibís para arrepentirte.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "pregunta_precio",
+        "pregunta_1",
+        "pregunta_2",
+        "pregunta_3",
+        "pregunta_4",
+        "pregunta_5",
+        "pregunta_6",
+        "pregunta_8",
+        "pregunta_7"
+      ]
+    },
+    "garantia": {
+      "type": "producto-garantia",
+      "settings": {},
+      "blocks": {
+        "item_1": {
+          "type": "item",
+          "settings": {
+            "emoji": "📦",
+            "title": "Preventa con envío gratis",
+            "text": "<p>Tu pedido se procesa en 5 a 10 días hábiles y el envío tarda 25 a 35 días hábiles. Te mandamos el seguimiento por mail.</p>"
+          }
+        },
+        "item_2": {
+          "type": "item",
+          "settings": {
+            "emoji": "🔁",
+            "title": "10 días para arrepentirte",
+            "text": "<p>Si no la querés, nos avisás dentro de los 10 días de recibirla y te devolvemos la plata. La devolución corre por nuestra cuenta.</p>"
+          }
+        },
+        "item_3": {
+          "type": "item",
+          "settings": {
+            "emoji": "🛡️",
+            "title": "Si llega fallada, te la cambiamos",
+            "text": "<p>Garantía legal de 6 meses por fallas de fabricación. Escribinos con una foto y lo resolvemos.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "item_1",
+        "item_2",
+        "item_3"
+      ]
+    },
+    "reels": {
+      "type": "producto-reels",
+      "settings": {},
+      "blocks": {
+        "reel_1": {
+          "type": "reel",
+          "settings": {
+            "asset": "cop-reel-1.mp4",
+            "poster": "cop-reel-1.jpg",
+            "caption": "Él la pone, ella se sienta 🚗",
+            "alt": "Él pone Tu Marca en el asiento del acompañante y ella se sienta entre los dos lados de la G"
+          }
+        },
+        "reel_2": {
+          "type": "reel",
+          "settings": {
+            "asset": "cop-reel-2.mp4",
+            "poster": "cop-reel-2.jpg",
+            "caption": "Dormida en la ruta 😴",
+            "alt": "Ella dormida en la ruta apoyada en Tu Marca, tapada con un toallón"
+          }
+        },
+        "reel_3": {
+          "type": "reel",
+          "settings": {
+            "asset": "cop-reel-3.mp4",
+            "poster": "cop-reel-3.jpg",
+            "caption": "Abrazada todo el viaje 🤗",
+            "alt": "Ella abraza Tu Marca y sonríe; después va recostada con el cinturón puesto"
+          }
+        }
+      },
+      "block_order": [
+        "reel_1",
+        "reel_2",
+        "reel_3"
+      ]
+    }
+  },
+  "order": [
+    "main",
+    "oferta",
+    "sticky_atc",
+    "resenas",
+    "historia",
+    "problema_solucion",
+    "reels",
+    "partes",
+    "pasos",
+    "comparacion",
+    "regalo",
+    "faq",
+    "garantia"
+  ]
+}

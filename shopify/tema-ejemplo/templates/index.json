@@ -1,0 +1,113 @@
+{
+  "sections": {
+    "hero": {
+      "type": "tienda-home-hero",
+      "settings": {
+        "layout": "hero",
+        "product_handle": "producto-estrella",
+        "asset": "cop-hero-principal.jpg"
+      }
+    },
+    "beneficios": {
+      "type": "tienda-beneficios",
+      "blocks": {
+        "b1": {
+          "type": "beneficio",
+          "settings": {
+            "emoji": "😴",
+            "text": "Sostiene cabeza, brazo y costado: chau cabeza contra la ventana"
+          }
+        },
+        "b2": {
+          "type": "beneficio",
+          "settings": {
+            "emoji": "☁️",
+            "text": "Gris liso, suave al tacto: combina con cualquier auto"
+          }
+        },
+        "b3": {
+          "type": "beneficio",
+          "settings": {
+            "emoji": "🎁",
+            "text": "El regalo ideal para el viaje a la costa"
+          }
+        }
+      },
+      "block_order": [
+        "b1",
+        "b2",
+        "b3"
+      ],
+      "settings": {}
+    },
+    "idea": {
+      "type": "producto-problema-solucion",
+      "settings": {
+        "heading": "La idea 📦🤢 → Tu Marca 😴✅",
+        "label_bad": "La idea 📦🤢",
+        "missing_bad": "imagenes/07-antes-la-idea-carton.jpg (chiste del reel C2: almohadón de cartón)",
+        "label_good": "Tu Marca 😴💕",
+        "missing_good": "imagenes/06-abraza-y-sonrie.jpg",
+        "text": "<p>Apoyar la cabeza en cualquier cosa dura no sirve: cuello torcido, cabeza contra la ventana y llega cansada. Con Tu Marca: se apoya, abraza y llega descansada a la costa 🌊</p>",
+        "asset_bad": "cop-07-idea-carton.jpg",
+        "asset_good": "cop-06-abraza-sonrie.jpg"
+      }
+    },
+    "pasos": {
+      "type": "producto-pasos",
+      "settings": {},
+      "blocks": {
+        "paso_1": {
+          "type": "paso",
+          "settings": {
+            "title": "Él la pone 🎁",
+            "text": "Apoyala en el asiento del acompañante, con la parte ancha de la G arriba del respaldo.",
+            "missing_note": "foto: 09-paso1-el-lo-pone",
+            "asset": "cop-09-paso1-el-la-pone.jpg"
+          }
+        },
+        "paso_2": {
+          "type": "paso",
+          "settings": {
+            "title": "Ella se sienta 🚗",
+            "text": "Se sienta entre los dos lados de la G y se pone el cinturón directo sobre el cuerpo.",
+            "missing_note": "foto: 02-sentada-con-almohadon",
+            "asset": "cop-02-sentada.jpg"
+          }
+        },
+        "paso_3": {
+          "type": "paso",
+          "settings": {
+            "title": "Abraza y a dormir 😴",
+            "text": "Apoya la cabeza arriba, abraza el lado largo y se despierta en la costa 🌊",
+            "missing_note": "foto: 03-dormida-ruta-toallon",
+            "asset": "cop-03-dormida-ruta.jpg"
+          }
+        }
+      },
+      "block_order": [
+        "paso_1",
+        "paso_2",
+        "paso_3"
+      ]
+    },
+    "cta": {
+      "type": "tienda-home-hero",
+      "settings": {
+        "layout": "cta",
+        "eyebrow": "",
+        "heading": "Llevala en el próximo viaje 🌊",
+        "text": "",
+        "product_handle": "producto-estrella",
+        "bg": "#E8F7F6"
+      }
+    }
+  },
+  "order": [
+    "hero",
+    "beneficios",
+    "idea",
+    "pasos",
+    "cta"
+  ]
+}

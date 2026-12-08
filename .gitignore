@@ -1,0 +1,35 @@
+# Media pesada: queda en Higgsfield (guardá los IDs) o en tu compu, no en git
+*.mp4
+*.mov
+*.webm
+*.mkv
+*.wav
+*.mp3
+*.m4a
+*.zip
+*.psd
+projects/**/*.jpg
+projects/**/*.jpeg
+projects/**/*.png
+projects/**/*.webp
+products/**/*.jpg
+products/**/*.png
+products/**/*.webp
+
+# Herramientas
+node_modules/
+.cache/
+out/
+__pycache__/
+.venv/
+venv/
+
+# Secretos y configuración local
+.env
+.env.*
+*.key
+.claude/settings.local.json
+
+# Sistema
+.DS_Store
+Thumbs.db

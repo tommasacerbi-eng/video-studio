@@ -1,0 +1,54 @@
+SEEDANCE 2.0 — 5s SHOCKED DROP REVEAL (SnugRide)
+
+Handheld camera, first-person phone feel. Single continuous clip. No cuts. One directed horizontal pan. Start frame: Image 1 (shocked boy, camo tee, holding a clear cup of orange juice, warehouse aisle). Pan target: Image 2 (SnugRide box pyramid stacked on a blue pallet under orange racking, "1919" rack tag). REF 1 = the boy + aisle; REF 2 = the SnugRide pallet stack the camera lands on — reproduce its boxes verbatim, wordmark/cloud logo/four animals, no re-lettering. Real-time pace, no slow motion, no fast motion. Vertical 9:16.
+
+SHOT-BY-SHOT EFFECTS TIMELINE
+
+SHOT 1 (0.0–1.2s) — The shock
+EFFECT: locked handheld hold + micro-sway
+The boy holds the shocked open-mouth face, wide eyes, cup of orange juice gripped at chest. Tiny breath, expression intensifying. Camera steady on him, natural handheld sway only.
+EXIT: his grip starts to loosen on the cup.
+
+SHOT 2 (1.2–2.2s) — Drops the juice
+EFFECT: object drop + natural gravity
+Without pausing, his hand opens and the juice cup drops straight down out of the bottom of frame — real fall, a little juice motion, the cup leaves his hand cleanly. His eyes stay locked forward, still shocked. Camera holds on him.
+EXIT: his other arm begins to lift.
+
+SHOT 3 (2.2–3.0s) — The point
+EFFECT: arm raise + directional gesture
+In one continuous motion he throws his arm up and out, index finger pointing off to the side toward the stacked boxes. Body turns slightly with the point. This gesture cues the camera move.
+EXIT: camera releases from him and begins to travel along the point line.
+
+SHOT 4 (3.0–4.2s) — Camera follows the point (SIGNATURE BEAT)
+EFFECT: single directed horizontal pan + natural motion blur
+The camera pans smoothly and horizontally in the exact direction he points — one decisive move along his arm line, natural handheld motion blur, no whip, no orbit, no tilt. It travels off the boy and across the aisle, arriving square on the SnugRide pallet stack.
+EXIT: pan decelerates and settles on the boxes.
+
+SHOT 5 (4.2–5.0s) — Land on the stack
+EFFECT: settle + locked hold
+Frame settles on the SnugRide box pyramid on the blue pallet under the orange racking, boxes front-face-out and readable — "snugride" wordmark, cloud logo, four printed animals. Small handheld settle. Hold. End.
+
+DIALOGUE: none — natural gasp/breath from the boy only. No spoken line.
+
+MASTER EFFECTS INVENTORY
+1. Locked handheld micro-sway — 2x (Shots 1–2) — keeps it phone-shot.
+2. Object drop — 1x (Shot 2) — the juice falls.
+3. Directional point gesture — 1x (Shot 3) — cues the move.
+4. Single directed horizontal pan + motion blur — 1x (Shot 4) — the camera follows the point. Signature beat.
+5. Settle + terminal hold — 1x (Shot 5) — resolves on the readable stack.
+
+EFFECTS DENSITY MAP
+0.0–2.2s = LOW (hold + juice drop — 2 effects)
+2.2–3.0s = LOW-MEDIUM (arm raise + point — 1 effect)
+3.0–4.2s = MEDIUM (directed pan + motion blur — 2 effects)
+4.2–5.0s = LOW (settle + hold on stack)
+
+ENERGY ARC
+Act 1 (0.0–3.0s): the reaction — the boy's shock peaks, the cup drops, and he flings an arm out to point, all in one unbroken build.
+Act 2 (3.0–5.0s): the payoff — the camera obeys the point, sweeps horizontally across the aisle and lands on the SnugRide pallet stack, resolving on a clean readable product frame.
+
+AUDIO: warehouse ambience — fluorescent hum, faint background shoppers, cart rattle. Soft cup-drop sound. Boy's natural gasp. No music, no dialogue.
+
+NEGATIVE LOCKS: ONE continuous clip — no cuts, no jump between the boy and the boxes; the pan animates on screen. Camera moves ONCE, horizontal, in the point direction only — no whip, no orbit, no tilt, no second move, no zoom. Boy's face does not morph — camo tee, grey cargo shorts, dark curly hair stay identical. Box design does not change — SnugRide wordmark, cloud logo and four animals stay identical and legible across the stack, no re-lettering, no drift. Only ONE cup, it drops once. Hands and fingers do not morph or change count. Warehouse racking, floor and lighting stay fixed. Real-time only, no slow/fast motion.
+
+Ultra realistic UGC iPhone quality.

@@ -1,0 +1,193 @@
+{
+  "slug": "tema-ejemplo",
+  "template_suffix": "producto-estrella",
+  "shop_name": "Tu Marca",
+  "locale": "es.json",
+  "product": {
+    "handle": "producto-estrella",
+    "title": "Tu producto estrella",
+    "option_name": "Color",
+    "variants": [
+      {
+        "title": "Gris",
+        "price": 19999900,
+        "compare_at_price": 24999900
+      }
+    ],
+    "gallery": [
+      {
+        "src": "falta:foto principal del producto|4/5",
+        "alt": "Foto principal"
+      },
+      {
+        "src": "falta:producto en uso|4/5",
+        "alt": "Producto en uso"
+      },
+      {
+        "src": "falta:detalle|4/5",
+        "alt": "Detalle"
+      }
+    ]
+  },
+  "overrides": {},
+  "menus": {
+    "main-menu": [
+      {
+        "title": "Inicio",
+        "url": "/"
+      },
+      {
+        "title": "Tu Marca",
+        "url": "/products/producto-estrella"
+      },
+      {
+        "title": "Contacto",
+        "url": "/pages/contact"
+      }
+    ],
+    "footer": [
+      {
+        "title": "Botón de arrepentimiento",
+        "url": "/pages/arrepentimiento"
+      },
+      {
+        "title": "Política de reembolso",
+        "url": "/policies/refund-policy"
+      },
+      {
+        "title": "Política de envío",
+        "url": "/policies/shipping-policy"
+      },
+      {
+        "title": "Política de privacidad",
+        "url": "/policies/privacy-policy"
+      },
+      {
+        "title": "Términos del servicio",
+        "url": "/policies/terms-of-service"
+      }
+    ]
+  },
+  "theme_dir": "shopify/tema-ejemplo",
+  "addons": [
+    {
+      "handle": "envio-prioritario",
+      "title": "Envío prioritario",
+      "price": 500000
+    },
+    {
+      "handle": "envio-protegido",
+      "title": "Envío protegido",
+      "price": 250000
+    },
+    {
+      "handle": "antifaz-gris",
+      "title": "Antifaz de terciopelo gris",
+      "price": 2999900
+    }
+  ],
+  "payment_types": [
+    "visa",
+    "master",
+    "american_express",
+    "mercado_pago"
+  ],
+  "pages": [
+    {
+      "out": "index.html",
+      "template": "index",
+      "page_type": "index",
+      "path": "/",
+      "title": "Tu Marca"
+    },
+    {
+      "out": "producto.html",
+      "template": "product.producto-estrella",
+      "path": "/products/producto-estrella"
+    },
+    {
+      "out": "producto-carrito.html",
+      "cart": [
+        {
+          "handle": "producto-estrella",
+          "quantity": 1
+        },
+        {
+          "handle": "antifaz-gris",
+          "quantity": 1
+        }
+      ],
+      "template": "product.producto-estrella",
+      "path": "/products/producto-estrella"
+    },
+    {
+      "out": "producto-carrito-solo.html",
+      "cart": [
+        {
+          "handle": "producto-estrella",
+          "quantity": 1
+        }
+      ],
+      "template": "product.producto-estrella",
+      "path": "/products/producto-estrella"
+    },
+    {
+      "out": "carrito.html",
+      "cart": [
+        {
+          "handle": "producto-estrella",
+          "quantity": 1
+        },
+        {
+          "handle": "antifaz-gris",
+          "quantity": 1
+        },
+        {
+          "handle": "envio-protegido",
+          "quantity": 1
+        }
+      ],
+      "template": "cart",
+      "page_type": "cart",
+      "path": "/cart",
+      "title": "Carrito"
+    },
+    {
+      "out": "carrito-lleva2.html",
+      "cart": [
+        {
+          "handle": "producto-estrella",
+          "quantity": 2
+        }
+      ],
+      "cart_discount": {
+        "title": "Llevá 2: 15 % off",
+        "percent": 15
+      },
+      "template": "cart",
+      "page_type": "cart",
+      "path": "/cart",
+      "title": "Carrito"
+    },
+    {
+      "out": "carrito-vacio.html",
+      "template": "cart",
+      "page_type": "cart",
+      "path": "/cart",
+      "title": "Carrito"
+    },
+    {
+      "out": "contacto.html",
+      "template": "page.contact",
+      "page_type": "page",
+      "path": "/pages/contact",
+      "title": "Contacto",
+      "page": {
+        "title": "Contacto",
+        "content": "",
+        "handle": "contact"
+      }
+    }
+  ],
+  "_nota": "Las secciones usan las fotos de assets/cop-*.jpg del tema cuando el editor está vacío (en el ejemplo son placeholders grises: poné las tuyas con el mismo nombre)."
+}

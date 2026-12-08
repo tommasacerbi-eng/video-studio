@@ -1,0 +1,121 @@
+{%- comment -%}
+  Tu Marca (8/12): "Mirá cómo la usan 👇" con 2-3 videos cortos nuestros (de los reels de @tu_cuenta).
+  Videos livianos que vienen con el tema (assets/cop-reel-*.mp4: 540x960, sin audio, < 1 MB) + póster JPG.
+  Si se elige un video en el editor (selector "Video"), se usa ese; si no, el del tema.
+  Se cargan recién cuando la sección está cerca de la pantalla (no pesan en la carga inicial) y se pausan fuera de la vista.
+{%- endcomment -%}
+{%- style -%}
+  #shopify-section-{{ section.id }} .cop-reels {
+    --cop-bg: {{ section.settings.bg }};
+    --cop-text: {{ section.settings.text_color }};
+  }
+{%- endstyle -%}
+
+<style>
+  .cop-reels { background: var(--cop-bg); color: var(--cop-text); text-align: center; padding: 4rem 0; }
+  .cop-reels__inner { max-width: 110rem; margin: 0 auto; }
+  .cop-reels h2 { margin: 0 1.6rem .6rem; color: var(--cop-text); }
+  .cop-reels__sub { font-size: 1.5rem; line-height: 1.45; margin: 0 1.6rem 2rem; opacity: .85; }
+  .cop-reels__list { display: grid; grid-auto-flow: column; grid-auto-columns: 62%; gap: 1.2rem; overflow-x: auto;
+    scroll-snap-type: x mandatory; padding: 0 1.6rem .8rem; margin: 0; list-style: none; scrollbar-width: none; }
+  .cop-reels__list::-webkit-scrollbar { display: none; }
+  .cop-reels__item { scroll-snap-align: center; margin: 0; }
+  .cop-reels__media { position: relative; aspect-ratio: 9 / 16; border-radius: 1.6rem; overflow: hidden; background: #e9e4dc;
+    box-shadow: 0 2px 12px rgba(0,0,0,.08); }
+  .cop-reels__media video, .cop-reels__media img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  .cop-reels__cap { display: block; margin-top: .8rem; font-size: 1.45rem; font-weight: 700; line-height: 1.3; }
+  .cop-reels__more { font-size: 1.4rem; margin: 1.6rem 1.6rem 0; opacity: .8; }
+  @media screen and (min-width: 750px) {
+    .cop-reels { padding: 5.6rem 0; }
+    .cop-reels__list { grid-auto-flow: row; grid-template-columns: repeat({{ section.blocks.size | at_most: 3 | at_least: 1 }}, minmax(0, 28rem));
+      justify-content: center; overflow: visible; gap: 2.4rem; }
+    }
+</style>
+
+<div class="cop-reels">
+  <div class="cop-reels__inner">
+    {%- if section.settings.heading != blank -%}<h2 class="h1">{{ section.settings.heading }}</h2>{%- endif -%}
+    {%- if section.settings.subheading != blank -%}<p class="cop-reels__sub">{{ section.settings.subheading }}</p>{%- endif -%}
+    <ul class="cop-reels__list" role="list">
+      {%- for block in section.blocks -%}
+        {%- liquid
+          assign poster = ''
+          if block.settings.poster != blank
+            assign poster = block.settings.poster | asset_url
+          endif
+        -%}
+        <li class="cop-reels__item" {{ block.shopify_attributes }}>
+          <div class="cop-reels__media">
+            {%- if block.settings.video != blank -%}
+              {{ block.settings.video | video_tag: autoplay: true, loop: true, muted: true, playsinline: true, controls: false, preload: 'none', class: 'cop-reels__video', image_size: '540x' }}
+            {%- elsif block.settings.asset != blank -%}
+              <video
+                class="cop-reels__video"
+                data-src="{{ block.settings.asset | asset_url }}"
+                {% if poster != blank %}poster="{{ poster }}"{% endif %}
+                muted
+                loop
+                playsinline
+                autoplay
+                preload="none"
+                width="540"
+                height="960"
+                aria-label="{{ block.settings.alt | escape }}"
+              ></video>
+              <noscript><img src="{{ poster }}" alt="{{ block.settings.alt | escape }}" width="540" height="960" loading="lazy"></noscript>
+            {%- endif -%}
+          </div>
+          {%- if block.settings.caption != blank -%}<span class="cop-reels__cap">{{ block.settings.caption }}</span>{%- endif -%}
+        </li>
+      {%- endfor -%}
+    </ul>
+    {%- if section.settings.more != blank -%}<p class="cop-reels__more">{{ section.settings.more }}</p>{%- endif -%}
+  </div>
+</div>
+
+<script>
+  (function () {
+    var root = document.getElementById('shopify-section-{{ section.id }}');
+    if (!root) return;
+    var vids = root.querySelectorAll('video.cop-reels__video');
+    function load(v) { if (v.dataset.src && !v.src) { v.src = v.dataset.src; } }
+    function play(v) { load(v); var p = v.play(); if (p && p.catch) p.catch(function () {}); }
+    if (!('IntersectionObserver' in window)) { vids.forEach(play); return; }
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) {
+        if (e.isIntersecting) play(e.target); else if (!e.target.paused) e.target.pause();
+      });
+    }, { rootMargin: '200px 0px', threshold: 0.01 });
+    vids.forEach(function (v) { io.observe(v); });
+  })();
+</script>
+
+{% schema %}
+{
+  "name": "Tienda: videos",
+  "tag": "section",
+  "class": "section cop-reels-section",
+  "settings": [
+    { "type": "text", "id": "heading", "label": "Título", "default": "Mirá cómo la usan 👇" },
+    { "type": "text", "id": "subheading", "label": "Bajada", "default": "Así viaja en el asiento del acompañante 🚗" },
+    { "type": "text", "id": "more", "label": "Texto al final", "default": "Más videos en @tu_cuenta 📲" },
+    { "type": "color", "id": "bg", "label": "Fondo", "default": "#FFF8EC" },
+    { "type": "color", "id": "text_color", "label": "Texto", "default": "#1F2A44" }
+  ],
+  "blocks": [
+    {
+      "type": "reel",
+      "name": "Video",
+      "limit": 4,
+      "settings": [
+        { "type": "video", "id": "video", "label": "Video (opcional)", "info": "Si elegís uno acá, reemplaza al que viene con el tema. Corto (4-6 s), sin audio." },
+        { "type": "text", "id": "asset", "label": "Video que viene con el tema", "default": "cop-reel-1.mp4", "info": "Archivo de assets/ (mp4 liviano, 540 px, sin audio)." },
+        { "type": "text", "id": "poster", "label": "Foto de portada que viene con el tema", "default": "cop-reel-1.jpg" },
+        { "type": "text", "id": "caption", "label": "Texto debajo" },
+        { "type": "text", "id": "alt", "label": "Descripción (accesibilidad)" }
+      ]
+    }
+  ],
+  "presets": [ { "name": "Tienda: videos" } ]
+}
+{% endschema %}

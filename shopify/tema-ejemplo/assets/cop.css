@@ -1,0 +1,125 @@
+/* Tu Marca: estilos propios (beneficios, ahorro, botón grande, temporizador y upsell del carrito, aviso). */
+.cop-save { margin: .4rem 0 0; font-weight: 700; color: #C2412D; font-size: 1.5rem; }
+.cop-benefits { list-style: none; padding: 0; margin: 1.2rem 0 .4rem; display: grid; gap: .8rem; }
+.cop-benefits li { display: flex; align-items: flex-start; gap: 1rem; font-size: 1.5rem; line-height: 1.35; }
+.cop-benefits__icon { flex: none; width: 3.2rem; height: 3.2rem; display: inline-flex; align-items: center; justify-content: center; border-radius: 50%; background: #E8F7F6; font-size: 1.7rem; }
+
+/* Botón de compra grande y visible */
+.product-form__submit.button { min-height: 5.8rem; font-size: 1.8rem; font-weight: 700; letter-spacing: .02em; box-shadow: 0 6px 16px rgba(14, 124, 123, .28); }
+
+/* Temporizador real del carrito */
+.cop-timer { margin: 0 0 1.2rem; padding: 1rem 1.4rem; border-radius: 1.2rem; background: #FFF1D6; color: #1F2A44; font-size: 1.4rem; line-height: 1.35; text-align: center; }
+.cop-timer strong { font-variant-numeric: tabular-nums; font-size: 1.6rem; }
+.cop-timer small { display: block; font-size: 1.15rem; opacity: .75; margin-top: .2rem; }
+.cop-timer--low { background: #FCE3DE; }
+.cart-drawer .cop-timer { margin: 0 3rem 1rem; }
+
+/* Upsell del carrito (antifaz) */
+.cop-up { display: flex; align-items: center; gap: 1.2rem; margin: 0 0 1.4rem; padding: 1.2rem; border: 2px solid #0E7C7B; border-radius: 1.4rem; background: #fff; color: #1F2A44; text-align: left; }
+.cop-up__media img, .cop-up__icon { width: 6.4rem; height: 6.4rem; border-radius: 1rem; object-fit: cover; display: flex; align-items: center; justify-content: center; }
+.cop-up__icon { background: linear-gradient(135deg, #E8F7F6, #D9DEE6); font-size: 3rem; }
+.cop-up__text { flex: 1; min-width: 0; line-height: 1.3; }
+.cop-up__title { display: block; font-weight: 700; font-size: 1.5rem; }
+.cop-up__name { display: block; font-size: 1.3rem; opacity: .85; }
+.cop-up__price { display: block; font-weight: 700; font-size: 1.4rem; }
+.cop-up__btn { flex: none; border: 0; border-radius: 99px; padding: 1rem 1.8rem; background: #0E7C7B; color: #fff; font: inherit; font-weight: 700; font-size: 1.4rem; cursor: pointer; }
+.cop-up__btn[disabled] { opacity: .6; cursor: wait; }
+.cart__items .cop-up { margin-top: 2rem; max-width: 56rem; }
+
+/* Aviso "tu carrito se vació" */
+.cop-toast { position: fixed; left: 1.2rem; right: 1.2rem; bottom: 1.6rem; z-index: 1001; display: flex; gap: 1rem; align-items: center; max-width: 52rem; margin: 0 auto; padding: 1.4rem 1.6rem; border-radius: 1.2rem; background: #1F2A44; color: #FFF8EC; font-size: 1.4rem; box-shadow: 0 8px 24px rgba(0,0,0,.25); }
+.cop-toast button { flex: none; background: none; border: 0; color: inherit; font-size: 1.6rem; cursor: pointer; }
+
+/* Texto chico debajo del botón "Agregar al carrito" (aviso de preventa), 7/12 v4 */
+.cop-buy-note { margin: .8rem 0 0; font-size: 1.3rem; line-height: 1.4; text-align: center; opacity: .8; }
+
+/* ===== Carrito v5 (7/12): pie fijo con ahorro real, envío gratis, total, botón de pago grande y confianza ===== */
+.cop-sum { display: grid; gap: .3rem; }
+.cop-sum__row { display: flex; justify-content: space-between; align-items: baseline; gap: 1rem; font-size: 1.5rem; line-height: 1.3; }
+.cop-sum__save { color: #C2412D; font-weight: 700; }
+.cop-sum__free { color: #0E7C7B; letter-spacing: .03em; }
+.cop-sum__total { font-size: 1.9rem; font-weight: 700; margin-top: .2rem; }
+.cop-sum__small { margin: .3rem 0 0; font-size: 1.15rem; line-height: 1.35; opacity: .75; }
+.cart__checkout-button.button { min-height: 5.6rem; width: 100%; font-size: 1.8rem; font-weight: 700; letter-spacing: .02em; box-shadow: 0 6px 16px rgba(14, 124, 123, .28); }
+.cop-trust { margin-top: .9rem; text-align: center; }
+.cop-trust__row { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: .4rem 1rem; }
+.cop-trust__secure { font-size: 1.3rem; font-weight: 700; }
+.cop-trust__pay.list-payment { display: flex; flex-wrap: wrap; justify-content: center; gap: .4rem; margin: 0; padding: 0; }
+.cop-trust__pay .list-payment__item { margin: 0; padding: 0; }
+.cop-trust__pay .icon { width: 3.4rem; height: 2.2rem; }
+.cop-trust__line { margin: .4rem 0 0; font-size: 1.2rem; line-height: 1.35; opacity: .8; }
+
+/* Cajón: pie compacto para que el botón quede siempre a la vista (la lista de productos es la que scrollea) */
+.cart-drawer .drawer__footer.cop-foot { padding: 1rem 0 1.2rem; }
+.cart-drawer .drawer__footer.cop-foot .cart__ctas { margin-top: .8rem; }
+.cart-drawer .drawer__footer.cop-foot .discounts { margin: 0 0 .4rem; }
+.cart-drawer .drawer__cart-items-wrapper .cop-up { margin: 1.2rem 0 0; }
+
+/* Página del carrito */
+.cart__footer .cop-sum { min-width: 30rem; }
+.cart__footer .cop-trust { max-width: 36rem; margin-left: auto; margin-right: auto; }
+
+/* Add-ons del carrito (casillas SIN tildar) */
+.cop-adds { margin: 1.4rem 0 .4rem; }
+.cart__items .cop-adds { max-width: 56rem; }
+.cop-adds__title { margin: 0 0 .6rem; font-weight: 700; font-size: 1.4rem; }
+.cop-add { display: flex; align-items: center; gap: 1rem; margin-top: .6rem; padding: .8rem 1.1rem; border: 2px dashed rgba(0, 0, 0, .2); border-radius: 1.2rem; cursor: pointer; font-size: 1.25rem; line-height: 1.35; }
+.cop-add:has(input:checked) { border-style: solid; border-color: #0E7C7B; background: #E8F7F6; }
+.cop-add input { accent-color: #0E7C7B; width: 2rem; height: 2rem; margin: 0; flex: none; }
+.cop-add__icon { font-size: 2rem; line-height: 1; flex: none; }
+.cop-add__text { flex: 1; }
+.cop-add__text strong { display: block; font-size: 1.4rem; }
+.cop-add__price { color: #0E7C7B; white-space: nowrap; }
+
+/* Add-ons con cantidad fija en 1: sin selector (el input sigue en el formulario, oculto) */
+.cop-qty-fixed quantity-input { display: none !important; }
+.cop-qty-one { display: inline-flex; align-items: center; min-height: 4.5rem; padding: 0 .6rem; font-size: 1.3rem; opacity: .8; }
+
+/* Página del carrito en el celular: barra fija con total + botón de pago (se esconde cuando el botón real se ve) */
+.cop-bar { display: none; }
+@media screen and (max-width: 749px) {
+  .cop-bar { display: flex; position: fixed; left: 0; right: 0; bottom: 0; z-index: 30; align-items: center; gap: 1.2rem; padding: 1rem 1.6rem calc(1rem + env(safe-area-inset-bottom)); background: #fff; color: #1F2A44; box-shadow: 0 -4px 16px rgba(0, 0, 0, .12); transition: transform .2s ease; }
+  .cop-cta-visible .cop-bar { transform: translateY(115%); }
+  body:has(.cop-bar) .footer { padding-bottom: 8rem; }
+  .cop-bar__total { display: flex; flex-direction: column; line-height: 1.2; font-size: 1.2rem; }
+  .cop-bar__total strong { font-size: 1.8rem; white-space: nowrap; }
+  .cop-bar__btn.button { flex: 1; min-height: 5rem; font-size: 1.6rem; font-weight: 700; padding: 0 1.2rem; }
+}
+
+/* ===== Precio más grande + "Antes" tachado bien visible (pedido 7/12: "que el precio sea más grande y que se note que antes estaba más caro") ===== */
+.product__info-container .price--large.price--on-sale .price__sale { display: inline-flex; flex-wrap: wrap; align-items: baseline; gap: .2rem 1rem; }
+.product__info-container .price--large .price-item--sale,
+.product__info-container .price--large .price__regular .price-item--regular { order: -1; font-size: 2.5rem; font-weight: 700; letter-spacing: .02em; margin: 0; }
+.product__info-container .price--large.price--on-sale .price-item--regular { font-size: 1.8rem; font-weight: 400; color: #4A4F5C; text-decoration-color: #C2412D; text-decoration-thickness: 2px; margin: 0; }
+.product__info-container .price--large .price__sale > span:has(> s)::before { content: "Antes "; font-size: 1.5rem; color: #4A4F5C; }
+.product__info-container .price--large .price__badge-sale { font-size: 1.3rem; padding: .4rem 1.2rem; vertical-align: middle; margin: .6rem 0 0 .2rem; }
+.product__info-container .price--large.price--on-sale .price__sale { margin-right: 1rem; }
+.product__info-container .cop-save { font-size: 1.6rem; }
+@media screen and (min-width: 750px) {
+  .product__info-container .price--large .price-item--sale,
+  .product__info-container .price--large .price__regular .price-item--regular { font-size: 2.8rem; }
+  .product__info-container .price--large.price--on-sale .price-item--regular { font-size: 2rem; }
+}
+/* Carrito: precio de cada línea + "Antes $X" tachado */
+.cop-line-price { display: flex; flex-wrap: wrap; align-items: baseline; gap: .2rem .8rem; }
+.cop-line-price__now { font-size: 1.7rem; font-weight: 700; }
+.cop-was { font-size: 1.3rem; color: #4A4F5C; }
+.cop-was s { text-decoration-color: #C2412D; text-decoration-thickness: 2px; }
+
+/* 8/12: línea corta de datos, costo por viaje y ficha "Lo que recibís" */
+.cop-nota { margin: .2rem 0 .6rem; font-size: 1.45rem; line-height: 1.4; }
+.cop-nota__a { display: inline-flex; flex-wrap: wrap; align-items: baseline; gap: .2rem .8rem; padding: .6rem 1.2rem; border-radius: .8rem;
+  background: #F3EFE8; color: rgb(var(--color-foreground)); text-decoration: none; font-weight: 700; letter-spacing: .01em; }
+.cop-nota__more { font-weight: 400; font-size: 1.3rem; text-decoration: underline; text-underline-offset: .2rem; opacity: .8; }
+.cop-costo { margin: .2rem 0 .8rem; font-size: 1.35rem; line-height: 1.45; color: rgba(var(--color-foreground), .78); max-width: 44rem; }
+.cop-ficha { scroll-margin-top: 9rem; }
+.cop-ficha__content ul { list-style: none; padding: 0; margin: 0 0 .4rem; display: grid; gap: .7rem; }
+.cop-ficha__content li { position: relative; padding-left: 1.6rem; font-size: 1.45rem; line-height: 1.45; }
+.cop-ficha__content li::before { content: ""; position: absolute; left: 0; top: .75em; width: .6rem; height: .6rem; border-radius: 50%; background: #0E7C7B; }
+/* 8/12: cómo llega (foto real del proveedor) */
+.cop-llega { display: flex; gap: 1.4rem; align-items: center; margin: 1.2rem 0 1.4rem; padding: 1.2rem; border-radius: 1.2rem; background: #F3EFE8; }
+.cop-llega__img { flex: none; width: 9.6rem; aspect-ratio: 769 / 1000; border-radius: .8rem; overflow: hidden; background: #e2ddd4; }
+.cop-llega__img img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.cop-llega__text { font-size: 1.4rem; line-height: 1.45; }
+.cop-llega__text p { margin: 0 0 .4rem; }
+.cop-llega__text p:last-child { margin-bottom: 0; }
