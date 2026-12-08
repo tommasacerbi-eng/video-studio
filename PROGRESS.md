@@ -26,3 +26,8 @@ Final: media a28ea146-bbd4-4137-98c8-838d793d3e50 (~80 cr). Detalle: `projects/c
 - v04 (media f9866a44): el "achique" era de la camioneta misma, no de la cámara: Seedance redibujó más angosto un costado en el clip siguiente. **Regla:** en cada corte, comparar los bordes del objeto principal (luces, ruedas) con grilla, no solo el fondo; si un costado cambia, corregir gratis con una deformación horizontal fija solo en esa franja (con transición fuera de los objetos del fondo).
 - v05 (media 2d443d82): el estiramiento de v04 deformó la camioneta (una luz más gruesa que la otra). **Regla:** nunca deformar una parte del objeto principal para igualarlo; si un clip redibuja el objeto distinto, sacarlo del corte o regenerarlo (con OK y costo). Se sacó C4 y el reel termina en la revelación.
 - Métricas reel nene v01 (IG+FB, <24 h): 1.274 vistas, 838 espectadores, 10 s promedio de 18 s, 15 likes, 2 comentarios, 0 compartidos/enviados, 1 guardado. Retención ok, compartidos flojos. Anotado en `products/cambiador-playa/resultados.csv`.
+
+### 2026-12-08 — cambiador-playa → carpa del portón, reel v01 (copia de Sideline Shed DgoZe0GMzkP)
+- Producto cambiado a la carpa que cuelga del portón (proveedor Xinqiu). Imagen maestra + 5 frames (1 rehecho por color de auto y ángulo) + 2 clips agrupados (3 y 2 tomas con cortes duros) + Topaz. ~44 cr. Final media adeb70fd, 6,8 s.
+- Regla: en tomas de 2-3 cortes dentro de un clip de 4 s, Seedance alarga la primera toma y achica las últimas; contar con ~1 s menos en la última toma o pedir los tiempos más marcados.
+- Regla: decir siempre "the SAME light silver-grey SUV (not beige)" cuando el auto ya está aprobado: NB lo cambió de color en una pasada.

@@ -1,4 +1,10 @@
-# Cambiador de playa — tubo en espiral pop-up — `products/cambiador-playa/README.md`
+# Cambiador de playa — `products/cambiador-playa/README.md`
+
+> **Decisión nueva del usuario (8/12/2026, tarde):** el producto pasa a ser la **carpa-cambiador que se cuelga del portón de la SUV**
+> (tipo Sideline Shed): "Yo pensaría más el producto de esa forma". Proveedor: **Ningbo Xinqiu** ("Vamos con xinqiu"), ver
+> `proveedores-carpa-porton-2026-12-08.md`. Imagen maestra aprobada: job 2e779d95-3743-40ec-87fb-68c18390c357. Necesita SUV/hatchback
+> con portón (la pickup no sirve). Primer reel: media adeb70fd (detalle en `projects/cambiador-playa/2026-12-08_v02/README.md`).
+> Lo de abajo sobre el tubo queda como historial.
 
 > **Decisión del usuario (8/12/2026):** el producto es el **tubo en espiral** (como @theportablechangingroom), **no** la carpa
 > con cierre ni una cortina de tela. Sus palabras: "yo no quiero que sea una carpa, yo no quiero que sea una tela, yo aspiro…

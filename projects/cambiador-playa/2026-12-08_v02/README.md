@@ -28,3 +28,13 @@ Hoja numerada: media 68e8164f-9355-44dc-b617-25280d2f7477. Esperando el visto fi
 |---|---|---|---|
 | C1 | 1+2+3 (cortes 1,5 / 2,6 s) | af8628b1-fedb-41be-8777-69ffe57f5828 | seedance_2_5 omni_reference, 480p draft, 9:16, 4 s, sin audio, 12 cr |
 | C2 | 4+5 (corte 1,6 s) | 2ca6aac3-ce86-4dcd-a320-cb7258c16482 | ídem, 12 cr |
+
+## Clips revisados y final ("Y ahora hacelo todo un video", 8/12)
+- Cortes reales: C1 1,667 / 3,083 s · C2 2,625 s. Fallas avisadas: toma del cierre <1 s, cachete en el borde en la toma del
+  toallón, salida 1,4 s (original 2,6 s).
+- Topaz 1080p: C1 7db7f92d-3cae-416d-87a6-9c84b34c060f · C2 9d97f6ac-46e4-45bc-8ee5-7341ddc9b6fb (~6 cr).
+- Timeline: C1 0,00+1,55 · C1 1,72+1,30 · C1 3,13+0,90 · C2 0,30+1,60 · C2 2,67+1,35 → 6,78 s.
+- Textos (Metropolis 500, 78 px, borde 6, y=430/510, emojis iOS): "Que no lo vea una / mamá de playa… 😏🏖️" 0-5,34 s ·
+  'Comentá "PLAYA" / si querés uno 💕' desde 5,35 s. Sin audio (canción en la app).
+- **Final v01: media adeb70fd-3569-4407-9fe1-c3879e3dea1b** — 1080×1920, 30 fps, 6,8 s, 5,2 MB. Esperando que el usuario lo mire.
+- Costo total del reel: ~44 cr (frames 14 + clips 24 + Topaz ~6).
