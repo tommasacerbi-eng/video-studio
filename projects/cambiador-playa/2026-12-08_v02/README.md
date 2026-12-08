@@ -38,3 +38,8 @@ Hoja numerada: media 68e8164f-9355-44dc-b617-25280d2f7477. Esperando el visto fi
   'Comentá "PLAYA" / si querés uno 💕' desde 5,35 s. Sin audio (canción en la app).
 - **Final v01: media adeb70fd-3569-4407-9fe1-c3879e3dea1b** — 1080×1920, 30 fps, 6,8 s, 5,2 MB. Esperando que el usuario lo mire.
 - Costo total del reel: ~44 cr (frames 14 + clips 24 + Topaz ~6).
+
+## Publicación (hashtags aprobados 8/12)
+- IG: #mamadeplaya #playaconchicos #veranoenfamilia #costaatlantica #hacks
+- TikTok: #mamadeplaya #playa #verano #parati
+- FB: #playaconchicos #veranoenfamilia #costaatlantica
