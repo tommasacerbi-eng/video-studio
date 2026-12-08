@@ -41,3 +41,8 @@ Final: media a28ea146-bbd4-4137-98c8-838d793d3e50 (~80 cr). Detalle: `projects/c
 - Presentador nuevo reutilizable (job 95d26ae3) mira a cámara solo en el hook (excepción aprobada); su voz de Seedance va en off sobre la familia (reuso de v03, 0 cr). ~61 cr. Final media 7e3a244f, 12,8 s.
 - Regla: un solo clip largo del presentador con todo el texto (10 s) y usar su audio en off = más barato y la misma voz en todo el reel.
 - Regla: chequear con whisper el voseo y las palabras clave ("bio"): Seedance puede decir "Encuéntralo" aunque el prompt diga "Encontralo".
+
+## 8/12/2026 — Pelota-plato v01 (textos nuevos sobre el reel ganador de @brinko_es)
+- Recorte a 10 s + Seedance 2.5 **Flash** video_edit 480p "remove all text" = 25 cr (vs 44 cr con Seedance 2.5 normal y 91 con
+  Genjutsu). Salió limpio. **Regla nueva:** para borrar textos de un video, probar primero Flash y recortar antes (se cobra por segundo).
+- El paquete apple-color-emoji@1.0.1 no tiene 🛸.
