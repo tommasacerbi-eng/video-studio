@@ -58,3 +58,16 @@ Textos: "Cuando llegás a la costa y los chicos vienen en jogging 🥵" → "Mam
 - C3: job 6221f86a-e825-4bb8-b7dd-5c861675de9e (5 s, 15 cr)
 - C4: job dd84eb78-8fa4-45a0-bcb7-63c00a559922 (4 s, 12 cr)
 - F1 arreglado (señala al mar): job a2ff9c2a-c61f-45e0-ae23-cb02131b1197 (2 cr). C1 se manda cuando el usuario lo vea.
+
+## Resultado (8/12/2026) — el usuario delegó: "avisame cuando el video este terminado y listo para subir"
+- C1 enviado con F1 arreglado (a2ff9c2a): job 30da8709-aaea-412f-9269-6a426d5d96d3 (12 cr).
+- QA de clips (480p):
+  - C1: voz perfecta ("¡Mamá, me muero de calor! ¡Quiero ir al agua!" / "¡Pará, que te cambiás acá!"). Falla: la cámara se acerca y el nene llena el cuadro; señala a la derecha.
+  - C2: el tubo sube y queda parado solo, bien. Sin voz (como se pidió).
+  - C3: la mamá pasa remera + short por arriba y una manito los agarra; corte; baja el tubo y el nene ya está cambiado. Voz: "¡Listo, ma!" (whisper lo oyó "Listo Mael": chequear).
+  - C4: sale corriendo; la cámara gira un poco. Voz "¡Al agua!" (whisper oyó "¡A la waa!": chequear).
+- Topaz 1080p: C1 2c35417d-35e5-47ce-b4f0-aa6550ea3c23 · C2 725aca7e-1d90-460e-a52a-bb2a904f4166 · C3 6eb220c4-c99f-474a-af01-222641b5b04b · C4 642b8424-3114-4bf9-8909-48926865abc9.
+- **Final:** media a28ea146-bbd4-4137-98c8-838d793d3e50 — 1080×1920, 30 fps, 18,0 s, 9,8 MB, audio = voces de Seedance (−16,6 LUFS), sin canción.
+  Textos (Metropolis 500, 78 px, borde 6, y=430/510): 0–4 "Llegás a la costa y los / chicos vienen en jogging 😓🔥" · 4–6,6 "Mamá de playa, / NECESITÁS esto 😍" ·
+  6,6–9 "Se para solo 😱" · 9–14 "¡Listo en segundos! 🙌" · 14–18 'Comentá "PLAYA" / y te paso el link 🔗'. (🥵 y 🤯 no están en el pack iOS: cambiados por 😓🔥 y 😱.)
+- Costo del reel: cuadros ~14 cr + clips 54 + Topaz ~12 ≈ 80 cr.
