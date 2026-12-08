@@ -4,6 +4,7 @@
 > (tipo Sideline Shed): "Yo pensaría más el producto de esa forma". Proveedor: **Ningbo Xinqiu** ("Vamos con xinqiu"), ver
 > `proveedores-carpa-porton-2026-12-08.md`. Imagen maestra aprobada: job 2e779d95-3743-40ec-87fb-68c18390c357. Necesita SUV/hatchback
 > con portón (la pickup no sirve). Primer reel: media adeb70fd (detalle en `projects/cambiador-playa/2026-12-08_v02/README.md`).
+> Reel con nene (misma receta): media 354d66ba (`projects/cambiador-playa/2026-12-08_v03/README.md`).
 > Lo de abajo sobre el tubo queda como historial.
 
 > **Decisión del usuario (8/12/2026):** el producto es el **tubo en espiral** (como @theportablechangingroom), **no** la carpa

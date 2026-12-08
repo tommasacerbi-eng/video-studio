@@ -31,3 +31,8 @@ Final: media a28ea146-bbd4-4137-98c8-838d793d3e50 (~80 cr). Detalle: `projects/c
 - Producto cambiado a la carpa que cuelga del portón (proveedor Xinqiu). Imagen maestra + 5 frames (1 rehecho por color de auto y ángulo) + 2 clips agrupados (3 y 2 tomas con cortes duros) + Topaz. ~44 cr. Final media adeb70fd, 6,8 s.
 - Regla: en tomas de 2-3 cortes dentro de un clip de 4 s, Seedance alarga la primera toma y achica las últimas; contar con ~1 s menos en la última toma o pedir los tiempos más marcados.
 - Regla: decir siempre "the SAME light silver-grey SUV (not beige)" cuando el auto ya está aprobado: NB lo cambió de color en una pasada.
+
+### 2026-12-08 — carpa del portón, reel con NENE (v03)
+- Misma receta que la nena: frames de la nena como Image 1 + avatar nene; 5 frames (1 rehecho: hombro desnudo en el borde) + 2 clips + Topaz ≈ 42 cr. Final media 354d66ba, 6,7 s.
+- Regla: pedir tiempos más marcados en el prompt NO alcanzó: Seedance igual alargó la 1ª toma (2,1 s en vez de 1,3). Si la última toma importa, conviene que sea un clip aparte.
+- Regla: en tomas de manos adentro del cambiador, pedir la manga de la remera puesta: sin eso NB dibujó hombro desnudo (no se muestra a un chico desvistiéndose).
