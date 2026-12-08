@@ -29,3 +29,8 @@ del cierre y la salida no queden cortas.
 - Timeline: C1 0,00+1,95 · C1 2,13+1,15 · C1 3,38+0,62 · C2 0,40+1,90 · C2 2,97+1,05 → 6,69 s. Textos iguales a v02
   (a.png hasta 5,62 s, b.png después). Sin audio.
 - **Final: media 354d66ba-fa93-4897-9aef-6c90d94d147b** — 1080×1920, 30 fps, 6,7 s, 5,6 MB. Costo total ~42 cr.
+
+## Publicación (hashtags dados 8/12)
+- IG: #mamadeplaya #playaconchicos #veranoenfamilia #costaatlantica #hacksdemama
+- TikTok: #mamadeplaya #playa #verano #mamadevarones #parati
+- FB: #playaconchicos #veranoenfamilia #costaatlantica
