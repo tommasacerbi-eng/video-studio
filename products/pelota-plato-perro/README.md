@@ -21,7 +21,7 @@
 - Costo puesto courier aéreo: ~US$ 3-9/u (ARS ~5.000-15.000, dólar ~$1.600 sin verificar). Manda el flete, no el producto.
 - Lo que queda por unidad (100 u, con MP y envío al cliente $6-10k): a $24.999 ~$7.500 (medio); a $29.999 ~$12.000 (medio).
 
-## Competidores (propuestos, FALTA el OK del usuario)
+## Competidores (aprobados por el usuario 8/12: "ok")
 | Cuenta | Por qué | Mejores reels |
 |---|---|---|
 | https://www.tiktok.com/@pettrove | Vende la pelota con reels | sin vistas confirmadas |

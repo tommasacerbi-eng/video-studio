@@ -10,7 +10,7 @@ Actualizalo al cerrar cada sesión (Claude lo lee primero en la próxima, desde 
 - Créditos gastados: ver `PROGRESS.md`.
 
 ## Qué hacer primero la próxima
-1. Que el usuario apruebe (o cambie) las 3 cuentas competidoras de la pelota-plato (README del producto).
+1. Competidores de la pelota-plato aprobados (8/12). Bajar sus mejores reels y elegir cuál copiar.
 2. Que mire el listado de ML ("pelota plato perro") o habilitar el dominio, para ver la saturación real.
 3. Decidir si sigue; si sigue: muestras (Bothwinner / Royaumann), imagen maestra y primer reel (copiar el de @tranquican).
 4. Carpa del portón en pausa: `[PLAZO]` y `[MAIL DE SOPORTE]` siguen pendientes en la tienda.
