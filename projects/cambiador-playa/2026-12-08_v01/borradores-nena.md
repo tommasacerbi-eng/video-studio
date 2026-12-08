@@ -9,3 +9,14 @@ t9.6 1b594a84-4ed2-4d1a-be37-e3d382ef5de0 · t10.6 9596daec-7445-4d76-8d87-3d468
 | # | Cuadro | Jobs | Estado / fallas |
 |---|---|---|---|
 | 1 | Hook (frontal, detrás de la pickup) | e6fc158b (falla: pickup con portón de SUV, imposible) → 3534f03b (camioneta arreglada) → dc00f117 (gestos de calor) | El pase de gestos casi no cambió: cara apenas más roja. Los gestos fuertes se piden en el clip. Cielo grande arriba (lugar para el texto). |
+| 2 | Nena descalza en el aro, mamá agachada | ef088290-0751-4f82-8c0d-965f7cf54ea6 | Cámara un poco más baja que el 1. |
+| 3 | Tubo arriba, nena tapada | f2f01553-cbd1-4ad0-8238-3ec4fdecae67 | Borde apenas debajo de los hombros de la mamá. |
+| 4 | Mamá pasa la malla, manito la agarra | 6f7f33db-dac4-4488-a565-8e30ba10a248 | — |
+| 5 | Tubo abajo, nena con malla turquesa | 7ee26abb-b3e8-41c8-be07-a5a61cfa677f | Aro algo grueso. |
+| 6 | Nena corre al mar | 00cc6b98-ad52-4cb7-a282-d2f754ad0d0a | La nena queda chica (lejos), a la izquierda. |
+
+Hoja numerada (arriba ALKOVA, abajo NUESTRO 1–6): media 1467494a-05a9-47ed-a759-6cea35bbb856
+https://d2ol7oe51mr4n9.cloudfront.net/user_3NAguj2xwM7liiLr4k49WOglUNU/1467494a-05a9-47ed-a759-6cea35bbb856.jpg
+
+## Clips planeados (sin audio, 480p) — NO mandados, esperan el visto final
+C1 4 s (12) · C2 5 s (15, la nena se agacha lento mientras sube el tubo) · C3 5 s (15, corte duro) · C4 4 s (12) = 54 cr + Topaz ~12.
