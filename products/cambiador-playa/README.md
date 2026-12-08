@@ -97,3 +97,6 @@ Handles @cambiafacil en IG/TikTok: sin verificar (IG pide login).
   peso ~0,95-1 kg (otro aviso 2,2 lb ≈ 1 kg). Fuentes: ypc.co.uk (78×190 cm, bolso 35 cm, 950 g), walmart.com.
 - **Consecuencia para el costo:** con plegada ~35×35×5 cm → peso volumétrico ~1,2 kg y ~0,006 m³/u. Avión DDP ≈ US$ 8-23/u;
   300 u ≈ 1,8 m³ por barco. La estimación anterior (disco de 65 cm) era demasiado pesimista.
+- **Xinqiu (ficha de Alibaba que pasó el usuario, 8/12):** poliéster, 1 capa, "cuatro temporadas"; **paquete 38×38×5 cm, peso bruto
+  2,0 kg**, venta por unidad. → 0,00722 m³/u (50 u = 0,36 m³; 300 u = 2,17 m³); 50 u = 100 kg (se cobra peso real: volumétrico 1,44 kg).
+  Avión DDP ≈ US$ 13-38/u; courier comercial: máx. 50 kg/envío → 25 u por envío. Barco: mínimo ~1 m³. Puesto aprox. US$ 30-55/u en avión.
