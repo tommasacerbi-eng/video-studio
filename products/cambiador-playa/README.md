@@ -76,3 +76,9 @@ Completa en `research-2026-12-08.md`. Lo clave:
 - **Decisión del usuario (8/12):** dos versiones del mismo reel, **una con un nene y otra con una nena**, para tener
   preparadas y subir en días distintos. Resto (propuesta de Claude, a confirmar con los borradores): estacionamiento con
   médanos tipo Pinamar/Gesell, camioneta pickup blanca sin marcas, final con el chico corriendo al mar.
+
+## Marca CambiaFácil — búsqueda INPI (8/12/2026)
+Buscador gratis del INPI (caracteres idénticos, contiene, todas las clases, vigentes y no vigentes): "CAMBIAFACIL", "CAMBIA FACIL",
+"CAMBIA FÁCIL", "CAMBIAFÁCIL" → **0 resultados**. Control: "PAGO FACIL" → 80. "CAMBIADOR" → 4 (OZ INTERCAMBIADORES, KIT CAMBIADOR
+denegada, CAMBIADOR ANTIVUELCO cl. 20). No es búsqueda fonética ni registro: para registrar, trámite en el INPI con clave fiscal.
+Handles @cambiafacil en IG/TikTok: sin verificar (IG pide login).
