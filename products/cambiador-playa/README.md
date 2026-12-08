@@ -60,3 +60,6 @@ Completa en `research-2026-12-08.md`. Lo clave:
   baja el tubo ya tienen puesta la malla y se pueden meter al agua."
 - Regla de seguridad: **nunca se muestra a un chico desvistiéndose.** Solo "antes" (vestido, con pantalón largo) y "después"
   (malla + remera de agua/UV). El cambio pasa adentro del tubo, fuera de cámara.
+- **Decisión del usuario (8/12):** dos versiones del mismo reel, **una con un nene y otra con una nena**, para tener
+  preparadas y subir en días distintos. Resto (propuesta de Claude, a confirmar con los borradores): estacionamiento con
+  médanos tipo Pinamar/Gesell, camioneta pickup blanca sin marcas, final con el chico corriendo al mar.
