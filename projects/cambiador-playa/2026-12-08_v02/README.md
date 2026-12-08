@@ -22,3 +22,9 @@ T4 f240 aebb68b7 · T5 f336 82aa0136 · carpa cerrada f230 8d302f04. 332 likes, 
 | 4 | Adentro: mano cuelga el toallón en el gancho | 3fb75e79-c713-40e8-b96f-057e8b8bef13 | Toallón ya colgado (original: en el aire); se asoma un pedacito de la cabeza a la derecha. |
 | 5 | Nena sale vestida, mira a la mamá | d7ff5457-3f8b-4e61-b8bf-dfd853d307be | Pelo de la nena más claro/seco que en el 1; zapatillas blancas. |
 Hoja numerada: media 68e8164f-9355-44dc-b617-25280d2f7477. Esperando el visto final del usuario.
+
+## OK del usuario a frames 1-5 y clips ("Ok", 8/12)
+| Clip | Tomas | Job | Settings |
+|---|---|---|---|
+| C1 | 1+2+3 (cortes 1,5 / 2,6 s) | af8628b1-fedb-41be-8777-69ffe57f5828 | seedance_2_5 omni_reference, 480p draft, 9:16, 4 s, sin audio, 12 cr |
+| C2 | 4+5 (corte 1,6 s) | 2ca6aac3-ce86-4dcd-a320-cb7258c16482 | ídem, 12 cr |
