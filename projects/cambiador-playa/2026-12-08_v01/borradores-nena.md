@@ -23,3 +23,10 @@ C1 4 s (12) · C2 5 s (15, la nena se agacha lento mientras sube el tubo) · C3 
 
 ## Envíos (OK del usuario: "ok" a la hoja numerada y los 4 clips, 8/12/2026)
 - C1 5bfdb730-04c3-4948-8c97-579cb4008ccc (4 s) · C2 917ff4e5-867d-4b9a-8291-39694718690d (5 s) · C3 fb527d25-5df4-4356-99bd-a3bbda8d8b53 (5 s) · C4 4b14d2f6-e683-4681-9792-adf826006a12 (4 s). Sin audio. 54 cr.
+
+## Resultado
+- QA clips: C1 nena se abanica/se seca la frente, cámara fija; C2 tubo sube y la nena se agacha despacio; C3 malla por arriba → corte → ya cambiada; C4 corre al mar. Sin fallas grandes.
+- Topaz 1080p: ee485d9b-d8c0-43fd-889d-69f02c6f2c4b · 3879b398-bf0c-4a74-8a49-751dc899d191 · e29bec11-6ef8-4b98-aa9f-e6f7f9c52e52 · fd515462-a5e3-4c5b-86e0-9a6e7685109c.
+- **Final:** media d00db87f-b194-46a1-b3fd-4ef9c5ecb011 — 1080×1920, 18 s, 9,3 MB, pista de audio muda (la canción se pone en la app). Mismos textos que el nene.
+- Falla menor: en el plano cercano de C3 (9–11,5 s) el texto "¡Listo en segundos!" toca el pelo de la mamá.
+- Costo del reel: cuadros ~18 cr + clips 54 + Topaz ~12 ≈ 84 cr.
