@@ -104,3 +104,13 @@ Handles @cambiafacil en IG/TikTok: sin verificar (IG pide login).
   US$ 25-50/u (producto 12,4 + envío 2 kg × 6,5-19) → ~$40.000-80.000 (medio ~$59.000). Venta: + envío al cliente ~$10.000 +
   Mercado Pago ~7,6 %. A $99.999 quedan ~$2.000-42.000 (medio ~$23.000); a $119.999 ~$20.000-60.000 (medio ~$42.000).
   Referencias: vestidor común en ML $31-40k (otro producto); Sideline Shed US$ 92,95 (~$149.000).
+
+## Mercado EE.UU. y lectura Argentina (8/12/2026) — producto PAUSADO
+> El usuario cambió de producto el 8/12 a la noche (pelota-plato para perros). Esto queda como referencia si se retoma.
+- **Observado:** ventas de EE.UU. no públicas. @carcabana22 (portón) 453k/192k/140k/119k vistas. Sideline Shed US$ 92,95.
+  Muchas copias en Amazon/Walmart; una nota de terceros cita una de este tipo con 4,5★ y ~2.400 reseñas (de segunda mano).
+  Xinqiu: 1 vendido de este aviso.
+- **Argentina a favor:** nadie en ML; temporada verano + Navidad; primer reel 1.060 vistas en horas con cuenta nueva.
+- **En contra:** precio ~$120k; solo autos con portón; en preventa llega mitad/fines de enero; sin muestra (ventosa con viento).
+- **Hipótesis/recomendación:** probar sin plata (reels + lista de espera/preventa 1-2 semanas); si nada >50k ni anotados, cortar.
+- Fuentes: https://www.walmart.com/ip/19257521611 · https://foliumbiosciences.com/best-car-camping-privacy-tents-for-tailgates/
