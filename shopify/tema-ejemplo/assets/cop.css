@@ -123,3 +123,19 @@
 .cop-llega__text { font-size: 1.4rem; line-height: 1.45; }
 .cop-llega__text p { margin: 0 0 .4rem; }
 .cop-llega__text p:last-child { margin-bottom: 0; }
+
+/* Tu Marca: avisos obligatorios de preventa */
+.cop-pv { margin: 0 0 1.6rem; padding: 1.4rem 1.6rem; border: 2px solid #1F2A44; border-radius: 1.2rem; background: #FFF8E6; color: #1F2A44; }
+.cop-pv.is-error { border-color: #C62828; background: #FDECEA; }
+.cop-pv__title { margin: 0 0 1rem; font-size: 1.6rem; font-weight: 700; }
+.cop-pv__row { display: flex; gap: 1rem; align-items: flex-start; margin: 0 0 1rem; font-size: 1.45rem; line-height: 1.4; cursor: pointer; text-align: left; }
+.cop-pv__row input { flex: 0 0 auto; width: 2.2rem; height: 2.2rem; margin: .1rem 0 0; accent-color: #1F2A44; }
+.cop-pv__error { margin: 0; color: #C62828; font-weight: 700; font-size: 1.4rem; }
+.cop-pv-modal { position: fixed; inset: 0; z-index: 1000; display: flex; align-items: center; justify-content: center; padding: 1.6rem; background: rgba(0,0,0,.55); }
+.cop-pv-modal[hidden] { display: none; }
+.cop-pv-modal__card { position: relative; width: 100%; max-width: 46rem; padding: 2.4rem 2rem 2rem; border-radius: 1.6rem; background: #fff; color: #1F2A44; }
+.cop-pv-modal__ok { width: 100%; margin-top: 1.2rem; }
+.cop-pv-modal__close { position: absolute; top: .8rem; right: 1rem; border: 0; background: none; font-size: 2rem; cursor: pointer; color: #1F2A44; }
+html.cop-pv-open { overflow: hidden; }
+/* En preventa no mostramos los botones de pago rápido (no se pueden frenar para pedir los avisos). */
+.cop-preventa-on .shopify-payment-button, .cop-preventa-on .additional-checkout-buttons { display: none !important; }

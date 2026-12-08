@@ -18,6 +18,11 @@ Lo que hay acá:
   - Inicio y otras: `tienda-home-hero` (portada / llamado final con botón que agrega al carrito), `tienda-beneficios`,
     `tienda-contacto` (WhatsApp primero; mientras diga `[NUMERO_WHATSAPP]` el botón no anda, a propósito).
 - **Plantillas:** `templates/product.producto-estrella.json` (página del producto), `index.json` (inicio), `page.contact.json`.
+- **Preventa (8/12/2026):** `snippets/cop-preventa-avisos.liquid` + `assets/cop-preventa.js`: 2 casillas OBLIGATORIAS ("estoy
+  comprando en preventa" y "plazo estimado [PLAZO]") antes de agregar al carrito o pagar, desde cualquier botón (producto, barra
+  fija, portada, carrito). La aceptación queda en el pedido (atributos del carrito). En preventa se esconden los botones de pago
+  rápido. Se prende/apaga y se editan los textos en Configuración del tema > **"Tu Marca: preventa"**.
+- **Contacto:** mail primero (`tienda-contacto`); WhatsApp opcional, solo si cargás el número.
 - **Snippets/assets:** `cop-cart-extras.liquid` + `assets/cop-cart.js` + `assets/cop.css` (carrito), `cop-asset-img.liquid`
   (foto por defecto desde `assets/` si el editor está vacío), `cop-product-block.liquid`.
 - **Cambios a Dawn:** `main-product` (bloque de 3 beneficios, línea "Ahorrás $X" sale del precio de comparación real),
@@ -60,7 +65,7 @@ Lo que hay acá:
 5. **Envío gratis de verdad:** Configuración > Envíos > zona Argentina > tarifa "Envío gratis" $0 y borrar las pagas. Si no, sacá la barra "ENVÍO GRATIS".
 6. **Descuentos que la página promete** (ej. "Llevá 2: 15 % off"): crealos como descuento automático. Si no, la página miente.
 7. **Contacto, menús, botón de arrepentimiento, políticas:** ver `CHECKLIST-PRE-LANZAMIENTO.md`.
-8. Buscá que no quede ningún `[` ni `]` (placeholders: `[NUMERO_WHATSAPP]`, `[MAIL DE SOPORTE]`, `[FECHA FIN LANZAMIENTO]`).
+8. Buscá que no quede ningún `[` ni `]` (placeholders: `[PLAZO]`, `[MAIL DE SOPORTE]`, `[FECHA FIN LANZAMIENTO]`).
 9. Compra de prueba en el celular hasta el checkout (sin pagar).
 
 ## Más adelante: conectar el tema con GitHub

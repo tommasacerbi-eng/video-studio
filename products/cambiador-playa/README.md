@@ -82,3 +82,9 @@ Buscador gratis del INPI (caracteres idénticos, contiene, todas las clases, vig
 "CAMBIA FÁCIL", "CAMBIAFÁCIL" → **0 resultados**. Control: "PAGO FACIL" → 80. "CAMBIADOR" → 4 (OZ INTERCAMBIADORES, KIT CAMBIADOR
 denegada, CAMBIADOR ANTIVUELCO cl. 20). No es búsqueda fonética ni registro: para registrar, trámite en el INPI con clave fiscal.
 Handles @cambiafacil en IG/TikTok: sin verificar (IG pide login).
+
+## Tienda (decisiones del usuario, 8/12/2026)
+- **Contacto por mail, no WhatsApp:** "no quiero poner mi número de wpp al principio, prefiero poner un mail específico para responder consultas". Mail: pendiente.
+- **Preventa:** "vender en preventa dado que todavía no empecé a hablar con el chinardo". Con 2 casillas obligatorias antes de comprar:
+  (1) aviso de que compra en preventa, (2) aviso del tiempo estimado. Plazo: lo confirma el usuario ("yo te puedo decir por acá en cuánto llegaría").
+- Ya hecho en `shopify/tema-ejemplo` (sirve para todos los productos). Falta adaptar textos/fotos a CambiaFácil y crear la tienda.

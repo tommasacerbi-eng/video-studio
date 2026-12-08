@@ -410,5 +410,15 @@
       window.copCart = { count: {{ cart.item_count | json }}, minutes: 5, fixed: [{{ settings.cop_cart_addon1_handle | json }}, {{ settings.cop_cart_addon2_handle | json }}] };
     </script>
     <script src="{{ 'cop-cart.js' | asset_url }}" defer="defer"></script>
+
+    {%- comment -%} Tu Marca: avisos obligatorios de preventa (Configuración del tema > "Tu Marca: preventa"). {%- endcomment -%}
+    {%- if settings.cop_preventa -%}
+      {%- render 'cop-preventa-avisos', mode: 'modal' -%}
+      <script>
+        document.documentElement.classList.add('cop-preventa-on');
+        window.copPreventa = { on: true, aviso1: {{ settings.cop_preventa_aviso1 | json }}, aviso2: {{ settings.cop_preventa_aviso2 | json }}, version: {{ settings.cop_preventa_aviso1 | append: settings.cop_preventa_aviso2 | md5 | json }} };
+      </script>
+      <script src="{{ 'cop-preventa.js' | asset_url }}" defer="defer"></script>
+    {%- endif -%}
   </body>
 </html>

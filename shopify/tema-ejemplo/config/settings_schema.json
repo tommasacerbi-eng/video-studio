@@ -1506,7 +1506,7 @@
       {"type": "header", "content": "Pie del carrito (pago, envío, confianza)"},
       {"type": "text", "id": "cop_checkout_label", "label": "Texto del botón de pago", "default": "Finalizar compra 🔒"},
       {"type": "checkbox", "id": "cop_cart_free_shipping", "label": "Mostrar \"🚚 Envío: GRATIS\"", "default": true, "info": "Prendelo SOLO si en Configuración > Envíos la tarifa de Argentina es $0 (COMO-SUBIRLO paso e). Si no, apagalo."},
-      {"type": "text", "id": "cop_cart_shipping_note", "label": "Plazo (letra chica)", "default": "Preventa: se procesa en 5 a 10 días hábiles y el envío tarda 25 a 35 días hábiles."},
+      {"type": "text", "id": "cop_cart_shipping_note", "label": "Plazo (letra chica)", "default": "Preventa: tiempo estimado de entrega [PLAZO]."},
       {"type": "text", "id": "cop_cart_trust_secure", "label": "Línea de pago seguro", "default": "🔒 Pago 100 % seguro"},
       {"type": "text", "id": "cop_cart_trust_guarantee", "label": "Línea de garantía", "default": "🛡️ Si llega fallada, te la cambiamos · 🔁 10 días para arrepentirte", "info": "Tiene que ser igual a la política real (sección Copiloto: garantía). No prometer más."},
       {"type": "header", "content": "Add-ons en el carrito (casillas SIN tildar)"},
@@ -1518,5 +1518,16 @@
       {"type": "text", "id": "cop_cart_addon2_emoji", "label": "Add-on 2: emoji", "default": "🛡️"},
       {"type": "text", "id": "cop_cart_addon2_sub", "label": "Add-on 2: aclaración", "default": "Si llega roto o se pierde, nos mandás una foto o video y te reenviamos uno nuevo, sin vueltas."}
     ]
+  },
+  {
+    "name": "Tu Marca: preventa",
+    "settings": [
+      {"type": "paragraph", "content": "Avisos OBLIGATORIOS: antes de agregar al carrito o pagar, el cliente tiene que tildar las 2 casillas. La aceptación queda guardada en el pedido (atributos del carrito). En preventa se esconden los botones de pago rápido. Completá [PLAZO] con el plazo REAL antes de publicar."},
+      {"type": "checkbox", "id": "cop_preventa", "label": "Vender en preventa (pedir los 2 avisos)", "default": true},
+      {"type": "text", "id": "cop_preventa_titulo", "label": "Título de la caja", "default": "Antes de comprar, leé y tildá:"},
+      {"type": "textarea", "id": "cop_preventa_aviso1", "label": "Aviso 1 (preventa)", "default": "Entiendo que estoy comprando en PREVENTA: el producto todavía no está en stock en Argentina y se despacha cuando llega."},
+      {"type": "textarea", "id": "cop_preventa_aviso2", "label": "Aviso 2 (plazo estimado)", "default": "Entiendo que el tiempo estimado de entrega es de [PLAZO] desde la compra."}
+    ]
   }
+
 ]
