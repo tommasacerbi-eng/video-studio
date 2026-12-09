@@ -19,3 +19,13 @@
 - #1 @tranquican recortado 0-10 s (media 628313d5-cf4f-41c5-b977-7827d0f82df0) → Flash video_edit 25 cr → job **6a214edb-3032-4acb-b163-0589000e86f3**.
 - #2 @auraw_arm recortado 0-13,5 s (media d0faacb4-2afb-4b02-8c9f-2f39e6c4f157; se sacó el cuadro negro final para entrar en 60) →
   Flash video_edit 34 cr → job **db8cacc8-0217-4382-8089-8dfbefa75221**. Total 59 cr.
+
+## Resultado de los otros dos (9/12, 00:01) — 59 cr
+- QA: los dos limpios (sin texto ni manchas), perro/pelota/movimiento iguales. Salidas 480x854: #1 9,71 s, #2 13,38 s.
+- **v02 caniche** (textos: "POV: le regalaste / esto a tu perro y / ahora no lo suelta 😅🐶" 0-8,3 s → 'Comentá "SALTA" y / te
+  paso el link 👇'): sin audio **6d9f8877-955c-40dc-9d86-ac05c2663c48** · preview fa4cee5e-a74e-4079-803c-162ed007f02a.
+- **v03 ovejero** ("El problema… 😭💔" 0-3,95 → "VS" → "La solución 😍" 6,87-11,3 → CTA "SALTA" 11,3-fin; cortes del video
+  3,96 y 6,88 s): sin audio **bf125117-edd5-496d-861f-5a1e4bc4bcb0** · preview fca29da3-1a2a-4337-87b7-16b076a0063c.
+- Fallas: 480p escalado (algo blando); en v03 el "VS" tapa la cara del cachorro (igual que el original); en v03 la pelota del
+  final es ROJA y la de la bolsa AZUL (así es el video del competidor); 🤩 no está en el paquete → 😍.
+- Total del día en la pelota: 25 + 59 = 84 cr.
