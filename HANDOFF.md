@@ -3,7 +3,7 @@
 Actualizalo al cerrar cada sesión (Claude lo lee primero en la próxima, desde otra PC también).
 
 ## Última sesión (9/12/2026)
-- **PLAN DEL MES: `PLAN-DICIEMBRE-2026.md` (cumplirlo).** 513 cr: carpa 300, perros 150, reserva 63; reglas de 48 h;
+- **PLAN DEL MES: `PLAN-DICIEMBRE-2026.md` (cumplirlo).** 513 cr: PERROS 300 (principal), carpa 140 (secundaria), reserva 73; reglas de 48 h;
   preventa/Shopify por anotados "CARPA"; US$ 200 = 4-6 carpas.
 - Videos de perros v04 golden, v05 dogo, v06 caniche terminados y entregados (`projects/pelota-plato-perro/2026-12-09_v02/`).
 - La carpa se viralizó en FB (61 mil, "Que no lo vea una mamá de playa…"); perros flojos (máx. 1.412).

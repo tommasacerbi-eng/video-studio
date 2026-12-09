@@ -4,22 +4,24 @@ Pedido del usuario (9/12): plan para cumplir desde ahora con las dos cuentas, cu
 Shopify para la carpa, cuántas carpas se pueden traer con US$ 200 como máximo, y los guiones. Solo estos 2 productos (no hay
 créditos para un nicho nuevo). **Claude lo cumple en cada sesión. Si el usuario dice otra cosa en el chat, manda el chat.**
 
-> **Cambio del usuario (9/12, noche):** la carpa se da de baja por ahora ("es muy caro traerlas y es muy caro venderlas").
-> Se siguen los perros con ideas nuevas: playa, parque, plaza y 2 perros (detalle en `products/pelota-plato-perro/README.md`).
-> Los créditos de la carpa se reasignan cuando el usuario confirme cómo.
+> **Decisión del usuario (9/12, noche): PERROS = PRODUCTO PRINCIPAL, CARPA = SECUNDARIO** (la carpa no está en pausa).
+> Sus palabras: "dejaría a los perros como producto común y a la carpa como producto secundario… es mejor hacer más videos
+> gastando menos créditos haciendo lo de los perros". Ideas nuevas de perros: playa, parque, plaza y 2 perros
+> (`products/pelota-plato-perro/README.md`). Carpa: sumar deportes de los chicos (fútbol, rugby, hockey) y hatchbacks.
 
 ## 1. Créditos de Higgsfield (saldo 9/12 a la noche: 513 cr, plan Plus)
 | Para qué | Créditos | Qué alcanza |
 |---|---|---|
-| **Carpa** (cuenta novex.ar) | **270** | ~8 videos nuevos (~33 cr c/u con Topaz) + remixes gratis |
-| **Perros** (SmartPet) | **170** | 5 videos nuevos (~33 cr c/u con Topaz) + los 3 ya hechos |
+| **Perros** (SmartPet) — principal | **300** | ~9 videos nuevos (~33 cr c/u con Topaz) + los 3 ya hechos + remixes gratis |
+| **Carpa** (cuenta novex.ar) — secundaria | **140** | ~4 videos nuevos (mamá futbolera, rugby, hockey, viento/doblado) + remixes gratis del ganador |
 | **Reserva** (errores, rehacer, duplicar un ganador) | **73** | 2 videos más o arreglos |
 | **Total** | **513** | Llegar al 31/12 con ~0-60 cr |
 
 - **Por semana:**
-  - 10-16/12: carpa 100 y perros 100;
-  - 17-23/12: carpa 100 y perros 70;
-  - 24-31/12: carpa 70, solo para duplicar lo que funcione; perros 0, salvo que alguno explote.
+  - 10-16/12: perros 130 y carpa 70;
+  - 17-23/12: perros 130 y carpa 70;
+  - 24-31/12: perros 40 (Reyes / duplicar lo que funcione) y carpa 0, salvo que alguno explote.
+- **Ritmo:** perros 1-2 por día (IG + TikTok); carpa 1 cada 1-2 días (IG + TikTok + FB), con muchos remixes gratis del de 61 mil.
 - **Receta (es la que manda):** `video_edit` Flash 480p sobre un video que ya funcionó (~2,5 cr/s, o sea ~25 cr por 10 s) y,
   **una vez que el usuario aprueba el video, Topaz a 1080p (~8 cr por 10 s; cotizarlo antes)** → ~33 cr por video.
   Decisión del usuario (9/12): "la proxima manda los videos a que se hagan con mejor calidad" → OK a Topaz en todos los nuevos.
