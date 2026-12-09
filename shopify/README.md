@@ -4,6 +4,7 @@ Lo que hay acá:
 | Archivo / carpeta | Qué es |
 |---|---|
 | `tema-ejemplo/` | Tema completo listo para subir: **Dawn 16.2.0** (el tema gratis de Shopify) + nuestras secciones de producto, inicio, carrito y contacto. Las fotos son **placeholders grises**: poné las tuyas. |
+| `tienda-smartpet/` | Tienda de la Pelota Plato SmartPet (9/12/2026): preventa, $29.999 / pack x2 $49.999, fotos "FALTA" hasta tener la muestra. Detalle: `products/pelota-plato-perro/README.md`. |
 | `tools/preview/` | Vista previa local (ver la tienda antes de subirla, con pruebas del carrito). |
 | `CHECKLIST-PRE-LANZAMIENTO.md` | Todo lo que revisamos antes de publicar (legal Argentina, precios honestos, carrito, peso). |
 | `PRECIO-PREMIUM.md` | Cómo hacer que un precio alto no parezca caro, sin trucos engañosos. |

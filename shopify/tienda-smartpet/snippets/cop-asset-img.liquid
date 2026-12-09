@@ -1,0 +1,28 @@
+{%- comment -%}
+  SmartPet: foto por defecto que viene DENTRO del tema (assets/cop-*.jpg). Se usa cuando la foto del editor está vacía,
+  así las secciones nunca quedan sin imagen. Si el usuario elige una foto en el editor, esa manda.
+  Parámetros: file (nombre del archivo en assets/), alt, loading ('lazy' por defecto), fetchpriority (opcional).
+  Uso: {% render 'cop-asset-img', file: 'cop-foto-bola.jpg', alt: 'texto' %}
+{%- endcomment -%}
+{%- liquid
+  case file
+    when 'cop-hero-principal.jpg'
+      assign w = 1200
+      assign h = 1500
+    else
+      assign w = 1080
+      assign h = 1350
+  endcase
+  assign ld = loading | default: 'lazy'
+-%}
+<img
+  src="{{ file | asset_url }}"
+  alt="{{ alt | escape }}"
+  width="{{ w }}"
+  height="{{ h }}"
+  loading="{{ ld }}"
+  decoding="async"
+  {% if fetchpriority != blank %}
+    fetchpriority="{{ fetchpriority }}"
+  {% endif %}
+>

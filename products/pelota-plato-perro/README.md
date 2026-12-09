@@ -51,3 +51,33 @@
 | 25-31/12 (Reyes) | 1 reel desde cero del concepto ganador + 3 copias | ~140 |
 | Reserva | | 60 |
 | Libre para duplicar el ganador | | ~150 |
+
+## Tienda SmartPet (9/12)
+Tema: `shopify/tienda-smartpet/` (copia adaptada de `tema-ejemplo`). Zip para subir: `shopify/tema-smartpet.zip` (no va a git,
+se arma con `cd shopify/tienda-smartpet && zip -qr -X ../tema-smartpet.zip assets config layout locales sections snippets templates`).
+Vista previa: `shopify/tools/preview/configs/tienda-smartpet.json`; capturas y pruebas: `shopify/capturas-2026-12-09-smartpet/`.
+
+**Decisiones**
+- Marca **SmartPet** (la eligió el usuario). Producto: "Pelota Plato SmartPet con luces LED" (handle `producto-estrella`).
+- **Preventa**: las 2 casillas obligatorias prendidas (no deja agregar al carrito ni pagar sin tildarlas); plazo = `[PLAZO]`.
+- Precio **$29.999** la unidad; **Pack x2 $49.999** (ahorro real $9.999). Sin precio de comparación ni tachados (tienda nueva).
+- Sin reseñas (no hay reales), sin reels, sin accesorio en el carrito. Envío prioritario/protegido: opcionales y sin tildar,
+  solo aparecen si se crean esos productos (y solo si lo que prometen es verdad en preventa).
+- Textos honestos: medida "aprox. 16 cm", sin peso, "no es irrompible", "ideal para perros chicos y medianos; con perros
+  grandes, siempre jugá vos con él", pila "el tipo exacto lo confirmamos antes del despacho".
+- **Fotos pendientes**: todas las fotos son cuadros grises "FALTA: …" (`assets/cop-foto-*.jpg`, `cop-hero-principal.jpg`).
+  Nada de fotos de la competencia. Reemplazar con fotos reales de la muestra con el MISMO nombre de archivo, y cargar la galería
+  del producto en Shopify (bola, plato, luces de noche, perro jugando, medida en la mano).
+
+**Pendiente antes de publicar**
+- [ ] Cuenta Shopify Basic.
+- [ ] Mail de soporte (reemplazar `[MAIL DE SOPORTE]` en Contacto y en las preguntas frecuentes).
+- [ ] `[PLAZO]` real (Configuración del tema > SmartPet: preventa, carrito, textos de producto/inicio/regalo/garantía/FAQ).
+- [ ] Fotos reales de la muestra (y confirmar medida, pila, que no flota, cuánto aguanta).
+- [ ] Mercado Pago activado.
+- [ ] Descuento automático del pack x2: Descuentos > Automático > Monto fijo en productos $9.999, cantidad mínima 2, una vez por pedido
+      (si no, la página miente).
+- [ ] Envío gratis real (tarifa $0) o apagar "ENVÍO GRATIS".
+- [ ] Botón de arrepentimiento (página `/pages/arrepentimiento` con formulario) y políticas en español.
+- [ ] Datos del vendedor + Data Fiscal.
+- [ ] INPI: chequear/registrar la marca SmartPet.

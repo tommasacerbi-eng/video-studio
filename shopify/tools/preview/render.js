@@ -462,11 +462,15 @@ function makeCartRaw(items, disc) {
       url_to_remove: '/cart/change?line=' + (i + 1) + '&quantity=0', parent_relationship: null,
     };
   });
-  // descuento del carrito simulado (ej. "Llevá 2: 15 % off"): { title, percent } sobre el subtotal
+  // descuento del carrito simulado (ej. "Llevá 2: 15 % off"): { title, percent } sobre el subtotal, o { title, amount } fijo en centavos
   const apps = [];
   let off = 0;
   if (disc && disc.percent) {
     off = Math.round(total * disc.percent / 100);
+    apps.push({ title: disc.title, total_allocated_amount: off, type: 'automatic' });
+  } else if (disc && disc.amount) {
+    // monto fijo en centavos (ej. pack x2 a precio fijo: 2 × precio − precio del pack)
+    off = Math.min(disc.amount, total);
     apps.push({ title: disc.title, total_allocated_amount: off, type: 'automatic' });
   }
   return { item_count: count, items: its, items_subtotal_price: total, total_price: total - off, original_total_price: total, total_discount: off, cart_level_discount_applications: apps, 'empty?': false, note: '', attributes: {}, requires_shipping: true, duties_included: false, taxes_included: true };

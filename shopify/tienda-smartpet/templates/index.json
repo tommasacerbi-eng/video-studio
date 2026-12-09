@@ -1,0 +1,120 @@
+{
+  "sections": {
+    "hero": {
+      "type": "tienda-home-hero",
+      "settings": {
+        "layout": "hero",
+        "product_handle": "producto-estrella",
+        "asset": "cop-hero-principal.jpg",
+        "eyebrow": "SmartPet 🐶",
+        "heading": "La pelota que se hace plato y brilla de noche 🥏✨",
+        "text": "Tu perro la pisa o vos la tirás: se aplasta, vuela como plato y vuelve a ser pelota.",
+        "note": "📦 Preventa · entrega estimada [PLAZO] · 🚚 Envío gratis"
+      }
+    },
+    "beneficios": {
+      "type": "tienda-beneficios",
+      "blocks": {
+        "b1": {
+          "type": "beneficio",
+          "settings": {
+            "emoji": "🥏",
+            "text": "La pisa o la tirás: se hace plato volador y vuelve a ser pelota"
+          }
+        },
+        "b2": {
+          "type": "beneficio",
+          "settings": {
+            "emoji": "✨",
+            "text": "Luces LED de colores: para jugar de noche en el patio"
+          }
+        },
+        "b3": {
+          "type": "beneficio",
+          "settings": {
+            "emoji": "🎁",
+            "text": "Un regalo distinto para Navidad y Reyes"
+          }
+        }
+      },
+      "block_order": [
+        "b1",
+        "b2",
+        "b3"
+      ],
+      "settings": {}
+    },
+    "idea": {
+      "type": "producto-problema-solucion",
+      "settings": {
+        "heading": "Juguete de cartón 📦😩 → Pelota Plato ✨🐶",
+        "label_bad": "Lo rompe en 5 minutos 📦",
+        "missing_bad": "foto de un juguete de cartón roto por un perro",
+        "label_good": "Se transforma y brilla ✨",
+        "missing_good": "foto real de la pelota como plato",
+        "text": "<p>Los juguetes comunes lo aburren o terminan rotos al toque. La Pelota Plato SmartPet cambia de forma mientras juega: pelota, plato volador y otra vez pelota. Y de noche, brilla 🌙</p>",
+        "asset_bad": "cop-foto-juguete-roto.jpg",
+        "asset_good": "cop-foto-plato.jpg"
+      }
+    },
+    "pasos": {
+      "type": "producto-pasos",
+      "settings": {
+        "heading": "Cómo se juega 👇"
+      },
+      "blocks": {
+        "paso_1": {
+          "type": "paso",
+          "settings": {
+            "asset": "cop-foto-pisandola.jpg",
+            "title": "Pisala o tirala 🐾",
+            "text": "Tu perro la pisa o vos la tirás contra el piso.",
+            "missing_note": "foto real del perro pisando la pelota"
+          }
+        },
+        "paso_2": {
+          "type": "paso",
+          "settings": {
+            "asset": "cop-foto-plato.jpg",
+            "title": "Se hace plato 🥏",
+            "text": "Se aplasta y queda como un plato volador para tirarle.",
+            "missing_note": "foto real de la pelota como plato"
+          }
+        },
+        "paso_3": {
+          "type": "paso",
+          "settings": {
+            "asset": "cop-foto-bola.jpg",
+            "title": "Vuelve a ser pelota ⚽",
+            "text": "Después vuelve a su forma de pelota. Y con las luces, sirve de noche en el patio 🌙",
+            "missing_note": "foto real de la pelota como bola"
+          }
+        }
+      },
+      "block_order": [
+        "paso_1",
+        "paso_2",
+        "paso_3"
+      ]
+    },
+    "cta": {
+      "type": "tienda-home-hero",
+      "settings": {
+        "layout": "cta",
+        "eyebrow": "",
+        "heading": "Para que juegue de día y de noche 🌙🐶",
+        "text": "",
+        "product_handle": "producto-estrella",
+        "bg": "#E8F7F6",
+        "note": "📦 Preventa · entrega estimada [PLAZO] · 🚚 Envío gratis"
+      }
+    }
+  },
+  "order": [
+    "hero",
+    "beneficios",
+    "idea",
+    "pasos",
+    "cta"
+  ]
+}

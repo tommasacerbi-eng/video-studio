@@ -1,0 +1,72 @@
+{
+  "slug": "tienda-smartpet",
+  "template_suffix": "producto-estrella",
+  "shop_name": "SmartPet",
+  "locale": "es.json",
+  "theme_dir": "shopify/tienda-smartpet",
+  "product": {
+    "handle": "producto-estrella",
+    "title": "Pelota Plato SmartPet con luces LED",
+    "vendor": "SmartPet",
+    "option_name": "Color",
+    "variants": [
+      { "title": "Azul", "price": 2999900 }
+    ],
+    "gallery": [
+      { "src": "falta:foto real de la pelota como bola|4/5", "alt": "Pelota Plato SmartPet como pelota" },
+      { "src": "falta:foto real de la pelota como plato|4/5", "alt": "Pelota Plato SmartPet aplastada como plato" },
+      { "src": "falta:foto real de la pelota con luces de noche|4/5", "alt": "Pelota Plato SmartPet con las luces LED de noche" },
+      { "src": "falta:foto o video real de un perro jugando con la pelota|4/5", "alt": "Perro jugando con la pelota" },
+      { "src": "falta:foto real de la medida en la mano|4/5", "alt": "La pelota en la mano para ver el tamaño" }
+    ]
+  },
+  "overrides": {},
+  "menus": {
+    "main-menu": [
+      { "title": "Inicio", "url": "/" },
+      { "title": "Pelota Plato", "url": "/products/producto-estrella" },
+      { "title": "Contacto", "url": "/pages/contact" }
+    ],
+    "footer": [
+      { "title": "Botón de arrepentimiento", "url": "/pages/arrepentimiento" },
+      { "title": "Contacto", "url": "/pages/contact" },
+      { "title": "Política de reembolso", "url": "/policies/refund-policy" },
+      { "title": "Política de envío", "url": "/policies/shipping-policy" },
+      { "title": "Política de privacidad", "url": "/policies/privacy-policy" },
+      { "title": "Términos del servicio", "url": "/policies/terms-of-service" }
+    ]
+  },
+  "addons": [
+    { "handle": "envio-prioritario", "title": "Envío prioritario", "price": 500000 },
+    { "handle": "envio-protegido", "title": "Envío protegido", "price": 250000 }
+  ],
+  "payment_types": ["visa", "master", "american_express", "mercado_pago"],
+  "pages": [
+    { "out": "index.html", "template": "index", "page_type": "index", "path": "/", "title": "SmartPet" },
+    { "out": "producto.html", "template": "product.producto-estrella", "path": "/products/producto-estrella" },
+    { "out": "producto-carrito.html", "cart": [ { "handle": "producto-estrella", "quantity": 2 } ], "cart_discount": { "title": "Pack x2", "amount": 999900 }, "template": "product.producto-estrella", "path": "/products/producto-estrella" },
+    { "out": "producto-carrito-solo.html", "cart": [ { "handle": "producto-estrella", "quantity": 1 } ], "template": "product.producto-estrella", "path": "/products/producto-estrella" },
+    { "out": "carrito.html", "cart": [ { "handle": "producto-estrella", "quantity": 1 }, { "handle": "envio-protegido", "quantity": 1 } ], "template": "cart", "page_type": "cart", "path": "/cart", "title": "Carrito" },
+    { "out": "carrito-lleva2.html", "cart": [ { "handle": "producto-estrella", "quantity": 2 } ], "cart_discount": { "title": "Pack x2", "amount": 999900 }, "template": "cart", "page_type": "cart", "path": "/cart", "title": "Carrito" },
+    { "out": "carrito-vacio.html", "template": "cart", "page_type": "cart", "path": "/cart", "title": "Carrito" },
+    { "out": "contacto.html", "template": "page.contact", "page_type": "page", "path": "/pages/contact", "title": "Contacto", "page": { "title": "Contacto", "content": "", "handle": "contact" } }
+  ],
+  "expect": {
+    "compare_at": false,
+    "sticky": "Pelota Plato SmartPet \\$29\\.999",
+    "buy_note": "Preventa: entrega estimada \\[PLAZO\\]",
+    "cart_small": "\\[PLAZO\\]",
+    "drawer_label": "producto x2 (pack)",
+    "drawer_save": "🎉 Ahorrás $9.999",
+    "drawer_total": "Total $49.999",
+    "drawer_upsell": false,
+    "solo_upsell": false,
+    "page_save": null,
+    "page_total": "Total $32.499",
+    "page_total_note": "29.999 + 2.500",
+    "lleva2_save": "🎉 Ahorrás $9.999",
+    "lleva2_total": "Total $49.999",
+    "lleva2_note": "pack x2 a $49.999: descuento fijo de $9.999"
+  },
+  "_nota": "Sin fotos reales todavía: las secciones usan los cuadros grises FALTA de assets/cop-foto-*.jpg. Sin precio de comparación (tienda nueva: no hay 'antes'). Pack x2 a $49.999 = descuento automático real de $9.999 que hay que crear en Shopify."
+}

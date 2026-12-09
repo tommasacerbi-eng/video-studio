@@ -1,0 +1,63 @@
+{%- comment -%}
+  SmartPet (8/12): bloques propios de la página de producto (línea corta, costo por uso, ficha "Lo que recibís", cómo llega).
+  Se renderiza desde sections/main-product.liquid. Parámetros: block, product, section.
+{%- endcomment -%}
+{%- case block.type -%}
+{%- when 'cop_nota' -%}
+  {%- comment -%} SmartPet (8/12): línea corta de datos reales arriba del pliegue. {%- endcomment -%}
+  {%- if block.settings.text != blank -%}
+    <p class="cop-nota{% if block.settings.link_ficha %} cop-nota--link{% endif %}" {{ block.shopify_attributes }}>
+      {%- if block.settings.link_ficha -%}
+        <a href="#cop-ficha" class="cop-nota__a" onclick="var d=document.querySelector('#cop-ficha details');if(d){d.open=true;}">{{ block.settings.text }} <span class="cop-nota__more">{{ block.settings.more }}</span></a>
+      {%- else -%}
+        {{ block.settings.text }}
+      {%- endif -%}
+    </p>
+  {%- endif -%}
+{%- when 'cop_costo_uso' -%}
+  {%- comment -%}
+    Costo por uso. Es una cuenta: precio ÷ (usos × 2). No se usa en la tienda SmartPet.
+    Solo se muestra si la cuenta es verdad con el precio actual (si suben el precio y ya no da "menos de $X", se oculta sola).
+  {%- endcomment -%}
+  {%- assign cop_v = product.selected_or_first_available_variant -%}
+  {%- assign cop_tramos = block.settings.usos | times: 2 -%}
+  {%- assign cop_tope = block.settings.tope | times: 100 -%}
+  {%- assign cop_por_tramo = cop_v.price | divided_by: cop_tramos -%}
+  {%- if block.settings.text != blank and cop_tramos > 0 and cop_por_tramo < cop_tope -%}
+    <p class="cop-costo" {{ block.shopify_attributes }}>{{ block.settings.text }}</p>
+  {%- endif -%}
+{%- when 'cop_ficha' -%}
+  {%- comment -%}
+    SmartPet (8/12): ficha "Lo que recibís" con los datos del fabricante (el proveedor).
+    Solo datos confirmados (proveedor o muestra). Medida "aprox." hasta medir la muestra; el peso no se publica hasta pesarla.
+    NO decir "irrompible" ni prometer durabilidad sin probar la muestra.
+  {%- endcomment -%}
+  <div class="product__accordion accordion quick-add-hidden cop-ficha" id="cop-ficha" {{ block.shopify_attributes }}>
+    <details id="Details-{{ block.id }}-{{ section.id }}"{% if block.settings.open %} open{% endif %}>
+      <summary>
+        <div class="summary__title">
+          {% render 'icon-accordion', icon: 'ruler' %}
+          <h2 class="h4 accordion__title inline-richtext">{{ block.settings.heading | escape }}</h2>
+        </div>
+        {{- 'icon-caret.svg' | inline_asset_content -}}
+      </summary>
+      <div class="accordion__content rte cop-ficha__content" id="ProductAccordion-{{ block.id }}-{{ section.id }}">
+        {{ block.settings.content }}
+      </div>
+    </details>
+  </div>
+{%- when 'cop_llega' -%}
+  {%- comment -%}
+    SmartPet: cómo llega el paquete. Solo con una foto REAL (no se usa en la tienda SmartPet por ahora).
+  {%- endcomment -%}
+  <div class="cop-llega" {{ block.shopify_attributes }}>
+    <div class="cop-llega__img">
+      {%- if block.settings.image != blank -%}
+        {{ block.settings.image | image_url: width: 300 | image_tag: loading: 'lazy', widths: '150, 300', sizes: '96px', alt: block.settings.alt }}
+      {%- elsif block.settings.asset != blank -%}
+        {%- render 'cop-asset-img', file: block.settings.asset, alt: block.settings.alt -%}
+      {%- endif -%}
+    </div>
+    <div class="cop-llega__text">{{ block.settings.text }}</div>
+  </div>
+{%- endcase -%}

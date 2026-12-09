@@ -1,0 +1,194 @@
+{%- comment -%}
+  SmartPet: extras del carrito (cajón y página). Todo sale de datos reales del carrito o de Configuración del tema.
+  part: 'timer'   → cuenta regresiva REAL (la maneja assets/cop-cart.js: al llegar a 0 vacía el carrito con /cart/clear.js).
+  part: 'upsell'  → tarjeta "Completá tu pedido" con un accesorio (SmartPet: sin accesorio, handle vacío). Nunca se agrega solo: solo con el botón "Agregar".
+  part: 'addons'  → casillas SIN tildar de envío prioritario / protegido (por handle). Si el producto no existe o ya está en
+                    el carrito, no se muestra. Se agrega solo si la persona tilda la casilla (cop-cart.js).
+  part: 'summary' → "Ahorrás $X" (precio de comparación real − precio, + descuentos reales del carrito: cart.total_discount),
+                    "Envío: GRATIS" (solo si el ajuste está prendido = tarifa gratis cargada en Shopify), total y plazo de preventa.
+  part: 'trust'   → "Pago 100 % seguro", medios de pago activos (shop.enabled_payment_types) y la garantía real.
+  part: 'bar'     → barra fija del celular en la PÁGINA del carrito (total + botón de pago). Va dentro de .js-contents
+                    para que el total se actualice solo.
+  Los productos de los add-ons y el upsell se buscan por handle (Configuración del tema > SmartPet: carrito).
+{%- endcomment -%}
+{%- if cart.item_count > 0 -%}
+  {%- liquid
+    assign cop_h1 = settings.cop_cart_addon1_handle | default: 'envio-prioritario'
+    assign cop_h2 = settings.cop_cart_addon2_handle | default: 'envio-protegido'
+    assign cop_has_main = false
+    assign cop_in1 = false
+    assign cop_in2 = false
+    for item in cart.items
+      if item.product.handle == cop_h1
+        assign cop_in1 = true
+      elsif item.product.handle == cop_h2
+        assign cop_in2 = true
+      elsif item.product.handle != settings.cop_upsell_handle
+        assign cop_has_main = true
+      endif
+    endfor
+  -%}
+  {%- case part -%}
+    {%- when 'timer' -%}
+      {%- if settings.cop_cart_timer -%}
+        <div class="cop-timer" data-cop-timer role="timer" hidden>
+          <span>⏳ Tu carrito se va a borrar en <strong data-cop-timer-time>5:00</strong></span>
+          <small>A los 5 minutos se vacía de verdad y lo tenés que volver a armar.</small>
+        </div>
+      {%- endif -%}
+
+    {%- when 'upsell' -%}
+      {%- if settings.cop_upsell_handle != blank -%}
+        {%- liquid
+          assign up = all_products[settings.cop_upsell_handle]
+          assign in_cart = false
+          for item in cart.items
+            if item.product.handle == settings.cop_upsell_handle
+              assign in_cart = true
+            endif
+          endfor
+        -%}
+        {%- if up != blank and up.available and in_cart == false -%}
+          {%- assign up_v = up.selected_or_first_available_variant -%}
+          <div class="cop-up">
+            <div class="cop-up__media" aria-hidden="true">
+              {%- if up.featured_image -%}
+                {{ up.featured_image | image_url: width: 160 | image_tag: loading: 'lazy', width: 64, height: 64, alt: up.title }}
+              {%- else -%}
+                <span class="cop-up__icon">😴</span>
+              {%- endif -%}
+            </div>
+            <div class="cop-up__text">
+              <span class="cop-up__title">{{ settings.cop_upsell_heading }}</span>
+              <span class="cop-up__name">{{ up.title }}</span>
+              <span class="cop-up__price">{{ up_v.price | money }}</span>
+            </div>
+            <button type="button" class="cop-up__btn" data-cop-upsell-add data-variant-id="{{ up_v.id }}">
+              {{ settings.cop_upsell_button }}
+            </button>
+          </div>
+        {%- endif -%}
+      {%- endif -%}
+
+    {%- when 'addons' -%}
+      {%- if settings.cop_cart_addons and cop_has_main -%}
+        {%- liquid
+          assign a1 = all_products[cop_h1]
+          assign a2 = all_products[cop_h2]
+          assign show1 = false
+          assign show2 = false
+          if a1 != blank and a1.available and cop_in1 == false
+            assign show1 = true
+          endif
+          if a2 != blank and a2.available and cop_in2 == false
+            assign show2 = true
+          endif
+        -%}
+        {%- if show1 or show2 -%}
+          <div class="cop-adds">
+            <p class="cop-adds__title">Sumale a tu pedido (opcional)</p>
+            {%- if show1 -%}
+              {%- assign a_v = a1.selected_or_first_available_variant -%}
+              <label class="cop-add">
+                <input type="checkbox" data-cop-cart-addon value="{{ a_v.id }}">
+                <span class="cop-add__icon" aria-hidden="true">{{ settings.cop_cart_addon1_emoji }}</span>
+                <span class="cop-add__text">
+                  <strong>{{ a1.title }} <span class="cop-add__price">+{{ a_v.price | money }}</span></strong>
+                  {{ settings.cop_cart_addon1_sub }}
+                </span>
+              </label>
+            {%- endif -%}
+            {%- if show2 -%}
+              {%- assign a_v = a2.selected_or_first_available_variant -%}
+              <label class="cop-add">
+                <input type="checkbox" data-cop-cart-addon value="{{ a_v.id }}">
+                <span class="cop-add__icon" aria-hidden="true">{{ settings.cop_cart_addon2_emoji }}</span>
+                <span class="cop-add__text">
+                  <strong>{{ a2.title }} <span class="cop-add__price">+{{ a_v.price | money }}</span></strong>
+                  {{ settings.cop_cart_addon2_sub }}
+                </span>
+              </label>
+            {%- endif -%}
+          </div>
+        {%- endif -%}
+      {%- endif -%}
+
+    {%- when 'summary' -%}
+      {%- liquid
+        assign cop_save = 0
+        for item in cart.items
+          if item.variant.compare_at_price > item.original_price
+            assign cop_d = item.variant.compare_at_price | minus: item.original_price | times: item.quantity
+            assign cop_save = cop_save | plus: cop_d
+          endif
+        endfor
+        assign cop_save = cop_save | plus: cart.total_discount
+      -%}
+      <div class="cop-sum">
+        {%- if cop_save > 0 -%}
+          <div class="cop-sum__row cop-sum__save">
+            <span>🎉 Ahorrás</span>
+            <span>{{ cop_save | money }}</span>
+          </div>
+        {%- endif -%}
+        {%- if settings.cop_cart_free_shipping -%}
+          <div class="cop-sum__row">
+            <span>🚚 Envío</span>
+            <strong class="cop-sum__free">GRATIS</strong>
+          </div>
+        {%- endif -%}
+        <div class="cop-sum__row cop-sum__total">
+          <span>Total</span>
+          <span>
+            {%- if settings.currency_code_enabled -%}
+              {{ cart.total_price | money_with_currency }}
+            {%- else -%}
+              {{ cart.total_price | money }}
+            {%- endif -%}
+          </span>
+        </div>
+        {%- if settings.cop_cart_shipping_note != blank -%}
+          <p class="cop-sum__small">
+            📦 {{ settings.cop_cart_shipping_note }}
+            {%- if cart.taxes_included %} Impuestos incluidos.{% endif -%}
+          </p>
+        {%- endif -%}
+      </div>
+
+    {%- when 'trust' -%}
+      <div class="cop-trust">
+        <div class="cop-trust__row">
+          {%- if settings.cop_cart_trust_secure != blank -%}
+            <span class="cop-trust__secure">{{ settings.cop_cart_trust_secure }}</span>
+          {%- endif -%}
+          {%- if shop.enabled_payment_types.size > 0 -%}
+            <ul class="cop-trust__pay list-payment" role="list" aria-label="Medios de pago">
+              {%- for type in shop.enabled_payment_types -%}
+                <li class="list-payment__item">{{ type | payment_type_svg_tag: class: 'icon icon--full-color' }}</li>
+              {%- endfor -%}
+            </ul>
+          {%- endif -%}
+        </div>
+        {%- if settings.cop_cart_trust_guarantee != blank -%}
+          <p class="cop-trust__line">{{ settings.cop_cart_trust_guarantee }}</p>
+        {%- endif -%}
+      </div>
+
+    {%- when 'bar' -%}
+      <div class="cop-bar" data-cop-bar>
+        <div class="cop-bar__total">
+          <span>Total</span>
+          <strong>
+            {%- if settings.currency_code_enabled -%}
+              {{ cart.total_price | money_with_currency }}
+            {%- else -%}
+              {{ cart.total_price | money }}
+            {%- endif -%}
+          </strong>
+        </div>
+        <button type="submit" name="checkout" form="cart" class="cop-bar__btn button">
+          {{ settings.cop_checkout_label | default: 'Finalizar compra 🔒' }}
+        </button>
+      </div>
+  {%- endcase -%}
+{%- endif -%}

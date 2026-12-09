@@ -1,0 +1,88 @@
+{%- comment -%}
+  SmartPet vs una pelota común. Solo comparaciones verdaderas y fáciles de comprobar.
+{%- endcomment -%}
+{%- style -%}
+  #shopify-section-{{ section.id }} .cop-cmp {
+    --cop-bg: {{ section.settings.bg }};
+    --cop-text: {{ section.settings.text_color }};
+    --cop-accent: {{ section.settings.accent }};
+  }
+{%- endstyle -%}
+
+<style>
+  .cop-cmp { background: var(--cop-bg); color: var(--cop-text); text-align: center; padding: 4rem 1.6rem; }
+  .cop-cmp__inner { max-width: 60rem; margin: 0 auto; }
+  .cop-cmp h2 { margin: 0 0 2rem; color: var(--cop-text); }
+  .cop-cmp table { width: 100%; border-collapse: separate; border-spacing: 0; background: #fff; border-radius: 1.4rem; overflow: hidden; font-size: 1.4rem; box-shadow: 0 2px 12px rgba(0,0,0,.06); }
+  .cop-cmp th, .cop-cmp td { padding: 1.1rem .8rem; border-bottom: 1px solid rgba(0,0,0,.07); }
+  .cop-cmp tr:last-child td { border-bottom: 0; }
+  .cop-cmp th { font-size: 1.3rem; }
+  .cop-cmp td:first-child, .cop-cmp th:first-child { text-align: left; }
+  .cop-cmp .cop-cmp__us { background: var(--cop-accent); color: #fff; }
+  .cop-cmp td.cop-cmp__us { background: color-mix(in srgb, var(--cop-accent) 12%, #fff); color: inherit; }
+  .cop-cmp__yes { font-size: 1.8rem; }
+  .cop-cmp__no { font-size: 1.8rem; opacity: .55; }
+</style>
+
+<div class="cop-cmp">
+  <div class="cop-cmp__inner">
+    {%- if section.settings.heading != blank -%}<h2 class="h1">{{ section.settings.heading }}</h2>{%- endif -%}
+    <table>
+      <thead>
+        <tr>
+          <th scope="col"><span class="visually-hidden">Qué</span></th>
+          <th scope="col" class="cop-cmp__us">{{ section.settings.us_label }}</th>
+          <th scope="col">{{ section.settings.them_label }}</th>
+        </tr>
+      </thead>
+      <tbody>
+        {%- for block in section.blocks -%}
+          <tr {{ block.shopify_attributes }}>
+            <td>{{ block.settings.feature }}</td>
+            <td class="cop-cmp__us">{%- if block.settings.us -%}<span class="cop-cmp__yes" aria-label="Sí">✅</span>{%- else -%}<span class="cop-cmp__no" aria-label="No">❌</span>{%- endif -%}</td>
+            <td>{%- if block.settings.them -%}<span class="cop-cmp__yes" aria-label="Sí">✅</span>{%- else -%}<span class="cop-cmp__no" aria-label="No">❌</span>{%- endif -%}</td>
+          </tr>
+        {%- endfor -%}
+      </tbody>
+    </table>
+  </div>
+</div>
+
+{% schema %}
+{
+  "name": "Tienda: comparación",
+  "tag": "section",
+  "class": "section cop-cmp-section",
+  "settings": [
+    { "type": "text", "id": "heading", "label": "Título", "default": "No es una pelota más 🙅" },
+    { "type": "text", "id": "us_label", "label": "Columna nuestra", "default": "Pelota Plato SmartPet" },
+    { "type": "text", "id": "them_label", "label": "Columna genérica", "default": "Pelota común" },
+    { "type": "color", "id": "bg", "label": "Fondo", "default": "#FFFFFF" },
+    { "type": "color", "id": "text_color", "label": "Texto", "default": "#1F2A44" },
+    { "type": "color", "id": "accent", "label": "Color nuestro", "default": "#0E7C7B" }
+  ],
+  "blocks": [
+    {
+      "type": "fila",
+      "name": "Fila",
+      "limit": 8,
+      "settings": [
+        { "type": "text", "id": "feature", "label": "Qué se compara", "default": "Algo" },
+        { "type": "checkbox", "id": "us", "label": "SmartPet lo tiene", "default": true },
+        { "type": "checkbox", "id": "them", "label": "La genérica lo tiene", "default": false }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "Tienda: comparación",
+      "blocks": [
+        { "type": "fila", "settings": { "feature": "Rueda y rebota ⚽", "us": true, "them": true } },
+        { "type": "fila", "settings": { "feature": "Se transforma en plato 🥏", "us": true, "them": false } },
+        { "type": "fila", "settings": { "feature": "Vuela como plato cuando la tirás 💨", "us": true, "them": false } },
+        { "type": "fila", "settings": { "feature": "Luces LED para jugar de noche 🌙", "us": true, "them": false } }
+      ]
+    }
+  ]
+}
+{% endschema %}

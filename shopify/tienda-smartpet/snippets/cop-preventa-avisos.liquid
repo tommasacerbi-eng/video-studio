@@ -1,0 +1,29 @@
+{%- comment -%}
+  SmartPet: avisos OBLIGATORIOS de preventa (regla del usuario 8/12/2026). Dos casillas que hay que tildar antes de agregar al
+  carrito o pagar. Se usan en dos lugares:
+  - mode: 'inline' → caja arriba del botón de compra en la página del producto.
+  - mode: 'modal'  → ventana que aparece si alguien intenta comprar desde otro lado (portada, barra fija, carrito).
+  La lógica está en assets/cop-preventa.js. Los textos se cambian en Configuración del tema > "SmartPet: preventa".
+  Mientras el texto diga [PLAZO], completalo antes de publicar.
+{%- endcomment -%}
+{%- if settings.cop_preventa -%}
+  {%- if mode == 'modal' -%}
+    <div class="cop-pv-modal" data-cop-pv-modal hidden>
+      <div class="cop-pv-modal__card" role="dialog" aria-modal="true" aria-labelledby="cop-pv-title">
+        <p class="cop-pv__title" id="cop-pv-title">{{ settings.cop_preventa_titulo }}</p>
+        <label class="cop-pv__row"><input type="checkbox" data-cop-pv="1"> <span>{{ settings.cop_preventa_aviso1 }}</span></label>
+        <label class="cop-pv__row"><input type="checkbox" data-cop-pv="2"> <span>{{ settings.cop_preventa_aviso2 }}</span></label>
+        <p class="cop-pv__error" data-cop-pv-error hidden>Tildá las 2 casillas para seguir.</p>
+        <button type="button" class="cop-pv-modal__ok button" data-cop-pv-continue>Continuar</button>
+        <button type="button" class="cop-pv-modal__close" data-cop-pv-close aria-label="Cerrar">✕</button>
+      </div>
+    </div>
+  {%- else -%}
+    <div class="cop-pv" data-cop-pv-inline>
+      <p class="cop-pv__title">{{ settings.cop_preventa_titulo }}</p>
+      <label class="cop-pv__row"><input type="checkbox" data-cop-pv="1"> <span>{{ settings.cop_preventa_aviso1 }}</span></label>
+      <label class="cop-pv__row"><input type="checkbox" data-cop-pv="2"> <span>{{ settings.cop_preventa_aviso2 }}</span></label>
+      <p class="cop-pv__error" data-cop-pv-error hidden>Tildá las 2 casillas para poder comprar.</p>
+    </div>
+  {%- endif -%}
+{%- endif -%}

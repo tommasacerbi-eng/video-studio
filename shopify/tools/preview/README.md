@@ -15,14 +15,15 @@ node shoot-tienda.js tema-ejemplo ../../capturas-AAAA-MM-DD    # capturas + prue
 - Para mirarla en el navegador: `npx serve out/tema-ejemplo` y abrir la URL.
 - `shoot-tienda.js` simula el carrito (`/cart.js`, `/cart/add.js`, `/cart/clear.js`) y prueba: add-ons **sin tildar**, que
   se agregan solo los tildados, el botón del extra, el temporizador real de 5 min, el pie fijo y el precio. Deja `pruebas.txt`.
-  Algunas pruebas comparan precios fijos del config (ej. "Total $229.998"): si cambiás precios, cambiá esas líneas.
+  También prueba la preventa (sin las 2 casillas no se agrega nada). Los precios/textos esperados salen de `"expect"` en el
+  config (ver `configs/tienda-smartpet.json`); sin `"expect"` usa los del tema de ejemplo.
 
 ## El config (`configs/<nombre>.json`)
 - `theme_dir`: carpeta del tema (desde la raíz del repo).
 - `product`: título, handle, precio en centavos (`19999900` = $199.999), `compare_at_price` (**solo si es un precio anterior
   real**), galería. Imágenes: `"repo:<ruta desde la raíz>"` = una foto real; `"falta:<qué falta>|4/5"` = cuadro gris "FALTA".
 - `addons`: productos extra por handle (envío prioritario, envío protegido, un accesorio).
-- `pages`: qué páginas armar (`template`, `out`, `cart` con productos por handle, `cart_discount`).
+- `pages`: qué páginas armar (`template`, `out`, `cart` con productos por handle, `cart_discount` con `percent` o `amount` en centavos).
 - `menus`, `payment_types`, `overrides` (qué imagen va en cada sección).
 
 ## Qué tan fiel es

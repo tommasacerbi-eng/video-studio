@@ -1,0 +1,96 @@
+{%- comment -%}
+  SmartPet: preguntas frecuentes en acordeón (details/summary, sin JS).
+  Detalles genéricos (7/12): reemplazar por datos reales cuando haya proveedor/muestra.
+{%- endcomment -%}
+{%- style -%}
+  #shopify-section-{{ section.id }} .cop-faq {
+    --cop-bg: {{ section.settings.bg }};
+    --cop-text: {{ section.settings.text_color }};
+    --cop-accent: {{ section.settings.accent }};
+  }
+{%- endstyle -%}
+
+<style>
+  .cop-faq { background: var(--cop-bg); color: var(--cop-text); padding: 4rem 1.6rem; }
+  .cop-faq__inner { max-width: 64rem; margin: 0 auto; }
+  .cop-faq h2 { text-align: center; margin: 0 0 2rem; color: var(--cop-text); }
+  .cop-faq details { background: #fff; border-radius: 1.2rem; margin-bottom: 1rem; box-shadow: 0 1px 6px rgba(0,0,0,.06); }
+  .cop-faq summary { list-style: none; cursor: pointer; padding: 1.5rem 4.4rem 1.5rem 1.6rem; font-weight: 700; font-size: 1.55rem; position: relative; }
+  .cop-faq summary::-webkit-details-marker { display: none; }
+  .cop-faq summary::after { content: "+"; position: absolute; right: 1.6rem; top: 50%; transform: translateY(-50%); font-size: 2.2rem; color: var(--cop-accent); line-height: 1; }
+  .cop-faq details[open] summary::after { content: "−"; }
+  .cop-faq__a { padding: 0 1.6rem 1.5rem; font-size: 1.5rem; line-height: 1.5; }
+  .cop-faq__a p { margin: 0 0 .8rem; }
+  .cop-faq__contact { text-align: center; font-size: 1.45rem; margin-top: 2rem; }
+</style>
+
+<div class="cop-faq">
+  <div class="cop-faq__inner">
+    {%- if section.settings.heading != blank -%}<h2 class="h1">{{ section.settings.heading }}</h2>{%- endif -%}
+    {%- for block in section.blocks -%}
+      <details {{ block.shopify_attributes }}{% if forloop.first and section.settings.open_first %} open{% endif %}>
+        <summary>{{ block.settings.question }}</summary>
+        <div class="cop-faq__a rte">{{ block.settings.answer }}</div>
+      </details>
+    {%- endfor -%}
+    {%- if section.settings.contact != blank -%}<div class="cop-faq__contact">{{ section.settings.contact }}</div>{%- endif -%}
+  </div>
+</div>
+
+{%- if section.settings.schema_faq and section.blocks.size > 0 -%}
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {%- for block in section.blocks -%}
+          {
+            "@type": "Question",
+            "name": {{ block.settings.question | strip_html | json }},
+            "acceptedAnswer": { "@type": "Answer", "text": {{ block.settings.answer | strip_html | json }} }
+          }{% unless forloop.last %},{% endunless %}
+        {%- endfor -%}
+      ]
+    }
+  </script>
+{%- endif -%}
+
+{% schema %}
+{
+  "name": "Tienda: preguntas",
+  "tag": "section",
+  "class": "section cop-faq-section",
+  "settings": [
+    { "type": "text", "id": "heading", "label": "Título", "default": "Preguntas frecuentes 🤔" },
+    { "type": "checkbox", "id": "open_first", "label": "Primera pregunta abierta", "default": false },
+    { "type": "richtext", "id": "contact", "label": "Contacto al final", "default": "<p>¿Otra duda? Escribinos a [MAIL DE SOPORTE] 💬</p>" },
+    { "type": "checkbox", "id": "schema_faq", "label": "Datos para Google (FAQ)", "default": true },
+    { "type": "color", "id": "bg", "label": "Fondo", "default": "#FFF8EC" },
+    { "type": "color", "id": "text_color", "label": "Texto", "default": "#1F2A44" },
+    { "type": "color", "id": "accent", "label": "Acento", "default": "#0E7C7B" }
+  ],
+  "blocks": [
+    {
+      "type": "pregunta",
+      "name": "Pregunta",
+      "settings": [
+        { "type": "text", "id": "question", "label": "Pregunta", "default": "¿Pregunta?" },
+        { "type": "richtext", "id": "answer", "label": "Respuesta", "default": "<p>Respuesta corta.</p>" }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "Tienda: preguntas",
+      "blocks": [
+        { "type": "pregunta", "settings": { "question": "¿Para qué perros sirve? 🐕", "answer": "<p>Es ideal para perros chicos y medianos. Con perros grandes, siempre jugá vos con él.</p>" } },
+        { "type": "pregunta", "settings": { "question": "¿Es irrompible? 💪", "answer": "<p>No. Es de plástico blando y no es para perros que muerden fuerte. Usala para jugar juntos y guardala cuando terminan: no la dejes sola con el perro.</p><p>Si se rompe, sacásela para que no se trague pedazos.</p>" } },
+        { "type": "pregunta", "settings": { "question": "¿Qué medida tiene? 📏", "answer": "<p>Aprox. 16 cm como pelota. La medida exacta la confirmamos con la muestra.</p>" } },
+        { "type": "pregunta", "settings": { "question": "¿Qué pila usa? 🔋", "answer": "<p>Pila incluida; el tipo exacto lo confirmamos antes del despacho.</p>" } },
+        { "type": "pregunta", "settings": { "question": "¿Cuánto tarda en llegar? 🚚", "answer": "<p><strong>Es preventa.</strong> Tiempo estimado de entrega: [PLAZO] desde la compra. Te mandamos el número de seguimiento por mail cuando sale.</p>" } },
+        { "type": "pregunta", "settings": { "question": "¿Y si no me gusta? 🔁", "answer": "<p>Tenés 10 días desde que la recibís para arrepentirte, con el botón de arrepentimiento. Te devolvemos la plata. Mirá la garantía más abajo.</p>" } }
+      ]
+    }
+  ]
+}
+{% endschema %}

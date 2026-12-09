@@ -26,6 +26,20 @@ const server = http.createServer((req, res) => {
   fs.createReadStream(f).pipe(res);
 });
 
+// Lo que se espera ver (precios, textos): sale de configs/<slug>.json → "expect". Sin "expect" = valores del tema de ejemplo.
+const cfgFile = path.join(__dirname, 'configs', slug + '.json');
+const E = Object.assign({
+  compare_at: true,
+  sticky: 'Antes \\$249\\.999 -20% \\$199\\.999',
+  buy_note: 'Preventa: se procesa en 5 a 10 días hábiles',
+  cart_small: 'tiempo estimado de entrega|5 a 10 días hábiles.*25 a 35 días hábiles',
+  drawer_label: 'producto + antifaz',
+  drawer_save: '🎉 Ahorrás $50.000', drawer_total: 'Total $229.998', drawer_upsell: false, solo_upsell: true,
+  page_save: '🎉 Ahorrás $50.000', page_total: 'Total $232.498', page_total_note: '199.999 + 29.999 + 2.500',
+  lleva2_save: '🎉 Ahorrás $160.000', lleva2_total: 'Total $339.998', lleva2_note: '2×50.000 de lista + 60.000 del 15 %',
+}, fs.existsSync(cfgFile) ? (JSON.parse(fs.readFileSync(cfgFile, 'utf8')).expect || {}) : {});
+const esc = (t) => t.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+
 const log = [];
 const ok = (cond, msg) => { log.push((cond ? 'OK  ' : 'FALLA ') + msg); };
 
@@ -135,27 +149,54 @@ const ok = (cond, msg) => { log.push((cond ? 'OK  ' : 'FALLA ') + msg); };
       const sb = document.querySelector('[data-cop-sticky]');
       return { sale: sale && parseFloat(getComputedStyle(sale).fontSize), saleW: sale && getComputedStyle(sale).fontWeight, reg: reg && parseFloat(getComputedStyle(reg).fontSize), was, sticky: sb && sb.classList.contains('is-visible'), stickyTxt: sb && sb.innerText.replace(/\s+/g, ' ').trim() };
     });
-    ok(pr.sale >= 24 && Number(pr.saleW) >= 700 && pr.reg >= 17 && /Antes/.test(pr.was || ''), `precio: ahora ${pr.sale}px peso ${pr.saleW}, antes tachado ${pr.reg}px con ${pr.was} (antes de v5: 16px y 13px)`);
-    ok(stk.vis && /Antes \$249\.999 -20% \$199\.999/.test(stk.txt), `barra fija visible: "${stk.txt}"`);
+    if (E.compare_at) {
+      ok(pr.sale >= 24 && Number(pr.saleW) >= 700 && pr.reg >= 17 && /Antes/.test(pr.was || ''), `precio: ahora ${pr.sale}px peso ${pr.saleW}, antes tachado ${pr.reg}px con ${pr.was} (antes de v5: 16px y 13px)`);
+    } else {
+      const np = await page.evaluate(() => ({ onSale: !!document.querySelector('.product__info-container .price--on-sale'), strike: [...document.querySelectorAll('main s, [data-cop-sticky] s')].filter((x) => x.offsetParent !== null && /\$/.test(x.textContent)).map((x) => x.textContent.trim()), antes: /Antes \$/.test(document.body.innerText), price: (document.querySelector('.product__info-container .price--large .price-item--regular') || {}).textContent }));
+      ok(!np.onSale && !np.antes && np.strike.length === 0, `sin precio tachado ni "Antes" (tienda nueva): precio ${String(np.price).trim()}, tachados visibles ${JSON.stringify(np.strike)}`);
+    }
+    ok(stk.vis && new RegExp(E.sticky).test(stk.txt), `barra fija visible: "${stk.txt}"`);
     // pruebas: casillas sin tildar, texto del botón, y que se agregan solo las tildadas
     const st = await page.evaluate(() => ({
       boxes: [...document.querySelectorAll('[data-cop-addon]')].map((c) => ({ v: c.value, checked: c.checked })),
       btn: (document.querySelector('.product-form__submit') || {}).textContent,
-      eta: /aprox/i.test(document.body.innerText),
+      eta: /(entrega|llega|llegada|despacho)[^.\n]{0,30}aprox|aprox[^.\n]{0,15}\d{1,2}\/\d{1,2}/i.test(document.body.innerText), // fechas "aprox." (una medida "aprox. 16 cm" sí vale)
       sticky: (document.querySelector('[data-cop-sticky-btn]') || {}).textContent,
       note: (document.querySelector('.cop-buy-note') || {}).textContent,
       reservar: /Reserv/i.test(document.body.innerHTML),
       imgs: window.__copImgs(),
+      reviews: [...document.querySelectorAll('.cop-rev, .rating, .product__rating')].some((x) => x.offsetParent !== null),
     }));
     ok(st.boxes.length === 2 && st.boxes.every((b) => !b.checked), `2 casillas de add-on y ninguna tildada (${JSON.stringify(st.boxes)})`);
     ok(/^\s*Agregar al carrito\s*$/.test(st.btn || ''), `botón dice "${(st.btn || '').trim()}"`);
     ok(/^\s*Agregar al carrito\s*$/.test(st.sticky || ''), `barra fija dice "${(st.sticky || '').trim()}"`);
-    ok(/Preventa: se procesa en 5 a 10 días hábiles/.test(st.note || ''), `texto chico debajo del botón: "${(st.note || '').trim()}"`);
+    ok(new RegExp(E.buy_note).test(st.note || ''), `texto chico debajo del botón: "${(st.note || '').trim()}"`);
+    ok(!st.reviews, 'sin sección de reseñas visible (no hay reseñas reales)');
     ok(!st.reservar, 'no aparece "Reservá" en ningún lado');
     ok(st.imgs.bad.length === 0 && st.imgs.total > 0, `fotos de las secciones propias: ${st.imgs.total} cargadas, rotas/vacías: ${JSON.stringify(st.imgs.bad)}`);
     ok(!st.eta, 'no aparece ninguna fecha "aprox."');
     await page.evaluate(() => window.scrollTo(0, 0));
     await page.locator('[data-cop-addon]').nth(1).check({ force: true });
+    // Preventa: sin las 2 casillas no se agrega nada (ni con 1 sola tildada)
+    const pvOn = await page.evaluate(() => !!document.querySelector('[data-cop-pv-inline]'));
+    if (pvOn) {
+      await page.evaluate(() => document.querySelector('product-form form').requestSubmit());
+      await page.waitForTimeout(800);
+      const blocked0 = !calls.some((c) => c.url.startsWith('/cart/add'));
+      const err0 = await page.evaluate(() => { const e = document.querySelector('[data-cop-pv-inline] [data-cop-pv-error]'); return !!e && !e.hidden; });
+      await page.locator('[data-cop-pv-inline] [data-cop-pv="1"]').check({ force: true });
+      await page.evaluate(() => document.querySelector('product-form form').requestSubmit());
+      await page.waitForTimeout(800);
+      const blocked1 = !calls.some((c) => c.url.startsWith('/cart/add'));
+      ok(blocked0 && err0 && blocked1, `preventa: sin tildar las 2 casillas no se agrega nada (0 tildadas: bloqueado=${blocked0}, aviso=${err0}; 1 tildada: bloqueado=${blocked1})`);
+      // barra fija y portada también quedan frenadas: se prueba el click de la barra fija
+      await page.locator('[data-cop-pv-inline] [data-cop-pv="2"]').check({ force: true });
+      await page.waitForTimeout(300);
+      const acc = await page.evaluate(() => localStorage.getItem('copPreventaOK'));
+      ok(!!acc, 'preventa: con las 2 casillas tildadas se acepta (queda guardado y va a los atributos del pedido)');
+      await shot(page, '07b-producto-celular-preventa-tildada.jpg');
+      await page.evaluate(() => window.scrollTo(0, 0));
+    }
     await page.evaluate(() => document.querySelector('product-form form').requestSubmit());
     await page.waitForTimeout(1200);
     const addJs = calls.find((c) => c.url === '/cart/add.js');
@@ -188,25 +229,25 @@ const ok = (cond, msg) => { log.push((cond ? 'OK  ' : 'FALLA ') + msg); };
   }, scope);
   const DRAWER = 'cart-drawer';
 
-  // Cajón con producto + antifaz
+  // Cajón con producto + antifaz (tema de ejemplo) o con lo que diga el config
   {
     const { ctx, page } = await open(PHONE, 'producto-carrito.html', { count: 2, startAgo: 37000 });
     await page.evaluate(() => document.querySelector('cart-drawer').open());
     await page.waitForTimeout(1500);
-    await shot(page, '11-carrito-cajon-celular-producto-y-antifaz.jpg');
+    await shot(page, '11-carrito-cajon-celular-con-productos.jpg');
     const t = await page.evaluate(() => { const el = document.querySelector('cart-drawer [data-cop-timer]'); return el && !el.hidden ? el.innerText : null; });
     ok(!!t && /4:2\d/.test(t), `timer del cajón visible: "${t && t.replace(/\n/g, ' ')}"`);
     const c = await readCart(page, DRAWER);
     ok(c.btnVisible, `cajón: botón de pago a la vista sin scrollear ("${c.btn}")`);
     ok(c.btn === 'Finalizar compra 🔒', `cajón: el botón dice "${c.btn}"`);
-    ok(c.save === '🎉 Ahorrás $50.000', `cajón: ahorro real (249.999 − 199.999): "${c.save}"`);
+    ok(c.save === E.drawer_save, `cajón (${E.drawer_label}): ahorro real "${c.save}" (esperado ${E.drawer_save})`);
     ok(c.ship === 'GRATIS', `cajón: envío "${c.ship}"`);
-    ok(c.total === 'Total $229.998', `cajón: total = producto + antifaz: "${c.total}"`);
-    ok(/5 a 10 días hábiles.*25 a 35 días hábiles/.test(c.small || ''), `cajón: plazo en letra chica: "${c.small}"`);
+    ok(c.total === E.drawer_total, `cajón (${E.drawer_label}): "${c.total}" (esperado ${E.drawer_total})`);
+    ok(new RegExp(E.cart_small).test(c.small || ''), `cajón: plazo en letra chica: "${c.small}"`);
     ok(c.pay === 4 && /Pago 100 % seguro/.test(c.secure || ''), `cajón: pago seguro + ${c.pay} medios de pago activos`);
     ok(/fallada, te la cambiamos/.test(c.guar || ''), `cajón: garantía = la de la política: "${c.guar}"`);
     ok(c.addons.length === 2 && c.addons.every((a) => !a.checked), `cajón: 2 add-ons ofrecidos SIN tildar ${JSON.stringify(c.addons)}`);
-    ok(!c.upsell, 'cajón: con el antifaz ya en el carrito no se vuelve a ofrecer');
+    ok(!!c.upsell === E.drawer_upsell, `cajón: tarjeta de accesorio ${c.upsell ? 'ofrecida' : 'no ofrecida'} (esperado: ${E.drawer_upsell ? 'sí' : 'no'})`);
     ok(!c.fake, 'cajón: sin "personas mirando", stock ni contadores falsos');
     // scrolleando la lista, el pie sigue fijo
     await page.evaluate(() => { const el = document.querySelector('cart-drawer-items'); el.scrollTop = el.scrollHeight; });
@@ -229,7 +270,7 @@ const ok = (cond, msg) => { log.push((cond ? 'OK  ' : 'FALLA ') + msg); };
     await page.waitForTimeout(1500);
     await shot(page, '14-carrito-cajon-celular-solo-producto.jpg');
     const c = await readCart(page, DRAWER);
-    ok(c.btnVisible && c.upsell && c.addons.length === 2, `cajón solo producto: botón a la vista, antifaz ofrecido, ${c.addons.length} add-ons sin tildar`);
+    ok(c.btnVisible && !!c.upsell === E.solo_upsell && c.addons.length === 2 && c.addons.every((a) => !a.checked), `cajón solo producto: botón a la vista, accesorio ${c.upsell ? 'ofrecido' : 'no ofrecido'} (esperado ${E.solo_upsell ? 'sí' : 'no'}), ${c.addons.length} add-ons sin tildar`);
     ok(calls.length === 0, `al abrir el cajón no se agrega nada solo (${calls.length} llamadas)`);
     await page.locator('cart-drawer [data-cop-cart-addon]').nth(1).check({ force: true });
     await page.waitForTimeout(800);
@@ -257,9 +298,9 @@ const ok = (cond, msg) => { log.push((cond ? 'OK  ' : 'FALLA ') + msg); };
     const c = await readCart(page, '#MainContent');
     ok(c.fixed.length === 1 && !c.fixed[0].qtyShown && c.fixed[0].label === 'Cant.: 1', `página: envío protegido sin selector de cantidad ${JSON.stringify(c.fixed)} (${c.qtyInputs} selectores en total, 2 visibles)`);
     ok(c.addons.length === 1 && !c.addons[0].checked, `página: solo se ofrece el add-on que falta (envío prioritario), sin tildar ${JSON.stringify(c.addons)}`);
-    ok(c.save === '🎉 Ahorrás $50.000' && c.total === 'Total $232.498', `página: "${c.save}" · "${c.total}" (199.999 + 29.999 + 2.500)`);
+    ok(c.save === E.page_save && c.total === E.page_total, `página: "${c.save}" · "${c.total}" (${E.page_total_note})`);
     const bar = await page.evaluate(() => { const b = document.querySelector('[data-cop-bar]'); if (!b) return null; const r = b.getBoundingClientRect(); return { text: b.innerText.replace(/\s+/g, ' ').trim(), visible: r.bottom <= window.innerHeight + 1 && r.top < window.innerHeight && getComputedStyle(b).display !== 'none' }; });
-    ok(!!bar && bar.visible && /Total \$232\.498 Finalizar compra 🔒/.test(bar.text), `página (celular): barra fija con total y botón: ${JSON.stringify(bar)}`);
+    ok(!!bar && bar.visible && new RegExp(esc(E.page_total) + ' Finalizar compra 🔒').test(bar.text), `página (celular): barra fija con total y botón: ${JSON.stringify(bar)}`);
     await page.evaluate(() => window.scrollTo(0, document.documentElement.scrollHeight));
     await page.waitForTimeout(800);
     await shot(page, '17-carrito-pagina-celular-abajo.jpg');
@@ -288,7 +329,7 @@ const ok = (cond, msg) => { log.push((cond ? 'OK  ' : 'FALLA ') + msg); };
     await page.waitForTimeout(800);
     await shot(page, '20-carrito-pagina-celular-lleva2.jpg');
     const c = await readCart(page, '#MainContent');
-    ok(c.save === '🎉 Ahorrás $160.000' && c.total === 'Total $339.998', `Llevá 2: "${c.save}" (2×50.000 de lista + 60.000 del 15 %) · "${c.total}"`);
+    ok(c.save === E.lleva2_save && c.total === E.lleva2_total, `Llevá 2 / pack: "${c.save}" (${E.lleva2_note}) · "${c.total}"`);
     await ctx.close();
   }
 

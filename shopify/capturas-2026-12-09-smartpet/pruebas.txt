@@ -1,0 +1,46 @@
+OK  inicio: 6 fotos de secciones cargadas (cop-hero-principal.jpg, cop-foto-juguete-roto.jpg, cop-foto-plato.jpg, cop-foto-pisandola.jpg, cop-foto-plato.jpg, cop-foto-bola.jpg); rotas/vacías: []
+OK  inicio: botones ["BUTTON:Agregar al carrito","BUTTON:Agregar al carrito"]
+OK  inicio: no aparece "Reservá"
+OK  sin precio tachado ni "Antes" (tienda nueva): precio $29.999, tachados visibles []
+OK  barra fija visible: "Pelota Plato SmartPet $29.999 📦 Preventa · 🚚 envío gratis Agregar al carrito"
+OK  2 casillas de add-on y ninguna tildada ([{"v":"5011","checked":false},{"v":"5021","checked":false}])
+OK  botón dice "Agregar al carrito"
+OK  barra fija dice "Agregar al carrito"
+OK  texto chico debajo del botón: "Preventa: entrega estimada [PLAZO]"
+OK  sin sección de reseñas visible (no hay reseñas reales)
+OK  no aparece "Reservá" en ningún lado
+OK  fotos de las secciones propias: 9 cargadas, rotas/vacías: []
+OK  no aparece ninguna fecha "aprox."
+OK  preventa: sin tildar las 2 casillas no se agrega nada (0 tildadas: bloqueado=true, aviso=true; 1 tildada: bloqueado=true)
+OK  preventa: con las 2 casillas tildadas se acepta (queda guardado y va a los atributos del pedido)
+OK  con 1 casilla tildada se agrega solo ese add-on: [{"id":5021,"quantity":1}]
+OK  timer del cajón visible: "⏳ Tu carrito se va a borrar en 4:21 A los 5 minutos se vacía de verdad y lo tenés que volver a armar."
+OK  cajón: botón de pago a la vista sin scrollear ("Finalizar compra 🔒")
+OK  cajón: el botón dice "Finalizar compra 🔒"
+OK  cajón (producto x2 (pack)): ahorro real "🎉 Ahorrás $9.999" (esperado 🎉 Ahorrás $9.999)
+OK  cajón: envío "GRATIS"
+OK  cajón (producto x2 (pack)): "Total $49.999" (esperado Total $49.999)
+OK  cajón: plazo en letra chica: "📦 Preventa: tiempo estimado de entrega [PLAZO]. Impuestos incluidos."
+OK  cajón: pago seguro + 4 medios de pago activos
+OK  cajón: garantía = la de la política: "🛡️ Si llega fallada, te la cambiamos · 🔁 10 días para arrepentirte"
+OK  cajón: 2 add-ons ofrecidos SIN tildar [{"v":"5011","checked":false},{"v":"5021","checked":false}]
+OK  cajón: tarjeta de accesorio no ofrecida (esperado: no)
+OK  cajón: sin "personas mirando", stock ni contadores falsos
+OK  cajón: con la lista scrolleada el botón de pago sigue a la vista
+OK  cajón solo producto: botón a la vista, accesorio no ofrecido (esperado no), 2 add-ons sin tildar
+OK  al abrir el cajón no se agrega nada solo (0 llamadas)
+OK  tildar "envío protegido" en el cajón agrega 1 solo: [{"id":5021,"quantity":1}]
+OK  cajón vacío: mensaje de vacío, sin timer ni resumen {"timer":false,"sum":false,"empty":true}
+OK  página: envío protegido sin selector de cantidad [{"qtyShown":false,"label":"Cant.: 1"}] (2 selectores en total, 2 visibles)
+OK  página: solo se ofrece el add-on que falta (envío prioritario), sin tildar [{"v":"5011","checked":false}]
+OK  página: "null" · "Total $32.499" (29.999 + 2.500)
+OK  página (celular): barra fija con total y botón: {"text":"Total $32.499 Finalizar compra 🔒","visible":true}
+OK  página (celular): con el botón real a la vista, la barra fija se esconde
+OK  página: tildar envío prioritario agrega 1: [{"id":5011,"quantity":1}]
+OK  compu: sin barra fija (solo celular)
+OK  Llevá 2 / pack: "🎉 Ahorrás $9.999" (pack x2 a $49.999: descuento fijo de $9.999) · "Total $49.999"
+OK  carrito vacío: mensaje de vacío, sin barra ni timer {"bar":false,"timer":false,"emptyMsg":true}
+OK  al pasar los 5 minutos se llama a /cart/clear.js
+OK  aviso después de vaciar: "⏰ Pasaron los 5 minutos y tu carrito se vació. Podés volver a agregarlo cuando quieras.
+✕"
+OK  sin carrito no queda ninguna cuenta guardada
