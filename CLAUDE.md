@@ -13,6 +13,7 @@ y la regla nueva se anota acá.
 ## Empezá acá (en este orden)
 0. `REGLAS-GENERALES.md`: las reglas cortas del negocio que dio el usuario (manda junto con este archivo).
 1. `HANDOFF.md`: qué se hizo en la última sesión y qué hacer primero.
+1b. `PLAN-DICIEMBRE-2026.md`: plan del mes que pidió el usuario (créditos por producto, reglas de 48 h, guiones). Cumplirlo.
 2. `PLAYBOOK.md`: cómo trabajamos y por qué (las reglas con su explicación).
 3. `products/<slug>/README.md` del producto: estado, assets aprobados con IDs, física del producto, competidores.
    **Leelo antes de generar nada.** Plantilla: `templates/PRODUCTO-README.md`.

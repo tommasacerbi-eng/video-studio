@@ -67,3 +67,9 @@ Final: media a28ea146-bbd4-4137-98c8-838d793d3e50 (~80 cr). Detalle: `projects/c
 - **Transferencias sandbox → repo:**
   - El repo baja desde d2ol7oe51mr4n9.cloudfront.net (ese host está habilitado en el entorno).
   - Los PUT a upload.higgsfield.ai se hacen desde el sandbox, porque desde acá están bloqueados.
+
+## 9/12/2026 — v04-v06 perros + plan del mes
+- Perros golden/dogo/caniche (76 cr) terminados con textos y CTA SALTA. Saldo 513.
+- Datos del usuario: carpa "Que no lo vea una mamá de playa…" 61 mil en FB; perros máx. 1.412 (IG, "El problema…").
+- Plan del mes en `PLAN-DICIEMBRE-2026.md`. Regla general nueva: cuando un video pega, primero repost tal cual en las otras redes y remix gratis
+  (texto/primer cuadro/música) antes de gastar créditos; con poco presupuesto, `video_edit` Flash sobre el ganador (~25 cr/10 s).

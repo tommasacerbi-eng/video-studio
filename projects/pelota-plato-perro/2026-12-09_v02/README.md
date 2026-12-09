@@ -27,3 +27,10 @@ Cuando el usuario pregunte "¿salieron?":
 - QA (que sea el mismo perro, las patas, la pelota hace bola → plato, sin textos ni manchas), al lado del competidor;
 - edición gratis: 1080, textos, una versión sin audio y otra de vista previa;
 - entregar y guardar.
+
+## Resultado (9/12, entregado)
+- `pelota_v04_golden_*` (9,4 s), `pelota_v05_dogo_*` (9,7 s), `pelota_v06_caniche_*` (7,7 s): 1080×1920, 30 fps, sin_audio + preview
+  (audio del competidor), 4,6-8 MB. Zip media `8ccbe9e3-4fa4-4e13-9772-b64ee4e7bc50`. Hoja: `chk_v04.jpg`.
+- QA: mismo perro en todo el clip, pelota bola→plato→bola, sin textos ni manchas a la vista. En el dogo la pelota roja quedó azul (como la nuestra).
+- Fallas/cambios: 🤮 y 🤯 no están en el paquete de emojis → 😩 y 😱. Dogo con texto "Juguetes de cartón / con un dogo… 😩" →
+  "Vs…" (abajo, cae sobre la mano) → "La pelota que se / hace plato 😍" → CTA. Total gastado 76 cr de 90.

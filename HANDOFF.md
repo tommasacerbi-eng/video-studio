@@ -2,7 +2,14 @@
 
 Actualizalo al cerrar cada sesión (Claude lo lee primero en la próxima, desde otra PC también).
 
-## Última sesión (8/12/2026)
+## Última sesión (9/12/2026)
+- **PLAN DEL MES: `PLAN-DICIEMBRE-2026.md` (cumplirlo).** 513 cr: carpa 300, perros 150, reserva 63; reglas de 48 h;
+  preventa/Shopify por anotados "CARPA"; US$ 200 = 4-6 carpas.
+- Videos de perros v04 golden, v05 dogo, v06 caniche terminados y entregados (`projects/pelota-plato-perro/2026-12-09_v02/`).
+- La carpa se viralizó en FB (61 mil, "Que no lo vea una mamá de playa…"); perros flojos (máx. 1.412).
+- Qué hacer primero: preguntar las vistas a 48 h y seguir el calendario del plan (C0/C1 + P1/P2 el 10-11/12).
+
+## Sesión anterior (8/12/2026)
 - Qué se hizo: 3 reels de la carpa del portón (nena, nene, CambiaFácil) publicados; tienda con preventa + 2 casillas + contacto
   por mail; mensaje para Xinqiu; costos. A la noche el usuario **cambió de producto** a la pelota-plato para perros
   (`products/pelota-plato-perro/`): investigación de nicho y proveedores hechas (sin créditos).
