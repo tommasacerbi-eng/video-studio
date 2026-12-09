@@ -107,3 +107,15 @@ Sin búsqueda fonética; no reemplaza a un agente de marcas. Decisión del nombr
   - #2 y #6: el centro amarillo se ve cuando está hecha bola; falta confirmarlo con la muestra.
   - #9: es una caja de cartón con papel de regalo, no una caja envuelta.
   - Ninguna se rehízo.
+
+## Ideas nuevas del usuario (9/12/2026, para usar más adelante, sin generar todavía)
+Sus palabras: "usar este tipo de pelota con cualquier tipo de perro en la playa… que se vea gente de fondo, pero no en gran
+calidad… un poco de gente caminando, pero hasta ahí… el perro jugando con la pelota ahí en la arena… de fondo esté el mar.
+Otra es en un parque… un poquito de gente… Y otras en una plaza… 2 perros jugando alrededor de esta pelota".
+| # | Lugar | Qué se ve | Notas para el prompt |
+|---|---|---|---|
+| I1 | Playa | Un perro (cualquier raza) juega con la pelota en la arena; el mar de fondo | Poca gente caminando atrás, chica y desenfocada; candid, nadie mira a cámara |
+| I2 | Parque | Un perro juega con la pelota en el pasto | Poca gente de fondo, desenfocada |
+| I3 | Plaza | Un perro juega con la pelota en una plaza argentina | Poca gente de fondo, desenfocada |
+| I4 | (cualquiera de los 3) | **Dos perros** jugando alrededor de la pelota | Ojo física: la pelota es una sola; ver quién la pisa/patea |
+- Gente de fondo con movimiento natural (nunca quieta). Línea de física de la pelota y CTA "SALTA" como siempre; Topaz a 1080p tras su OK.

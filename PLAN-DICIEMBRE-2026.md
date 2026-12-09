@@ -4,6 +4,10 @@ Pedido del usuario (9/12): plan para cumplir desde ahora con las dos cuentas, cu
 Shopify para la carpa, cuántas carpas se pueden traer con US$ 200 como máximo, y los guiones. Solo estos 2 productos (no hay
 créditos para un nicho nuevo). **Claude lo cumple en cada sesión. Si el usuario dice otra cosa en el chat, manda el chat.**
 
+> **Cambio del usuario (9/12, noche):** la carpa se da de baja por ahora ("es muy caro traerlas y es muy caro venderlas").
+> Se siguen los perros con ideas nuevas: playa, parque, plaza y 2 perros (detalle en `products/pelota-plato-perro/README.md`).
+> Los créditos de la carpa se reasignan cuando el usuario confirme cómo.
+
 ## 1. Créditos de Higgsfield (saldo 9/12 a la noche: 513 cr, plan Plus)
 | Para qué | Créditos | Qué alcanza |
 |---|---|---|
