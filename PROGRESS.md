@@ -46,3 +46,15 @@ Final: media a28ea146-bbd4-4137-98c8-838d793d3e50 (~80 cr). Detalle: `projects/c
 - Recorte a 10 s + Seedance 2.5 **Flash** video_edit 480p "remove all text" = 25 cr (vs 44 cr con Seedance 2.5 normal y 91 con
   Genjutsu). Salió limpio. **Regla nueva:** para borrar textos de un video, probar primero Flash y recortar antes (se cobra por segundo).
 - El paquete apple-color-emoji@1.0.1 no tiene 🛸.
+
+### 9/12/2026: pack para otro Claude, 3 reels de la pelota-plato (golden, dogo, caniche)
+- `projects/pelota-plato-perro/pack-3-videos-2026-12-09/`: LEEME-PRIMERO, competidores y un PLAN.md por video, con refs numeradas. El zip no va a git.
+- Base de cada video:
+  - golden: el ganador @brinko_es (65k likes);
+  - dogo: Problema → VS → Solución de @auraw_arm;
+  - caniche: @tranquican.
+- Vía recomendada: cambiar solo el perro con Seedance video_edit Flash sobre los videos ya limpios. Estimado ~125-150 cr en total, a verificar con `estimate_*`.
+- 0 créditos gastados.
+- @pettrove ya no vende la pelota (ahora vende arneses). En TikTok, @pawsmore.co y @fami.dog no se pudieron listar con yt-dlp.
+- Se habilitó el host de archivos de Higgsfield (d2ol7oe51mr4n9.cloudfront.net) en el entorno, para bajar al repo lo que se hace en el sandbox.
+- Quedan pendientes las fotos ilustrativas de la tienda (plan aprobado, ~18 cr). Las refs del producto están en el pack, en `referencias-producto/`.
