@@ -81,3 +81,10 @@ Vista previa: `shopify/tools/preview/configs/tienda-smartpet.json`; capturas y p
 - [ ] Botón de arrepentimiento (página `/pages/arrepentimiento` con formulario) y políticas en español.
 - [ ] Datos del vendedor + Data Fiscal.
 - [ ] INPI: chequear/registrar la marca SmartPet.
+
+## Marca SmartPet — búsqueda INPI (9/12/2026): riesgo ALTO
+Buscador público INPI ("contiene"): SMARTPET exacta 0, pero **SMARTPETS** en trámite (ago-2026) cl. 35/5/31 (actas 4766998,
+4767000, 4767176); **SMART PET** cl. 31 concedida (Nacami S.A., acta 4210789, hasta 2033); **SMART PET CANCAT cl. 28** concedida
+(acta 3946115, hasta 2032); RUDOLPH SMART PET cl. 35 (acta 4779661); **SMART-DOG cl. 28** (Ditoys, acta 3751540). Control
+"SMART" = 2712. Alternativas con 0 resultados: **LADRIPLAY** (0 total), PELUDOX (0 exacta, hay "PELUD…": riesgo medio-bajo).
+Sin búsqueda fonética; no reemplaza a un agente de marcas. Decisión del nombre: pendiente del usuario.
