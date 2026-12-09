@@ -80,7 +80,7 @@ y después), CTA "CARPA" ≥ 2 s.
 
 | # | Cr | Gancho (texto en pantalla) | Qué se ve |
 |---|---|---|---|
-| C0 | 0 | (el mismo) | Repost del ganador tal cual en IG y TikTok |
+| C0 | 0 | (el mismo) | Repost del ganador tal cual **solo en TikTok** (en IG ya está: se compartió de IG a FB, y cada red cuenta sus vistas por separado) |
 | C1 | 0 | "Las mamás de playa van a entender 😂🏖️" | Remix del ganador: texto nuevo y otra música |
 | C2 | 0 | "POV: no los cambiás más en el asiento de atrás 😩🚗" | El ganador arrancando en el baúl abriéndose (primer cuadro más fuerte) |
 | C3 | ~25 | "Que no lo vea una mamá futbolera… ⚽😏" | `video_edit` del ganador: estacionamiento de una cancha y chicos con camiseta lisa, sin escudos |
