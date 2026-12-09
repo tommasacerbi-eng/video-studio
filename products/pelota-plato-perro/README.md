@@ -37,3 +37,16 @@
 
 ## Reglas propias del producto
 - Probar la muestra (pisar, morder, tirar 20 veces) antes de prometer nada de durabilidad. No decir "irrompible".
+
+## Plan de créditos hasta fin de mes (9/12/2026: saldo 607 cr)
+- Ritmo: 1-2 reels por día. Tope promedio ~22 cr/día. Reserva fija 60 cr (arreglos/imprevistos).
+- **Gratis:** re-usar los 3 videos ya limpios con textos/ganchos nuevos (solo edición en el sandbox).
+- **Barato (~25 cr):** copiar un reel de competidor borrando textos con Flash (recortar a ≤10 s antes).
+- **Caro (~50-70 cr):** reel desde cero (solo 1-2 en el mes, cuando haya un ganador claro).
+| Semana | Qué | Cr |
+|---|---|---|
+| 9-15/12 | 3 limpios con 2-3 ganchos nuevos c/u (gratis) + 4 copias nuevas | ~100 |
+| 16-24/12 (pico Navidad) | 6 copias + variantes gratis del que mejor ande | ~150 |
+| 25-31/12 (Reyes) | 1 reel desde cero del concepto ganador + 3 copias | ~140 |
+| Reserva | | 60 |
+| Libre para duplicar el ganador | | ~150 |
