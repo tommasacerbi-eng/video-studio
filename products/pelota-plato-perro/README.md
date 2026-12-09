@@ -18,6 +18,7 @@
 ## Proveedores y costo (detalle: `proveedores-2026-12-08.md`)
 - Royaumann (mejor en general, LED, US$ 0,83-1,37, MOQ 10); Bothwinner (muestras, MOQ 2 a US$ 3,02); Hefei We-Do (volumen, ~US$ 1).
   Años y Verified NO se vieron en Alibaba.
+- **Mensaje listo** (`mensaje-proveedores-2026-12-09.md`): falta que el usuario lo mande a Bothwinner y Royaumann.
 - Costo puesto courier aéreo: ~US$ 3-9/u (ARS ~5.000-15.000, dólar ~$1.600 sin verificar). Manda el flete, no el producto.
 - Lo que queda por unidad (100 u, con MP y envío al cliente $6-10k): a $24.999 ~$7.500 (medio); a $29.999 ~$12.000 (medio).
 
