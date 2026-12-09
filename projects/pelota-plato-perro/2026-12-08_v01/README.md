@@ -29,3 +29,9 @@
 - Fallas: 480p escalado (algo blando); en v03 el "VS" tapa la cara del cachorro (igual que el original); en v03 la pelota del
   final es ROJA y la de la bolsa AZUL (así es el video del competidor); 🤩 no está en el paquete → 😍.
 - Total del día en la pelota: 25 + 59 = 84 cr.
+
+## Hashtags (9/12)
+- Base (todos): #perros #perrosdeargentina #mascotas #perrosgraciosos #regalosnavidad #navidad2026 #juguetesparaperros #perrhijos #argentina
+- v01 caramelo: + #perrocaramelo #caramelo
+- v02 caniche: + #caniche #caniches #caniche toy→ usar #canichetoy
+- v03 ovejero: + #ovejeroaleman #pastoraleman #cachorro
