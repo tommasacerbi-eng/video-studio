@@ -114,3 +114,12 @@ Handles @cambiafacil en IG/TikTok: sin verificar (IG pide login).
 - **En contra:** precio ~$120k; solo autos con portón; en preventa llega mitad/fines de enero; sin muestra (ventosa con viento).
 - **Hipótesis/recomendación:** probar sin plata (reels + lista de espera/preventa 1-2 semanas); si nada >50k ni anotados, cortar.
 - Fuentes: https://www.walmart.com/ip/19257521611 · https://foliumbiosciences.com/best-car-camping-privacy-tents-for-tailgates/
+
+## Idea del usuario (9/12/2026): deportes de los chicos
+Sus palabras: "utilizarlo para… partidos de fútbol… partidos de rugby o cosas así… para familias que vayan a ver a sus hijitos
+a hacer algún deporte".
+- Lo respalda lo observado: @myalkova "NO dejes que una mamá futbolera vea esto…" 263k; @theportablechangingroom usa canchas de fútbol.
+- A favor: **alarga la temporada** (fútbol infantil, rugby, hockey se juegan todo el año; la playa termina en marzo).
+- Ganchos de tribu: "Que no lo vea una mamá futbolera… ⚽😏", "…una mamá de rugby… 🏉", "…una mamá de hockey… 🏑".
+- Escena: estacionamiento del club, después del partido; el chico embarrado o transpirado se cambia adentro y sale limpio.
+- Reglas: camisetas lisas sin escudos ni marcas; nunca un chico desvistiéndose (solo antes/después); hace falta auto con portón.
