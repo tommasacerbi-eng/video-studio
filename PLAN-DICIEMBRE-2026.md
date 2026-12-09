@@ -7,16 +7,19 @@ créditos para un nicho nuevo). **Claude lo cumple en cada sesión. Si el usuari
 ## 1. Créditos de Higgsfield (saldo 9/12 a la noche: 513 cr, plan Plus)
 | Para qué | Créditos | Qué alcanza |
 |---|---|---|
-| **Carpa** (cuenta novex.ar) | **300** | ~10 videos nuevos (~25-30 cr c/u) + remixes gratis |
-| **Perros** (SmartPet) | **150** | 6 videos nuevos (~25 cr c/u) + los 3 ya hechos |
-| **Reserva** (errores, rehacer, duplicar un ganador) | **63** | 2 videos más o arreglos |
+| **Carpa** (cuenta novex.ar) | **270** | ~8 videos nuevos (~33 cr c/u con Topaz) + remixes gratis |
+| **Perros** (SmartPet) | **170** | 5 videos nuevos (~33 cr c/u con Topaz) + los 3 ya hechos |
+| **Reserva** (errores, rehacer, duplicar un ganador) | **73** | 2 videos más o arreglos |
 | **Total** | **513** | Llegar al 31/12 con ~0-60 cr |
 
 - **Por semana:**
-  - 10-16/12: carpa 120 y perros 75;
-  - 17-23/12: carpa 120 y perros 75;
-  - 24-31/12: carpa 60, solo para duplicar lo que funcione; perros 0, salvo que alguno explote.
-- **Receta barata (es la que manda):** `video_edit` Flash 480p sobre un video que ya funcionó (~2,5 cr/s, o sea ~25 cr por 10 s).
+  - 10-16/12: carpa 100 y perros 100;
+  - 17-23/12: carpa 100 y perros 70;
+  - 24-31/12: carpa 70, solo para duplicar lo que funcione; perros 0, salvo que alguno explote.
+- **Receta (es la que manda):** `video_edit` Flash 480p sobre un video que ya funcionó (~2,5 cr/s, o sea ~25 cr por 10 s) y,
+  **una vez que el usuario aprueba el video, Topaz a 1080p (~8 cr por 10 s; cotizarlo antes)** → ~33 cr por video.
+  Decisión del usuario (9/12): "la proxima manda los videos a que se hagan con mejor calidad" → OK a Topaz en todos los nuevos.
+  Cotizado 9/12 (10 s): 480p 25 cr · 720p Flash 59 cr · 1080p Seedance 2.5 195 cr (descartados por caros).
   Los textos, cortes, 1080 y música los hace Claude gratis en el sandbox. Nada de Topaz ni 720p sin su OK.
 - **Remix gratis primero:** antes de gastar, probar texto nuevo, otro primer cuadro u otra música sobre un video que ya existe.
 - Si un video va a costar más de 30 cr, avisar antes. Si la semana se pasa de lo asignado, se frena y se le pregunta.
@@ -83,14 +86,14 @@ y después), CTA "CARPA" ≥ 2 s.
 | C0 | 0 | (el mismo) | Repost del ganador tal cual **solo en TikTok** (en IG ya está: se compartió de IG a FB, y cada red cuenta sus vistas por separado) |
 | C1 | 0 | "Las mamás de playa van a entender 😂🏖️" | Remix del ganador: texto nuevo y otra música |
 | C2 | 0 | "POV: no los cambiás más en el asiento de atrás 😩🚗" | El ganador arrancando en el baúl abriéndose (primer cuadro más fuerte) |
-| C3 | ~25 | "Que no lo vea una mamá futbolera… ⚽😏" | `video_edit` del ganador: estacionamiento de una cancha y chicos con camiseta lisa, sin escudos |
-| C4 | ~25 | "Que no lo vea una mamá de pileta… 🏊‍♀️😏" | Lo mismo en un club con pileta |
-| C5 | ~25 | "La idea 😩 vs la solución 😍" | Problema: el toallón se le cae a la nena con el viento (sin mostrar nada). Corte: la carpa del portón |
-| C6 | ~30 | "¿Y con el viento de la costa? 🌬️😏" | Primer plano de la ventosa y las estacas, y la carpa quieta con viento (objeción de comentarios) |
-| C7 | ~30 | "Se arma en 1 segundo y se dobla así 🤯" | Demo de abrir y doblar (objeción #1: "no se dobla más") |
-| C8 | ~25 | "Lo que le pido a los Reyes 👑🎁" | Mamá mira la carpa colgada del portón (para la semana 24-31) |
-| C9 | ~25 | "Papás de playa, tienen que ver esto 👀🏖️" | Versión con papá (formato de @myalkova) |
-| C10-C11 | ~50 | — | Reservados para duplicar el que mejor ande |
+| C3 | ~33 | "Que no lo vea una mamá futbolera… ⚽😏" | `video_edit` del ganador: estacionamiento de una cancha y chicos con camiseta lisa, sin escudos |
+| C4 | ~33 | "Que no lo vea una mamá de pileta… 🏊‍♀️😏" | Lo mismo en un club con pileta |
+| C5 | ~33 | "La idea 😩 vs la solución 😍" | Problema: el toallón se le cae a la nena con el viento (sin mostrar nada). Corte: la carpa del portón |
+| C6 | ~33 | "¿Y con el viento de la costa? 🌬️😏" | Primer plano de la ventosa y las estacas, y la carpa quieta con viento (objeción de comentarios) |
+| C7 | ~33 | "Se arma en 1 segundo y se dobla así 🤯" | Demo de abrir y doblar (objeción #1: "no se dobla más") |
+| C8 | ~33 | "Lo que le pido a los Reyes 👑🎁" | Mamá mira la carpa colgada del portón (para la semana 24-31) |
+| C9 | ~33 | "Papás de playa, tienen que ver esto 👀🏖️" | Versión con papá (formato de @myalkova) |
+| C10 | ~33 | — | Reservado para duplicar el que mejor ande |
 CTA: 'Comentá "CARPA" y te aviso cuando llegue 👇'.
 
 ## 6. Guiones: perros, pelota-plato (SmartPet)
@@ -103,12 +106,12 @@ CTA: 'Comentá "SALTA" y te paso el link 👇'. Nunca "irrompible".
 | P2 | 0 | "Todo dueño de un golden necesita esto 🐶✨" | **v04 golden (listo)** |
 | P3 | 0 | "POV: tu caniche descubrió que la pelota se hace plato 😱" | **v06 caniche (listo)** |
 | P4 | 0 | "Lo que le regalaron vs lo que quería 🎄🐶" | Remix del "El problema…" (1.412) con texto navideño; repost en TikTok |
-| P5 | ~25 | "Le duró 1 minuto 😭 vs esto 😍" | `video_edit` de auraw: labrador negro, peluche roto → pelota |
-| P6 | ~25 | "Todo dueño de un border collie necesita esto 🐶✨" | `video_edit` de brinko: border collie |
-| P7 | ~25 | "Todo dueño de un perro adoptado necesita esto 🐾❤️" | Mestizo/callejero argentino (tribu fuerte en AR) |
-| P8 | ~25 | "Ahora juega de noche y no pierde la pelota 🌙✨" | Patio de noche con las luces (beagle o salchicha) |
-| P9 | ~25 | "El regalo de Navidad que más usa 🎄🐶" | Antes del 24/12 |
-| P10 | ~25 | — | Duplicar el que mejor ande |
+| P5 | ~33 | "Le duró 1 minuto 😭 vs esto 😍" | `video_edit` de auraw: labrador negro, peluche roto → pelota |
+| P6 | ~33 | "Todo dueño de un border collie necesita esto 🐶✨" | `video_edit` de brinko: border collie |
+| P7 | ~33 | "Todo dueño de un perro adoptado necesita esto 🐾❤️" | Mestizo/callejero argentino (tribu fuerte en AR) |
+| P8 | ~33 | "Ahora juega de noche y no pierde la pelota 🌙✨" | Patio de noche con las luces (beagle o salchicha) |
+| P9 | ~33 | "El regalo de Navidad que más usa 🎄🐶" | Antes del 24/12 |
+| ~~P10~~ | — | — | Sacado para pagar Topaz (si hace falta duplicar, sale de la reserva) |
 
 ## 7. Calendario (orientativo, se ajusta con las vistas)
 | Días | Carpa | Perros |
