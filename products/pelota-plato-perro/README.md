@@ -119,3 +119,10 @@ Otra es en un parque… un poquito de gente… Y otras en una plaza… 2 perros 
 | I3 | Plaza | Un perro juega con la pelota en una plaza argentina | Poca gente de fondo, desenfocada |
 | I4 | (cualquiera de los 3) | **Dos perros** jugando alrededor de la pelota | Ojo física: la pelota es una sola; ver quién la pisa/patea |
 - Gente de fondo con movimiento natural (nunca quieta). Línea de física de la pelota y CTA "SALTA" como siempre; Topaz a 1080p tras su OK.
+
+## Competencia principal (elegida por el usuario, 9/12/2026)
+- IG @walkpal.us — https://www.instagram.com/walkpal.us
+- IG @dogbball — https://www.instagram.com/dogbball
+- Sus palabras: "toma ideas de estas dos cuentas, que serían mi principal competencia. Pero no gastes muchos créditos hoy."
+- 9/12: no se pudieron ver los perfiles (IG pide login; yt-dlp de perfil roto; TikTok @dogbball sin videos, @walkpal.us no se encontró).
+  Los links de reels sueltos sí bajan con yt-dlp → pedirle al usuario 3-5 links de sus reels con más vistas o capturas de la grilla.
