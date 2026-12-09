@@ -13,11 +13,11 @@
       { "title": "Azul", "price": 2999900 }
     ],
     "gallery": [
-      { "src": "falta:foto real de la pelota como bola|4/5", "alt": "Pelota Plato SmartPet como pelota" },
-      { "src": "falta:foto real de la pelota como plato|4/5", "alt": "Pelota Plato SmartPet aplastada como plato" },
-      { "src": "falta:foto real de la pelota con luces de noche|4/5", "alt": "Pelota Plato SmartPet con las luces LED de noche" },
-      { "src": "falta:foto o video real de un perro jugando con la pelota|4/5", "alt": "Perro jugando con la pelota" },
-      { "src": "falta:foto real de la medida en la mano|4/5", "alt": "La pelota en la mano para ver el tamaño" }
+      { "src": "repo:shopify/tienda-smartpet/assets/cop-foto-bola.jpg", "alt": "Pelota Plato SmartPet como pelota" },
+      { "src": "repo:shopify/tienda-smartpet/assets/cop-foto-plato.jpg", "alt": "Pelota Plato SmartPet aplastada como plato" },
+      { "src": "repo:shopify/tienda-smartpet/assets/cop-foto-luces-noche.jpg", "alt": "Pelota Plato SmartPet con las luces LED de noche" },
+      { "src": "repo:shopify/tienda-smartpet/assets/cop-foto-perro-jugando.jpg", "alt": "Perro jugando con la pelota" },
+      { "src": "repo:shopify/tienda-smartpet/assets/cop-foto-medida-mano.jpg", "alt": "La pelota en la mano para ver el tamaño" }
     ]
   },
   "overrides": {},
@@ -68,5 +68,5 @@
     "lleva2_total": "Total $49.999",
     "lleva2_note": "pack x2 a $49.999: descuento fijo de $9.999"
   },
-  "_nota": "Sin fotos reales todavía: las secciones usan los cuadros grises FALTA de assets/cop-foto-*.jpg. Sin precio de comparación (tienda nueva: no hay 'antes'). Pack x2 a $49.999 = descuento automático real de $9.999 que hay que crear en Shopify."
+  "_nota": "Fotos ILUSTRATIVAS hechas con IA (Nano Banana 2.1, 9/12/2026), cada una con el cartel 'Imagen ilustrativa' (pedido del usuario). Reemplazar por fotos reales cuando llegue la muestra. Sin precio de comparación (tienda nueva: no hay 'antes'). Pack x2 a $49.999 = descuento automático real de $9.999 que hay que crear en Shopify."
 }

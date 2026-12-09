@@ -58,3 +58,12 @@ Final: media a28ea146-bbd4-4137-98c8-838d793d3e50 (~80 cr). Detalle: `projects/c
 - @pettrove ya no vende la pelota (ahora vende arneses). En TikTok, @pawsmore.co y @fami.dog no se pudieron listar con yt-dlp.
 - Se habilitó el host de archivos de Higgsfield (d2ol7oe51mr4n9.cloudfront.net) en el entorno, para bajar al repo lo que se hace en el sandbox.
 - Quedan pendientes las fotos ilustrativas de la tienda (plan aprobado, ~18 cr). Las refs del producto están en el pack, en `referencias-producto/`.
+
+### 9/12/2026: fotos ilustrativas de la tienda SmartPet (18 cr)
+- 9 fotos con Nano Banana 2.1, todas en la primera vuelta, sin rehacer ninguna.
+- Cada foto lleva el cartel "Imagen ilustrativa" puesto con PIL.
+- Ya están en `shopify/tienda-smartpet/assets/` y en la vista previa (45/45 OK). `tema-smartpet.zip` rehecho. Los IDs están en el README del producto.
+- **Regla nueva (usuario):** sin fotos reales, una tienda puede usar fotos IA solo si cada una lleva el cartel "Imagen ilustrativa".
+- **Transferencias sandbox → repo:**
+  - El repo baja desde d2ol7oe51mr4n9.cloudfront.net (ese host está habilitado en el entorno).
+  - Los PUT a upload.higgsfield.ai se hacen desde el sandbox, porque desde acá están bloqueados.

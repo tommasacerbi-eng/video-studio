@@ -88,3 +88,22 @@ Buscador público INPI ("contiene"): SMARTPET exacta 0, pero **SMARTPETS** en tr
 (acta 3946115, hasta 2032); RUDOLPH SMART PET cl. 35 (acta 4779661); **SMART-DOG cl. 28** (Ditoys, acta 3751540). Control
 "SMART" = 2712. Alternativas con 0 resultados: **LADRIPLAY** (0 total), PELUDOX (0 exacta, hay "PELUD…": riesgo medio-bajo).
 Sin búsqueda fonética; no reemplaza a un agente de marcas. Decisión del nombre: pendiente del usuario.
+
+## Fotos ilustrativas de la tienda (9/12/2026), 18 cr
+- **Regla del usuario (9/12):** "ponele imagenes hechas por vos pero con un cartel que diga imagenes ilustrativas". Mientras no haya fotos
+  reales, la tienda puede usar fotos hechas con IA, pero **cada una lleva el cartel "Imagen ilustrativa"**, puesto con código (PIL), abajo a la derecha.
+  Cuando llegue la muestra, se reemplazan por fotos reales.
+- Refs del producto en Higgsfield: bola `0ed26e6d-0a19-4f12-9120-e495d8d2ace8` · plato `5a918ebc-09c3-4492-8526-7d19047bf492`
+  (recortes de cuadros de @tranquican). Nano Banana 2.1, high, 2k, 4:5, count 1.
+- Jobs (archivo en `shopify/tienda-smartpet/assets/`):
+  1 hero `9ae1d87e-96e6-4aa3-a992-677fedcd95f0` (cop-hero-principal) · 2 bola `67fe15d7-fb74-4bd8-90ab-cac955988c02` ·
+  3 plato `678acccc-ff49-4277-ae88-e59df69c9be6` · 4 luces de noche `a9a950ed-d335-48a2-afd0-7e2a16381b85` ·
+  5 perro jugando `c8b33c07-e9f2-4706-83b6-5ed85634a6ef` · 6 medida en la mano `ecfd5795-d883-4483-844b-1ab72faea689` ·
+  7 pisándola `a393b19b-77bb-477b-bf4e-9474f4419af4` · 8 juguete roto `f784cadb-de38-4386-bdbf-3237a47ac81a` ·
+  9 regalo `8e8cf274-f18e-49c4-9d7c-bdc3e2abe80f`.
+- Fallas anotadas:
+  - #5: la pelota en el aire queda a mitad de camino entre bola y plato.
+  - #6: el tamaño (~16 cm) no está confirmado.
+  - #2 y #6: el centro amarillo se ve cuando está hecha bola; falta confirmarlo con la muestra.
+  - #9: es una caja de cartón con papel de regalo, no una caja envuelta.
+  - Ninguna se rehízo.
