@@ -72,7 +72,7 @@ Datos (estimados, a confirmar con el proveedor y el courier):
 - **Tiempo:** courier 1-2 semanas + 6-10 días hábiles (~3-4 semanas). Si se paga antes del 20/12, llega a mediados de enero, en temporada.
 
 ## 5. Guiones: carpa del portón (novex.ar)
-Base: **el ganador de 61 mil** ("Que no lo vea una mamá de playa… 😏🏖️"; media 354d66ba o adeb70fd, a confirmar con el usuario).
+Base: **el ganador de 61 mil** ("Que no lo vea una mamá de playa… 😏🏖️"; **media 354d66ba, el del nene** — confirmado por el usuario 9/12).
 Los videos del **tubo** (ej. "Llegás a la costa…") son de otro producto: no se usan.
 
 Para todos los videos: ~10 s, texto blanco con borde arriba, nadie mira a cámara, nunca un chico desvistiéndose (solo antes
