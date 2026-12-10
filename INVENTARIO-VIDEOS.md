@@ -5,16 +5,17 @@ También: pegar un gancho nuevo barato (~8-10 cr) delante de un clip ya hecho.
 Los clips "limpios" no tienen texto y se pueden volver a editar.
 
 ## Pelota-plato (perros), producto principal
+**Formato ganador (10/12):** cachorro + juguete de cartón vs la pelota, adentro de la casa con arbolito (P3 y P5). Lo demás no pasa de ~400.
 | # | Video | Clip limpio (job) | Final editado | Estado |
 |---|---|---|---|---|
 | P1 | Golden/caramelo en el patio (copia de @brinko_es) | `2ef84068-c60d-410e-bdf8-8469273b8591` | v01 media `fe8b04c9-…` | listo |
 | P2 | Caniche rojo (copia de @tranquican) | `6a214edb-3032-4acb-b163-0589000e86f3` | v02 | listo |
-| P3 | Cachorro con cartón vs pelota (copia de @auraw_arm) | `db8cacc8-0217-4382-8089-8dfbefa75221` | v03 | listo |
+| P3 | Cachorro de ovejero con cartón vs pelota (copia de @auraw_arm) (**1.426 en IG, GANADOR**: "El problema… 😭💔") | `db8cacc8-0217-4382-8089-8dfbefa75221` | v03 | listo |
 | P4 | Golden grande, de noche | `1635fb74-b18c-44b7-ad3a-ff5d72041423` | v04, zip `8ccbe9e3-…` | listo |
-| P5 | Cachorro de dogo argentino (**~1000 en FB, de los que más anduvieron**) | `460fbbe2-75cc-4fc7-b8e8-1666c540628e` | v05, mismo zip; **1080p media `65ef8e5f-…`** | listo, 1080p |
+| P5 | Cachorro de dogo argentino (**2.651 en FB, GANADOR**: cartón vs pelota, adentro) | `460fbbe2-75cc-4fc7-b8e8-1666c540628e` | v05, mismo zip; **1080p media `65ef8e5f-…`** | listo, 1080p |
 | P6 | Caniche blanco | `7ee11d1f-f10d-4b70-92d9-a6e8ba8abbf1` | v06, mismo zip | listo |
 | P7 | Golden en la playa al atardecer | `6f7fbb4b-52c0-4d03-a65f-c66d5f963068` | v07 media `8204a40e-…` | listo, 1080p |
-| P8 | Ovejero que atrapa el plato en el parque (**~1500 en IG, de los que más anduvieron**) | `b32f534d-e7fe-4741-b59e-54185678ed42` | v08 media `b1b441eb-…` | listo, 1080p |
+| P8 | Ovejero que atrapa el plato en el parque | `b32f534d-e7fe-4741-b59e-54185678ed42` | v08 media `b1b441eb-…` | listo, 1080p |
 | P9 | Mujer sorprendida con la caja en el súper (gancho de Navidad) | `87854be6-0147-4bef-8da1-246ddefdbe2b` | v09 Navidad (golden) media `ae2e9241-…`; v10 Navidad (ovejero) media `486756bd-…` | listo, 1080p |
 
 Fallas que ya están anotadas:

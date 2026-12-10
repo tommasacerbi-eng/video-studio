@@ -85,3 +85,8 @@ Final: media a28ea146-bbd4-4137-98c8-838d793d3e50 (~80 cr). Detalle: `projects/c
   - **Seedance Flash con referencias:** pasar `mode: "omni_reference"` explícito. Generando solo desde el quote daba error 422 "t2v".
   - **Interfaz de cámara inventada:** Nano Banana puede agregar "REC" y esquinas de cámara. Revisarlo siempre y sacarlo en una pasada de limpieza.
   - **Si la persona mira a cámara al final del clip:** cortar antes, en la edición (gratis).
+
+
+### 10/12: números de los perros
+- Regla nueva (general): cuando un formato anda, duplicarlo cambiando una sola cosa (el perro / la persona) antes de probar formatos nuevos.
+- Pelota: ganó "cachorro + cartón vs pelota, adentro" (1.426 IG, 2.651 FB); el resto ≤413. Kill rule todavía no aplica (~8 conceptos en 3 días).

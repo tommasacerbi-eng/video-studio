@@ -126,3 +126,9 @@ Otra es en un parque… un poquito de gente… Y otras en una plaza… 2 perros 
 - Sus palabras: "toma ideas de estas dos cuentas, que serían mi principal competencia. Pero no gastes muchos créditos hoy."
 - 9/12: no se pudieron ver los perfiles (IG pide login; yt-dlp de perfil roto; TikTok @dogbball sin videos, @walkpal.us no se encontró).
   Los links de reels sueltos sí bajan con yt-dlp → pedirle al usuario 3-5 links de sus reels con más vistas o capturas de la grilla.
+
+
+## Qué anduvo (10/12, capturas del usuario)
+- **Ganador:** cachorro + juguete de cartón vs la pelota, adentro con arbolito, gancho problema → producto. v03 (cachorro de ovejero) 1.426 en IG; v05 (dogo) 2.651 en FB.
+- Golden de noche, POV, Navidad y caniche: 2-413. Los perros se suben a la página FB de Novex Ar (público de la carpa).
+- Próximos: el mismo formato con otros cachorros (golden 11/12, después caniche, salchicha, bulldog francés), 1 por día.
