@@ -29,3 +29,11 @@ Hoja `frames-navidad.jpg` (media `c923755c-…`): 1 = caja, 2 = mujer.
 - Mandar con `mode: "omni_reference"` explícito.
 - Ella dice: "¡Encontré el regalo perfecto de Navidad para mi perro!".
 - Después, corte duro al golden en la playa (job `6f7fbb4b`, 0 cr).
+
+## Cambio del usuario y clip mandado (10/12)
+- El usuario dijo: "No hace falta que diga nada, solo tiene que estar sorprendida y vos después en el texto le agregas 'encontré el regalo perfecto para navidad'".
+- Clip: 4 s, sin audio, 8 cr, job `87854be6-0147-4bef-8da1-246ddefdbe2b`. Ella reacciona sorprendida y no habla.
+- En la edición:
+  - texto "Encontré el regalo perfecto para Navidad 🎄🐶" sobre la mujer;
+  - corte al golden de la playa;
+  - CTA "SALTA".
