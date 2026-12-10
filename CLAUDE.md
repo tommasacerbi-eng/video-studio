@@ -77,6 +77,11 @@ del curso sobre modelos, herramientas, precios o settings, verificar lo actual. 
   es simple (unboxing). Con inicio y final muy distintos "teletransporta".
 - **Ediciones de video: Seedance 2.5 edit (`video_edit`)**. Reemplazo de objeto copiando el movimiento: **Genjutsu** (`hf_mult_replace_object`).
 - Si alguna vez se usa Kling: Kling 4.0, nunca 3.0. Nunca Kling O1 Image para frames.
+- **Freno diario de créditos (regla del usuario 10/12/2026):** "cuando veas que en un día te estoy tirando muchas ideas y estamos
+  haciendo demasiados videos… decime y lo dejamos en stand-by". Tope por día: **~35 cr** (lo que da el plan del mes). Antes de cada
+  plan, sumar lo gastado en el día (`transactions`). Si con el plan nuevo el día pasa los 35 cr, avisarle con el número
+  ("hoy van X cr, esto suma Y") y proponer dejar la idea anotada en stand-by para otro día. Si dice que sí, se hace igual.
+  Las ideas en espera van a `IDEAS-EN-ESPERA.md`.
 - **Cuidar los créditos:** ~40-80 cr por reel terminado (si va a costar más, avisar antes). Costos por paso: `knowledge/costos-y-tiempos.md`. Verificar precios con
   `estimate_*` antes de cada plan.
 - **La IA cambia rápido:** antes de seguir un dato viejo sobre modelos, precios o settings, verificar lo actual (`models_explore`,
