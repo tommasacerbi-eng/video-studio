@@ -40,3 +40,7 @@ Hoja de control: `chk_v07_v09.jpg`.
 - El usuario dijo "Ok" a subirle la calidad (10/12, día ya en 69 cr → 72).
 - Topaz job `e8d9db85-d0d5-47b2-b151-00a7ada1b6af` sobre el clip `460fbbe2`. Mismos textos y tiempos que la v05.
 - `pelota_v05_dogo_1080p.mp4` (9,7 s, 5,5 MB, sin audio). Media `65ef8e5f-4cff-44a1-8495-10cd3673393f`. https://d2ol7oe51mr4n9.cloudfront.net/user_3NAguj2xwM7liiLr4k49WOglUNU/65ef8e5f-4cff-44a1-8495-10cd3673393f.mp4
+
+## v05b dogo con gancho "El problema… 😭💔" (0 cr, prueba de un solo cambio para IG)
+- El mismo dogo en 1080p, solo cambia el primer texto (0-2,9 s): "El problema… 😭💔" en vez de "Juguetes de cartón con un dogo…".
+- `pelota_v05b_dogo_elproblema.mp4` (9,7 s, 5,4 MB). Media `d0dab9a0-a253-4be6-ab6f-b3112528c27b`. https://d2ol7oe51mr4n9.cloudfront.net/user_3NAguj2xwM7liiLr4k49WOglUNU/d0dab9a0-a253-4be6-ab6f-b3112528c27b.mp4

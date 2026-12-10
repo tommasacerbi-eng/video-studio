@@ -90,3 +90,4 @@ Final: media a28ea146-bbd4-4137-98c8-838d793d3e50 (~80 cr). Detalle: `projects/c
 ### 10/12: números de los perros
 - Regla nueva (general): cuando un formato anda, duplicarlo cambiando una sola cosa (el perro / la persona) antes de probar formatos nuevos.
 - Pelota: ganó "cachorro + cartón vs pelota, adentro" (1.426 IG, 2.651 FB); el resto ≤413. Kill rule todavía no aplica (~8 conceptos en 3 días).
+- 10/12 noche: dogo FB ~2.700. Prueba de un solo cambio para IG: v05b = mismo dogo con gancho corto y emocional "El problema… 😭💔" (el del cachorro de ovejero, 1.426 en IG). Plan: 1 cachorro nuevo por día con el mismo formato, medir a las 48 h, corte el 23/12.

@@ -12,7 +12,7 @@ Los clips "limpios" no tienen texto y se pueden volver a editar.
 | P2 | Caniche rojo (copia de @tranquican) | `6a214edb-3032-4acb-b163-0589000e86f3` | v02 | listo |
 | P3 | Cachorro de ovejero con cartón vs pelota (copia de @auraw_arm) (**1.426 en IG, GANADOR**: "El problema… 😭💔") | `db8cacc8-0217-4382-8089-8dfbefa75221` | v03 | listo |
 | P4 | Golden grande, de noche | `1635fb74-b18c-44b7-ad3a-ff5d72041423` | v04, zip `8ccbe9e3-…` | listo |
-| P5 | Cachorro de dogo argentino (**2.651 en FB, GANADOR**: cartón vs pelota, adentro) | `460fbbe2-75cc-4fc7-b8e8-1666c540628e` | v05, mismo zip; **1080p media `65ef8e5f-…`** | listo, 1080p |
+| P5 | Cachorro de dogo argentino (**~2.700 en FB, GANADOR**: cartón vs pelota, adentro) | `460fbbe2-75cc-4fc7-b8e8-1666c540628e` | v05, mismo zip; **1080p media `65ef8e5f-…`** | listo, 1080p |
 | P6 | Caniche blanco | `7ee11d1f-f10d-4b70-92d9-a6e8ba8abbf1` | v06, mismo zip | listo |
 | P7 | Golden en la playa al atardecer | `6f7fbb4b-52c0-4d03-a65f-c66d5f963068` | v07 media `8204a40e-…` | listo, 1080p |
 | P8 | Ovejero que atrapa el plato en el parque | `b32f534d-e7fe-4741-b59e-54185678ed42` | v08 media `b1b441eb-…` | listo, 1080p |
