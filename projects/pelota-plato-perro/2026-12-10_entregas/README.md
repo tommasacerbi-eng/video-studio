@@ -35,3 +35,8 @@ Hoja de control: `chk_v07_v09.jpg`.
 - Mujer (Topaz `12eac2cf`) 0-2,6 s + ovejero (Topaz `659c8a7c`). Textos: "Encontré el regalo perfecto / para Navidad 🎄🐶" 0-2,6 → "Y mirá cómo le gustó 😍" 2,6-7,8 → CTA SALTA 7,8-final.
 - `pelota_v10_navidad_ovejero.mp4` (10,7 s, 9,5 MB). Media `486756bd-d770-4e9d-ab61-c1e1f85c9e1e`. https://d2ol7oe51mr4n9.cloudfront.net/user_3NAguj2xwM7liiLr4k49WOglUNU/486756bd-d770-4e9d-ab61-c1e1f85c9e1e.mp4
 - Caption: "Ya tengo el regalo de Navidad de mi perro 🎄 ¿Y vos? 👇" #navidad #regalodenavidad #ovejeroaleman #pastoraleman #perros #perrosdeargentina #juguetesparaperros
+
+## v05 dogo en 1080p (Topaz, 3 cr)
+- El usuario dijo "Ok" a subirle la calidad (10/12, día ya en 69 cr → 72).
+- Topaz job `e8d9db85-d0d5-47b2-b151-00a7ada1b6af` sobre el clip `460fbbe2`. Mismos textos y tiempos que la v05.
+- `pelota_v05_dogo_1080p.mp4` (9,7 s, 5,5 MB, sin audio). Media `65ef8e5f-4cff-44a1-8495-10cd3673393f`. https://d2ol7oe51mr4n9.cloudfront.net/user_3NAguj2xwM7liiLr4k49WOglUNU/65ef8e5f-4cff-44a1-8495-10cd3673393f.mp4
