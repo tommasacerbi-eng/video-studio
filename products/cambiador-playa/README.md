@@ -123,3 +123,11 @@ a hacer algún deporte".
 - Ganchos de tribu: "Que no lo vea una mamá futbolera… ⚽😏", "…una mamá de rugby… 🏉", "…una mamá de hockey… 🏑".
 - Escena: estacionamiento del club, después del partido; el chico embarrado o transpirado se cambia adentro y sale limpio.
 - Reglas: camisetas lisas sin escudos ni marcas; nunca un chico desvistiéndose (solo antes/después); hace falta auto con portón.
+
+## Estimación: traer 50 carpas (10/12/2026, a pedido del usuario; NO es cotización)
+- Base: Xinqiu US$ 12/u (escala 1-499), 2 kg/u → 100 kg, 0,36 m³.
+- **Avión (courier comercial DDP, US$ 6,5-19/kg):** 600 + 3 % (18) + flete interno ~20-50 + 650-1.900 → **~US$ 1.300-2.570 (US$ 26-51/u)**,
+  2 envíos de 25 u (tope 50 kg), ~3-4 semanas.
+- **Barco:** ~US$ 1.000-1.600 (US$ 20-32/u) con mínimo 1 m³; 40-60 días (llega en febrero); necesita importador/despachante;
+  ojo con cotizaciones de US$ 2.400/m³.
+- Con su tope de US$ 200 harían falta ~6-13 preventas pagas para cubrirlo. Requiere monotributo.
