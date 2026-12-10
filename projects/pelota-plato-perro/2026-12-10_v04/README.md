@@ -32,3 +32,16 @@ Cuando pregunte "¿salieron?":
 - QA del clip;
 - si lo aprueba, Topaz (~8 cr);
 - textos: propuesta "POV: tu ovejero cuando sacás el plato 🥏🐶" + CTA SALTA.
+
+## Resultado del clip (10/12, 01:11)
+- 8,0 s, 480p. En el repo: `ovejero_480p.mp4` (media `df5da15c-…`) y hoja `ovejero_hoja.jpg`.
+- Lo que está bien:
+  - la mano tira el plato y el brazo sale del cuadro;
+  - el plato planea;
+  - el ovejero salta y lo atrapa en el aire (4,0-4,7 s);
+  - vuelve trotando con el plato en la boca hasta la cámara;
+  - es el mismo perro en todo el clip.
+- Fallas:
+  - 2,0-4,0 s: el plato sube muy alto y queda casi quieto arriba unos 2 s (planea demasiado lento);
+  - a los 4,0 s, en el salto, el perro se ve algo borroso.
+- Estado: esperando qué decide el usuario.
