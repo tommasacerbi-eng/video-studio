@@ -31,3 +31,16 @@ Criterios: que no sea eléctrico (pide certificado), que no toque comida (INAL),
 2. **Relleno del hueco entre el asiento y la consola del auto.** Gancho: "se te cae el celu". [Alibaba ~US$1-3](https://carinterior.alibaba.com/product/car-organizers).
 3. **Cordones elásticos sin atar.** Pico en marzo (vuelta al cole). [Alibaba (Olian)](https://www.alibaba.com/product-introduction/Olian-Auto-Elastic-No-Tie-Shoe_1601224631263.html).
 - Falta: que el usuario mande capturas de Alibaba (precio, MOQ, años, Verified) y hacer la investigación del nicho del que elija.
+
+### Páginas de Alibaba de los 3 (10/12)
+- Quitapelos: [1](https://www.alibaba.com/product-introduction/Automatic-Clean-Reusable-Pet-Hair-Remover_1600072355908.html) · [2](https://www.alibaba.com/product-introduction/Custom-Logo-Self-Cleaning-Chom-Reusable_1601132899295.html) · [3](https://www.alibaba.com/product-introduction/Cloth-Dust-Remover-Lint-Roller-Pet_62040151736.html)
+- Relleno del asiento: [EVA ~US$0,61-0,68, mín. 2 pares](https://www.alibaba.com/product-detail/Car-Interior-Accessories-Multifunctional-EVA-Material_1601795263960.html) · [PU ~US$2,99, 4,6★ (307)](https://www.alibaba.com/product-detail/Car-Seat-Gap-Filler-Side-Seam_1601014639473.html) · [con bolsillo, US$2, mín. 10](https://www.alibaba.com/product-detail/Multifunctional-portable-car-seat-side-gap_1600955468524.html)
+- Cordones: [Olian](https://www.alibaba.com/product-introduction/Olian-Auto-Elastic-No-Tie-Shoe_1601224631263.html)
+
+## 5 productos más (10/12)
+Mismos criterios. Los precios son los que aparecían en las búsquedas y hay que verificarlos.
+4. **Guante quitapelos para perros**, de silicona: va a la cuenta Smartdogs. US$0,25-1,1, mínimo desde 10. [1](https://www.alibaba.com/product-detail/Custom-Silicone-Pet-Hair-Remover-Gloves_1600154734569.html) · [2](https://www.alibaba.com/product-detail/Delomo-Pet-Deshedding-Brush-Glove-Self_1600140871119.html)
+5. **Peine quitabolitas manual de madera** para buzos y sillones. US$0,33-0,65. [1](https://www.alibaba.com/product-detail/comb-wooden-pilling-fuzz-fabric-lint_1601041518286.html) · [2](https://www.alibaba.com/product-detail/Hair-Removal-Fabric-Shaver-Manual-Lint_1600515576476.html)
+6. **Atrapapelos de silicona para la rejilla de la ducha.** US$0,12-0,23, mínimo ~200. [1](https://www.alibaba.com/product-detail/100-Food-Grade-Silicone-Bathroom-Shower_1600907164900.html) · [2](https://www.alibaba.com/product-detail/Silicone-Hair-Catcher-Shower-Drain-Cover_1601269668331.html)
+7. **Protectores antiarrugas para zapatillas.** US$0,10-1,90. [Varios proveedores](https://www.alibaba.com/showroom/crease-protector.html)
+8. **Soporte magnético del celu para el gimnasio**, para filmarse entrenando. US$2,4-9. [1](https://www.alibaba.com/product-detail/Magnetic-Golf-Cart-Phone-Mount-Holder_1601175051695.html) · [Varios proveedores](https://www.alibaba.com/showroom/phone-gym-holder.html)
