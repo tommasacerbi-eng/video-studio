@@ -130,5 +130,5 @@ Otra es en un parque… un poquito de gente… Y otras en una plaza… 2 perros 
 
 ## Qué anduvo (10/12, capturas del usuario)
 - **Ganador:** cachorro + juguete de cartón vs la pelota, adentro con arbolito, gancho problema → producto. v03 (cachorro de ovejero) 1.426 en IG; v05 (dogo) 2.651 en FB.
-- Golden de noche, POV, Navidad y caniche: 2-413. Los perros se suben a la página FB de Novex Ar (público de la carpa).
+- Golden de noche, POV, Navidad y caniche: 2-413. Los perros se suben a la página FB de Novex Ar, que no tiene seguidores: las vistas vienen de recomendados (no es un tema de "público de la carpa").
 - Próximos: el mismo formato con otros cachorros (golden 11/12, después caniche, salchicha, bulldog francés), 1 por día.
