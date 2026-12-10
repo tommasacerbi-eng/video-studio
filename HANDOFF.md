@@ -25,4 +25,4 @@ Actualizalo al cerrar cada sesión (Claude lo lee primero en la próxima, desde 
 ## Jobs mandados que hay que revisar
 | Job ID | Qué es | Cuándo se mandó |
 |---|---|---|
-| — | ninguno | — |
+| 6f7fbb4b-52c0-4d03-a65f-c66d5f963068 | Golden en la playa (perros v03, video_edit 24 cr) | 10/12 |

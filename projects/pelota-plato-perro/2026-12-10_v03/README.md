@@ -7,3 +7,6 @@
   QA Claude: mismo golden y pelota con LEDs, mar y arena OK, poste y deck pasan a pasarela de madera. Fallas: la cámara se acercó un
   poco (perro más grande y a la derecha); la gente de fondo es un grupo de 5 bastante nítido y cortado en el borde derecho.
   **Esperando OK del usuario** antes del clip (24 cr cotizados, quote ZbZzh0fZHYievzu6My9kVg sin el frame; se recotiza con él).
+- **OK del usuario al frame + clip ("si, mandalo", 10/12).** Clip mandado: Seedance 2.5 Flash video_edit 480p sin audio, 24 cr →
+  job **6f7fbb4b-52c0-4d03-a65f-c66d5f963068** (medias: video 1635fb74 + frame 0065470c + bola 0ed26e6d + plato 5a918ebc).
+  Falta: QA, Topaz (~8 cr, tras su OK), textos, entrega.
