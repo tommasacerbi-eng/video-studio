@@ -1,0 +1,47 @@
+# Inventario de videos para usar y reciclar (actualizado 10/12/2026)
+
+Reciclar = mismo clip con **otro gancho o texto adelante, otra música u otro orden de cortes** (0 cr).
+También: pegar un gancho nuevo barato (~8-10 cr) delante de un clip ya hecho.
+Los clips "limpios" no tienen texto y se pueden volver a editar.
+
+## Pelota-plato (perros), producto principal
+| # | Video | Clip limpio (job) | Final editado | Estado |
+|---|---|---|---|---|
+| P1 | Golden/caramelo en el patio (copia de @brinko_es) | `2ef84068-c60d-410e-bdf8-8469273b8591` | v01 media `fe8b04c9-…` | publicado 8/12 |
+| P2 | Caniche rojo (copia de @tranquican) | `6a214edb-3032-4acb-b163-0589000e86f3` | v02 | listo |
+| P3 | Cachorro con cartón vs pelota (copia de @auraw_arm) | `db8cacc8-0217-4382-8089-8dfbefa75221` | v03 | listo |
+| P4 | Golden grande, de noche | `1635fb74-b18c-44b7-ad3a-ff5d72041423` | v04, zip `8ccbe9e3-…` | listo |
+| P5 | Cachorro de dogo argentino | `460fbbe2-75cc-4fc7-b8e8-1666c540628e` | v05, mismo zip | listo |
+| P6 | Caniche blanco | `7ee11d1f-f10d-4b70-92d9-a6e8ba8abbf1` | v06, mismo zip | listo |
+| P7 | Golden en la playa al atardecer | `6f7fbb4b-52c0-4d03-a65f-c66d5f963068` | todavía sin editar | falta tu OK |
+| P8 | Ovejero que atrapa el plato en el parque | `b32f534d-e7fe-4741-b59e-54185678ed42` | todavía sin editar | falta tu OK |
+| P9 | Mujer sorprendida con la caja en el súper (gancho de Navidad) | `87854be6-0147-4bef-8da1-246ddefdbe2b` | se pega con P7 | generándose |
+
+Fallas que ya están anotadas:
+- P7: la pelota parece flotar un momento, el perro se ve borroso a los 5 s y aparece un humo violeta.
+- P8: el plato queda quieto arriba unos 2 s.
+
+Imágenes reusables:
+- caja del producto `07f1d839-7591-4527-8577-dc4b1c065f71`;
+- mujer en el súper `6b68bcde-…`;
+- frames del ovejero `c4f266e3-…` y `68fc7a00-…`;
+- perros `13ccad80` (golden), `fce5894d` (dogo) y `205be3b9` (caniche).
+
+## Carpa del portón, producto secundario (cuenta novex.ar)
+| # | Video | Final (media) | Resultado |
+|---|---|---|---|
+| C1 | **Nene en la carpa del portón ("Que no lo vea una mamá de playa")** | `354d66ba-fa93-4897-9aef-6c90d94d147b` | **61 mil en FB**, también anduvo en IG. EL GANADOR |
+| C2 | Nena en la carpa del portón (mismo gancho) | `adeb70fd-3569-4407-9fe1-c3879e3dea1b` | 208 en IG |
+| C3 | Nene con el tubo pop-up en la pickup (18 s, con voces) | `a28ea146-bbd4-4137-98c8-838d793d3e50` | 7.520 en IG |
+| C4 | Publicidad con presentador | `7e3a244f-c0bc-4abe-ae66-e424ae33514e` | 197 en IG |
+
+## Ideas para reciclar gratis
+- **TikTok:** subir C1 (todavía no está) y los perros P1-P6.
+- **Ganchos nuevos sobre los mismos perros:**
+  - "Todo dueño de un ___ necesita esto";
+  - "POV: ___";
+  - "Idea vs producto final";
+  - "El regalo perfecto para Navidad".
+- **Compilado de 15-20 s:** P4 + P7 + P8 con el texto "¿Cuál es tu perro? 👇".
+- **Navidad:** el gancho P9 delante de cualquier perro (P4, P5, P6, P8), así se hacen 4 reels con un solo clip de 8 cr.
+- **C1 con otros textos:** fútbol, rugby, hockey, o "Cuando tu hijo sale del agua…".
