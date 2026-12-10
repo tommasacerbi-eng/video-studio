@@ -15,7 +15,7 @@ Los clips "limpios" no tienen texto y se pueden volver a editar.
 | P6 | Caniche blanco | `7ee11d1f-f10d-4b70-92d9-a6e8ba8abbf1` | v06, mismo zip | listo |
 | P7 | Golden en la playa al atardecer | `6f7fbb4b-52c0-4d03-a65f-c66d5f963068` | v07 media `8204a40e-…` | listo, 1080p |
 | P8 | Ovejero que atrapa el plato en el parque | `b32f534d-e7fe-4741-b59e-54185678ed42` | v08 media `b1b441eb-…` | listo, 1080p |
-| P9 | Mujer sorprendida con la caja en el súper (gancho de Navidad) | `87854be6-0147-4bef-8da1-246ddefdbe2b` | v09 Navidad media `ae2e9241-…` | listo, 1080p |
+| P9 | Mujer sorprendida con la caja en el súper (gancho de Navidad) | `87854be6-0147-4bef-8da1-246ddefdbe2b` | v09 Navidad (golden) media `ae2e9241-…`; v10 Navidad (ovejero) media `486756bd-…` | listo, 1080p |
 
 Fallas que ya están anotadas:
 - P7: la pelota parece flotar un momento, el perro se ve borroso a los 5 s y aparece un humo violeta.

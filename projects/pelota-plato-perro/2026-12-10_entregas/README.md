@@ -29,3 +29,9 @@ Hoja de control: `chk_v07_v09.jpg`.
 - v07 golden en la playa: media `8204a40e-0abc-4f19-83d9-6f2c6f52f5df`. https://d2ol7oe51mr4n9.cloudfront.net/user_3NAguj2xwM7liiLr4k49WOglUNU/8204a40e-0abc-4f19-83d9-6f2c6f52f5df.mp4
 - v08 ovejero: media `b1b441eb-f72e-4e6d-b26c-be99208fc991`. https://d2ol7oe51mr4n9.cloudfront.net/user_3NAguj2xwM7liiLr4k49WOglUNU/b1b441eb-f72e-4e6d-b26c-be99208fc991.mp4
 - v09 Navidad: media `ae2e9241-eb4b-4e74-bf83-f9feef964fe3`. https://d2ol7oe51mr4n9.cloudfront.net/user_3NAguj2xwM7liiLr4k49WOglUNU/ae2e9241-eb4b-4e74-bf83-f9feef964fe3.mp4
+
+## v10 Navidad + ovejero (reciclado, 0 cr)
+- El usuario preguntó: "¿Podés hacer el de Navidad con el ovejero o eso gasta créditos?" → solo edición.
+- Mujer (Topaz `12eac2cf`) 0-2,6 s + ovejero (Topaz `659c8a7c`). Textos: "Encontré el regalo perfecto / para Navidad 🎄🐶" 0-2,6 → "Y mirá cómo le gustó 😍" 2,6-7,8 → CTA SALTA 7,8-final.
+- `pelota_v10_navidad_ovejero.mp4` (10,7 s, 9,5 MB). Media `486756bd-d770-4e9d-ab61-c1e1f85c9e1e`. https://d2ol7oe51mr4n9.cloudfront.net/user_3NAguj2xwM7liiLr4k49WOglUNU/486756bd-d770-4e9d-ab61-c1e1f85c9e1e.mp4
+- Caption: "Ya tengo el regalo de Navidad de mi perro 🎄 ¿Y vos? 👇" #navidad #regalodenavidad #ovejeroaleman #pastoraleman #perros #perrosdeargentina #juguetesparaperros
