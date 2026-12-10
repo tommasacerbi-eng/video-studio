@@ -38,3 +38,11 @@ Estado: **candidato**, todavía no aprobado. Falta la investigación del nicho (
 - Referencias en tiendas:
   - Eagle Creek Undercover Hidden Pocket (el mismo diseño): https://www.eaglecreek.com/products/undercover-hidden-pocket
   - Walmart: https://www.walmart.com/ip/Travel-Money-Belt-Against-Invisible-Theft-Secret-Wallet-Hidden-Under-Clothes-Belt-Wallet-Security-Travel-Pouch/5110241250
+
+
+## Competencia (10/12)
+Detalle y links: `research-2026-12-10.md`.
+- Afuera: Eagle Creek y Rick Steves (~US$15).
+- ML Colombia/Perú: cinturones con bolsillo secreto y canguros invisibles.
+- Argentina: en el buscador no apareció el diseño exacto, solo riñoneras y bandoleras antirrobo. Falta mirar ML AR, porque está bloqueado para Claude.
+- No se encontró un viral de este producto exacto. Sí andan los trucos antichorro (recital, viaje, colectivo).
