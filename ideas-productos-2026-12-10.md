@@ -22,3 +22,12 @@
     https://www.alibaba.com/product-introduction/2pcs-Universal-Wireless-Smart-Sensor-Car_62535847833.html
   - Otra: https://www.alibaba.com/product-detail/_1600113646619.html
   - Falta confirmar: años de la fábrica, Verified, si es fábrica o revendedor, si es inalámbrica y el costo del molde del logo (gobo).
+
+## Productos para todo el año, baratos de traer (10/12, pedido del usuario)
+Criterios: que no sea eléctrico (pide certificado), que no toque comida (INAL), nada de cosmética, salud ni bebés (ANMAT); liviano, US$1-3 en origen, venta a $15-25 mil, y un antes/después que se entienda en 1 s.
+1. **Quitapelos reutilizable para mascotas (RECOMENDADO).** Va en la misma cuenta Smartdogs y con el mismo público. Gancho: sillón lleno de pelos y 3 pasadas.
+   - Proveedores: [Alibaba 1](https://www.alibaba.com/product-introduction/Automatic-Clean-Reusable-Pet-Hair-Remover_1600072355908.html) · [Alibaba 2](https://www.alibaba.com/product-introduction/Custom-Logo-Self-Cleaning-Chom-Reusable_1601132899295.html).
+   - En Walmart se vende a US$3-8. El precio y el MOQ de Alibaba están sin confirmar.
+2. **Relleno del hueco entre el asiento y la consola del auto.** Gancho: "se te cae el celu". [Alibaba ~US$1-3](https://carinterior.alibaba.com/product/car-organizers).
+3. **Cordones elásticos sin atar.** Pico en marzo (vuelta al cole). [Alibaba (Olian)](https://www.alibaba.com/product-introduction/Olian-Auto-Elastic-No-Tie-Shoe_1601224631263.html).
+- Falta: que el usuario mande capturas de Alibaba (precio, MOQ, años, Verified) y hacer la investigación del nicho del que elija.
