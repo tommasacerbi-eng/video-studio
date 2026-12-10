@@ -46,3 +46,18 @@ Imágenes reusables:
 - **Compilado de 15-20 s:** P4 + P7 + P8 con el texto "¿Cuál es tu perro? 👇".
 - **Navidad:** el gancho P9 delante de cualquier perro (P4, P5, P6, P8), así se hacen 4 reels con un solo clip de 8 cr.
 - **C1 con otros textos:** fútbol, rugby, hockey, o "Cuando tu hijo sale del agua…".
+
+## Links permanentes de los finales de la pelota (10/12, sin audio)
+| Orden TikTok | Video | Link |
+|---|---|---|
+| 1 | v03 cachorro ovejero "El problema… 😭💔" | https://d2ol7oe51mr4n9.cloudfront.net/user_3NAguj2xwM7liiLr4k49WOglUNU/bf125117-edd5-496d-861f-5a1e4bc4bcb0.mp4 |
+| 2 | v05b dogo "El problema… 😭💔" (1080p) | https://d2ol7oe51mr4n9.cloudfront.net/user_3NAguj2xwM7liiLr4k49WOglUNU/d0dab9a0-a253-4be6-ab6f-b3112528c27b.mp4 |
+| 3 | v09 Navidad súper + golden | https://d2ol7oe51mr4n9.cloudfront.net/user_3NAguj2xwM7liiLr4k49WOglUNU/ae2e9241-eb4b-4e74-bf83-f9feef964fe3.mp4 |
+| 4 | v02 caniche rojo "POV: le regalaste…" | https://d2ol7oe51mr4n9.cloudfront.net/user_3NAguj2xwM7liiLr4k49WOglUNU/6d9f8877-955c-40dc-9d86-ac05c2663c48.mp4 |
+| 5 | v10 Navidad + ovejero | https://d2ol7oe51mr4n9.cloudfront.net/user_3NAguj2xwM7liiLr4k49WOglUNU/486756bd-d770-4e9d-ab61-c1e1f85c9e1e.mp4 |
+| 6 | v08 ovejero parque | https://d2ol7oe51mr4n9.cloudfront.net/user_3NAguj2xwM7liiLr4k49WOglUNU/b1b441eb-f72e-4e6d-b26c-be99208fc991.mp4 |
+| 7 | v07 golden playa | https://d2ol7oe51mr4n9.cloudfront.net/user_3NAguj2xwM7liiLr4k49WOglUNU/8204a40e-0abc-4f19-83d9-6f2c6f52f5df.mp4 |
+| 8 | v04 golden noche | https://d2ol7oe51mr4n9.cloudfront.net/user_3NAguj2xwM7liiLr4k49WOglUNU/71ba4e8c-a213-4e4a-aef6-6e8e031d006b.mp4 |
+| — | v05 dogo original "Juguetes de cartón…" (1080p) | https://d2ol7oe51mr4n9.cloudfront.net/user_3NAguj2xwM7liiLr4k49WOglUNU/65ef8e5f-4cff-44a1-8495-10cd3673393f.mp4 |
+| — | v06 caniche blanco | https://d2ol7oe51mr4n9.cloudfront.net/user_3NAguj2xwM7liiLr4k49WOglUNU/f491aab0-50cd-4fcf-949e-1da58b042ab3.mp4 |
+| — | v01 golden/caramelo patio | https://d2ol7oe51mr4n9.cloudfront.net/user_3NAguj2xwM7liiLr4k49WOglUNU/fe8b04c9-cac6-4906-9663-7c6d3c916771.mp4 |
