@@ -28,3 +28,4 @@ Actualizalo al cerrar cada sesión (Claude lo lee primero en la próxima, desde 
 | 6f7fbb4b-52c0-4d03-a65f-c66d5f963068 | Golden en la playa (perros v03, video_edit 24 cr) | 10/12 |
 | b32f534d-e7fe-4741-b59e-54185678ed42 | Ovejero atrapa el plato en el parque (perros v04, omni 16 cr) | 10/12 |
 | 87854be6-0147-4bef-8da1-246ddefdbe2b | Mujer sorprendida con la caja en el súper (perros v05 Navidad, omni 4 s 8 cr) | 10/12 |
+| ENTREGADOS 10/12 | v07 playa, v08 ovejero, v09 Navidad, en `projects/pelota-plato-perro/2026-12-10_entregas/` (zip f6869401) | 10/12 |

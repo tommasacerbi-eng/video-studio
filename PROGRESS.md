@@ -73,3 +73,15 @@ Final: media a28ea146-bbd4-4137-98c8-838d793d3e50 (~80 cr). Detalle: `projects/c
 - Datos del usuario: carpa "Que no lo vea una mamá de playa…" 61 mil en FB; perros máx. 1.412 (IG, "El problema…").
 - Plan del mes en `PLAN-DICIEMBRE-2026.md`. Regla general nueva: cuando un video pega, primero repost tal cual en las otras redes y remix gratis
   (texto/primer cuadro/música) antes de gastar créditos; con poco presupuesto, `video_edit` Flash sobre el ganador (~25 cr/10 s).
+
+## 10/12/2026: perros v07 (playa), v08 (ovejero) y v09 (Navidad)
+- Costo total ~54 cr:
+  - playa: 2 de frame + 24 de clip + ~8 de Topaz;
+  - ovejero: 4 de frames + 16 de clip + ~8 de Topaz;
+  - Navidad: 6 de frames + 8 de clip + ~4 de Topaz.
+- Reglas nuevas:
+  - **Gancho de reacción sin voz:** la persona solo reacciona y la frase va escrita en pantalla. Pedido del usuario; además el clip sin audio es más barato.
+  - **Clip de gancho barato + final de perro reusado:** 4 s a 8 cr. Un mismo gancho sirve para varios reels.
+  - **Seedance Flash con referencias:** pasar `mode: "omni_reference"` explícito. Generando solo desde el quote daba error 422 "t2v".
+  - **Interfaz de cámara inventada:** Nano Banana puede agregar "REC" y esquinas de cámara. Revisarlo siempre y sacarlo en una pasada de limpieza.
+  - **Si la persona mira a cámara al final del clip:** cortar antes, en la edición (gratis).
