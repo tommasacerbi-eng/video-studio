@@ -24,3 +24,8 @@ Todos son 1080×1920, 30 fps y sin audio. Zip con los tres: media `f6869401-feda
     - después: CTA
 
 Hoja de control: `chk_v07_v09.jpg`.
+
+## Links permanentes (sueltos)
+- v07 golden en la playa: media `8204a40e-0abc-4f19-83d9-6f2c6f52f5df`. https://d2ol7oe51mr4n9.cloudfront.net/user_3NAguj2xwM7liiLr4k49WOglUNU/8204a40e-0abc-4f19-83d9-6f2c6f52f5df.mp4
+- v08 ovejero: media `b1b441eb-f72e-4e6d-b26c-be99208fc991`. https://d2ol7oe51mr4n9.cloudfront.net/user_3NAguj2xwM7liiLr4k49WOglUNU/b1b441eb-f72e-4e6d-b26c-be99208fc991.mp4
+- v09 Navidad: media `ae2e9241-eb4b-4e74-bf83-f9feef964fe3`. https://d2ol7oe51mr4n9.cloudfront.net/user_3NAguj2xwM7liiLr4k49WOglUNU/ae2e9241-eb4b-4e74-bf83-f9feef964fe3.mp4
