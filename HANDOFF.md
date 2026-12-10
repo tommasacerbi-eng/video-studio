@@ -26,3 +26,4 @@ Actualizalo al cerrar cada sesión (Claude lo lee primero en la próxima, desde 
 | Job ID | Qué es | Cuándo se mandó |
 |---|---|---|
 | 6f7fbb4b-52c0-4d03-a65f-c66d5f963068 | Golden en la playa (perros v03, video_edit 24 cr) | 10/12 |
+| b32f534d-e7fe-4741-b59e-54185678ed42 | Ovejero atrapa el plato en el parque (perros v04, omni 16 cr) | 10/12 |
