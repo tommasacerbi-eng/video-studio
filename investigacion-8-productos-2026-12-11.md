@@ -43,3 +43,17 @@ El usuario pidió:
 - Capturas de Alibaba de 2-3 fábricas por producto (precio, mínimo, años, Verified, peso y medidas).
 - Cotización real del courier (precio por kg todo incluido).
 - La investigación profunda del nicho (skill `market-niche-research`: jerga, música, 3 cuentas competidoras) **del que elija** antes de cualquier video.
+
+## Cuentas competidoras y estimación de ventas (pedido del usuario, 11/12)
+**No se pudo completar desde acá.**
+- Instagram responde 429 (demasiados pedidos) y TikTok no deja ver los perfiles sin iniciar sesión.
+- El buscador no devuelve seguidores ni cuentas argentinas de estos productos.
+- Lo único que apareció:
+  - **relleno del auto:** un video de @bohlefki (EE.UU.) con >89 mil likes, según una nota ([fuente](https://sports.yahoo.com/people-tiktok-t-stop-raving-205928950.html));
+  - **atrapapelos:** un video de ~1,7 M de vistas, según una nota ([fuente](https://news.yahoo.com/tiktok-viral-hack-cleans-hair-220008399.html)).
+- No se inventan seguidores ni ventas.
+
+**Método propuesto para estimar ventas por comentarios** (Claude lo aplica cuando el usuario mande capturas o links):
+1. En los 5 reels con más vistas de cada cuenta, contar solo los comentarios **con intención de compra**: "precio?", "link", "dónde lo compro", "lo quiero", "hacen envíos?".
+2. Calibrar con nuestros datos: en la carpa, cuántos comentaron "CARPA" y cuántos terminaron anotados o comprando. Esa proporción es la tasa de conversión **nuestra**, que vale más que un número inventado.
+3. Cuenta: ventas estimadas ≈ comentarios con intención × tasa nuestra. Se muestra como un rango y como hipótesis.
