@@ -91,3 +91,8 @@ Final: media a28ea146-bbd4-4137-98c8-838d793d3e50 (~80 cr). Detalle: `projects/c
 - Regla nueva (general): cuando un formato anda, duplicarlo cambiando una sola cosa (el perro / la persona) antes de probar formatos nuevos.
 - Pelota: ganó "cachorro + cartón vs pelota, adentro" (1.426 IG, 2.651 FB); el resto ≤413. Kill rule todavía no aplica (~8 conceptos en 3 días).
 - 10/12 noche: dogo FB ~2.700. Prueba de un solo cambio para IG: v05b = mismo dogo con gancho corto y emocional "El problema… 😭💔" (el del cachorro de ovejero, 1.426 en IG). Plan: 1 cachorro nuevo por día con el mismo formato, medir a las 48 h, corte el 23/12.
+
+## 12/12 — Pelota: lectura de números (capturas del usuario)
+- Ovejero parque (v08): 966 IG + 831 FB. Es el primero que anda en las dos redes. Los 2 mejores de IG son ovejeros (1.440 y 966). El dogo va 2.819 en FB.
+- **Hipótesis (pocos datos):** el ovejero rinde más que el golden y el caniche, y el perro jugando con la pelota rinde más que Navidad, POV regalo o golden de noche.
+- Próximo: ovejero adulto adentro con el formato cartón vs pelota (raza ganadora + formato ganador), solo con el OK del usuario.
