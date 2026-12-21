@@ -57,3 +57,8 @@ Mismos criterios. Los precios son los que aparecían en las búsquedas y hay que
   - la impresión tiene que verse real de cerca;
   - las puertas cambian de medida (en Argentina la común es 70-80 × 200 cm);
   - en la estampa, que los lomos tengan títulos inventados, sin libros ni marcas reales.
+- **Proveedor argentino (21/12, buscador):**
+  - No apareció nadie que haga esta funda hecha. Hay que armarla con dos proveedores: un taller de sublimación (imprime la tela) y una costurera o taller (la cose con elástico).
+  - Referencias de Mercado Libre AR: lycra tricot lisa $9.500-14.500 el metro; lycra estampada $26.500 el metro; lycra para sublimar $33.000 el kilo ([listado](https://listado.mercadolibre.com.ar/lycra)). Hay talleres de sublimación por metro, por ejemplo en Morón ([directorio](https://www.argentino.com.ar/moron/sublimaciones)).
+  - Estimación de Claude (hipótesis): una puerta de 80 × 200 lleva ~2,2 m de tela. Tela sublimada ~$13-20 mil el metro más confección ~$5-10 mil → **~$35-50 mil por funda**. Más cara que traerla de China (~$17 mil) y que el precio de venta pensado ($34.999).
+  - **Uso recomendado:** hacer 1-3 en Argentina como muestra para filmar los reels y medir interés. Si anda, traer la tanda de China.
