@@ -44,3 +44,16 @@ Mismos criterios. Los precios son los que aparecían en las búsquedas y hay que
 6. **Atrapapelos de silicona para la rejilla de la ducha.** US$0,12-0,23, mínimo ~200. [1](https://www.alibaba.com/product-detail/100-Food-Grade-Silicone-Bathroom-Shower_1600907164900.html) · [2](https://www.alibaba.com/product-detail/Silicone-Hair-Catcher-Shower-Drain-Cover_1601269668331.html)
 7. **Protectores antiarrugas para zapatillas.** US$0,10-1,90. [Varios proveedores](https://www.alibaba.com/showroom/crease-protector.html)
 8. **Soporte magnético del celu para el gimnasio**, para filmarse entrenando. US$2,4-9. [1](https://www.alibaba.com/product-detail/Magnetic-Golf-Cart-Phone-Mount-Holder_1601175051695.html) · [Varios proveedores](https://www.alibaba.com/showroom/phone-gym-holder.html)
+
+## Funda de puerta "biblioteca" (21/12, reel del usuario)
+- Reel: https://www.instagram.com/reel/Dg2mn0HNKZg/, de @bibliopuerta ("Bibliopuerta 📚 Puerta secreta"), 12/12/2026, 615 likes, 85 comentarios, 14 s.
+  - Textos: "Es solo una funda para la puerta 👀📚" → 'Comenta "Libro" y te envío el enlace 📚'.
+  - Escena: un chico estira la funda sobre la puerta, la calza abajo, corta con tijera el hueco del picaporte, y queda una "puerta secreta" de biblioteca.
+- **Qué es:** una funda de tela elástica impresa con estantes y libros que se calza sobre una puerta común. Sin pegamento ni herramientas.
+- Alibaba: no encontré la misma con estampa de biblioteca. Sí hay fundas elásticas de puerta con estampa (por ejemplo, [de Navidad](https://www.alibaba.com/product-introduction/Elastic-Fabric-Merry-Christmas-Tree-Door_1601270285492.html) y [más proveedores](https://www.alibaba.com/showroom/stretch-door-covers.html)), que suelen imprimir a pedido. Precio y mínimo sin confirmar.
+- Competencia en Argentina: no apareció la funda en el buscador, solo vinilos adhesivos. Sin confirmar.
+- Estimación de Claude (hipótesis): ~US$4 en origen + ~0,5 kg de envío → ~$17 mil puesta. Vender a ~$34.999 → quedan ~$15 mil.
+- Riesgos:
+  - la impresión tiene que verse real de cerca;
+  - las puertas cambian de medida (en Argentina la común es 70-80 × 200 cm);
+  - en la estampa, que los lomos tengan títulos inventados, sin libros ni marcas reales.
